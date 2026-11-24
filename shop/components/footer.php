@@ -64,7 +64,7 @@ if ($shop_pos !== false) {
         </div>
         <div class="contact-item">
           <i class="bi bi-envelope"></i>
-          <span>goldendream175@gmail.com</span>
+          <span>liyasinternationalgd@gmail.com</span>
         </div>
       </div>
       

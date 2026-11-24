@@ -1,1551 +1,2009 @@
-<?php include("../admin/components/loader.php");
-require_once("../config/config.php");
+<?php 
+require_once(__DIR__ . '/../config/config.php');
 ?>
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Golden Dream - About Us</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>About Us - Liyas International | Multi-Sector Ecosystem & Impact Ventures</title>
+    <link rel="icon" type="image/webp" href="./assets/logo.webp">
+    <link rel="shortcut icon" type="image/webp" href="./assets/logo.webp">
+    <link rel="apple-touch-icon" href="./assets/logo.webp">
+    <meta name="description" content="Discover Liyas International: our diversified venture ecosystem spanning precious commodities, tech education, digital branding, sustainable home living, and packaged mineral water.">
+    <meta name="keywords" content="Liyas International, Liyas Gold & Diamonds, GD Edu Tech, The Brand Weave, Liyas Furniture and Electronics, Liyas Mineral Water, Sameer Akbar, venture ecosystem">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- GSAP & Lenis Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+        // Smooth Anchor Transition: Prevent instant browser snap on incoming hash
+        if (window.location.hash) {
+            if ('scrollRestoration' in history) {
+                history.scrollRestoration = 'manual';
+            }
+            window.scrollTo(0, 0);
+        }
+    </script>
+
     <style>
+        /* ==========================================================================
+           Apricode Agency Design System - About Us Template (Light Ivory & Periwinkle)
+           Dominant Color Palette: #B9E4E8 (Periwinkle Lavender) & #EEEEEE (Warm Cream)
+           ========================================================================== */
         :root {
-            --primary-color: #000000;
-            --secondary-color: #ffffff;
-            --accent-color: #a36d16;
-            --text-color: #111111;
-            --subtext-color: #555555;
-            --border-color: #e5e5e5;
-            --btn-bg: #000000;
-            --btn-text: #ffffff;
-            --btn-hover-bg: #222222;
-            --success: #00b67a;
+            --apri-cream-bg: #F8FAFA;
+            --apri-cream: #EEEEEE;
+            --apri-cream-dark: #E0E4E5;
+            --apri-periwinkle: #B9E4E8;
+            --apri-periwinkle-light: #E0F5F7;
+            --apri-periwinkle-subtle: rgba(185, 228, 232, 0.28);
+            --apri-ink: #141726;
+            --apri-ink-deep: #0B0D17;
+            --apri-text-muted: #525A77;
+            --apri-text-subtle: #7982A3;
+            --apri-card-bg: #FFFFFF;
+            --apri-border: #B9E4E8;
+            --apri-border-subtle: rgba(185, 228, 232, 0.55);
+            --apri-border-hover: #7DC4CA;
+            --apri-glow: 0 10px 30px rgba(185, 228, 232, 0.35);
+            --apri-gradient-btn: linear-gradient(135deg, #B9E4E8 0%, #EEEEEE 100%);
+            --apri-gradient-text: linear-gradient(135deg, #141726 0%, #3B4673 100%);
+            --apri-radius-card: 28px;
+            --apri-radius-pill: 9999px;
+            --apri-transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: auto !important;
+            overflow-x: hidden;
+            overflow-y: auto !important;
+        }
+
+        html.lenis, html.lenis body {
+            height: auto;
+        }
+
+        .lenis.lenis-smooth {
+            scroll-behavior: auto !important;
+        }
+
+        .lenis.lenis-smooth [data-lenis-prevent] {
+            overscroll-behavior: contain;
+        }
+
+        .lenis.lenis-stopped {
+            overflow: visible !important;
+        }
+
+        .lenis.lenis-smooth iframe {
+            pointer-events: none;
         }
 
         body {
-            font-family: 'Poppins', sans-serif;
-            background: var(--secondary-color);
-            color: var(--text-color);
-            margin: 0;
-            padding: 0;
-            max-width: 100vw !important;
+            font-family: "Montserrat", sans-serif;
+            background-color: var(--apri-cream-bg);
+            color: var(--apri-ink);
+            line-height: 1.6;
             overflow-x: hidden;
+            overflow-y: visible !important;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            font-weight: 400;
+            font-style: normal;
         }
 
-        .container {
-            max-width: 100vw !important;
-            margin: 0 auto;
-            padding: 0 24px;
-            overflow-x: hidden;
-        }
-
-        header {
-            background: var(--secondary-color);
-            border-bottom: 1px solid var(--border-color);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: transparent;
-            backdrop-filter: blur(10px);
-            max-width: 100vw !important;
-            overflow-x: hidden;
-        }
-
-        .navbar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 24px 0;
-
-        }
-
-        .nav-left {
-            display: flex;
-            align-items: center;
-            gap: 32px;
-        }
-
-        .logo {
-            font-size: 1.7rem;
-            font-weight: 700;
-            color: var(--primary-color);
-            text-decoration: none;
-            letter-spacing: 1px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 24px;
-            align-items: center;
-        }
-
-        .nav-links a {
-            color: var(--text-color);
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 1rem;
-            transition: all 0.3s ease;
-            position: relative;
-            padding: 8px 0;
-        }
-
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--accent-color);
-            transition: width 0.3s ease;
-        }
-
-        .nav-links a:hover {
-            color: var(--accent-color);
-        }
-
-        .nav-links a:hover::after {
-            width: 100%;
-        }
-
-        @media (max-width: 1024px) {
-            .nav-links {
-                display: none;
-            }
-        }
-
-        .nav-right {
-            display: flex;
-            align-items: center;
-            gap: 24px;
-        }
-
-        .country-flag {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            color: var(--text-color);
-            font-weight: 500;
-        }
-
-        .country-flag img {
-            width: 24px;
-            height: 16px;
-            border-radius: 2px;
-        }
-
-        .login-dropdown {
-            position: relative;
-        }
-
-        .login-btn {
-            background: var(--btn-bg);
-            color: var(--btn-text);
-            border: none;
-            border-radius: 6px;
-            padding: 10px 24px;
-            font-size: 1rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .login-btn:hover {
-            background: var(--btn-hover-bg);
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-        }
-
-        .login-btn i {
-            font-size: 1.1rem;
-        }
-
-        /* Modal Styles */
-        .modal-overlay {
-            display: none;
+        /* Ambient Cursor Follower */
+        .apri-cursor-glow {
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.5);
-            backdrop-filter: blur(5px);
-            z-index: 1000;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(185, 228, 232, 0.25) 0%, rgba(255, 242, 224, 0.25) 45%, transparent 70%);
+            pointer-events: none !important;
+            transform: translate3d(-50%, -50%, 0);
+            z-index: 0;
             opacity: 0;
-            transition: opacity 0.3s ease;
+            will-change: transform;
         }
 
-        .modal-overlay.active {
-            opacity: 1;
+        /* Card visibility safety guarantee: NEVER blank */
+        .feature-card, .md-card, .support-card, .step-tile, .faq-item, .stat-card, .cta-banner-box {
+            opacity: 1 !important;
+            visibility: visible !important;
+            transform: translateZ(0);
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
         }
 
-        .login-modal {
-            position: fixed;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%) scale(0.9);
-            background: var(--secondary-color);
-            padding: 32px;
-            border-radius: 16px;
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
-            z-index: 1001;
-            width: 90%;
-            max-width: 400px;
-            opacity: 0;
-            transition: all 0.3s ease;
-            max-height: 90vh;
-            overflow-x: hidden;
-        }
-
-        .login-modal.active {
-            transform: translate(-50%, -50%) scale(1);
-            opacity: 1;
-        }
-
-        .modal-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 24px;
-        }
-
-        .modal-header h2 {
-            font-size: 1.5rem;
-            color: var(--text-color);
-            margin: 0;
-        }
-
-        .close-modal {
-            background: none;
-            border: none;
-            font-size: 1.5rem;
-            color: var(--text-color);
-            cursor: pointer;
-            padding: 8px;
-            transition: color 0.3s ease;
-        }
-
-        .close-modal:hover {
-            color: var(--accent-color);
-        }
-
-        .login-options {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-
-        .login-option {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            padding: 16px;
-            border-radius: 12px;
-            background: #f8f9fa;
-            transition: all 0.3s ease;
-            cursor: pointer;
-            text-decoration: none;
-            color: var(--text-color);
-        }
-
-        .login-option:hover {
-            background: #f0f2f5;
-            transform: translateX(5px);
-        }
-
-        .login-option i {
-            font-size: 1.5rem;
-            color: var(--accent-color);
-            transition: transform 0.3s ease;
-        }
-
-        .login-option:hover i {
-            transform: scale(1.1);
-        }
-
-        .option-content {
-            flex: 1;
-        }
-
-        .option-title {
+        .apri-gradient-text {
+            background: linear-gradient(135deg, #141726 0%, #3B4673 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline;
             font-weight: 600;
-            margin-bottom: 4px;
         }
 
-        .option-description {
-            font-size: 0.85rem;
-            color: #666;
-        }
-
-        .btn {
-            background: var(--btn-bg);
-            color: var(--btn-text);
-            border: none;
-            border-radius: 6px;
-            padding: 14px 32px;
-            font-size: 1.1rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: background 0.2s;
-            text-decoration: none;
-            display: inline-block;
-        }
-
-        .btn:hover {
-            background: var(--btn-hover-bg);
-        }
-
-        /* Hero Section */
-        .hero {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 80px 0 60px 0;
-            min-height: 80vh;
-            gap: 40px;
-            max-width: 100vw !important;
-            overflow-x: hidden;
-        }
-
-        .hero-text {
-            flex: 1.2;
-        }
-
-        .hero-text h1 {
-            font-size: 2.8rem;
-            font-weight: 700;
-            margin-bottom: 18px;
-            color: var(--primary-color);
-        }
-
-        .hero-text h2 {
-            font-size: 2rem;
-            font-weight: 600;
-            margin-bottom: 18px;
-            color: var(--accent-color);
-        }
-
-        .hero-text ul {
-            list-style: none;
-            padding: 0;
-            margin: 0 0 28px 0;
-        }
-
-        .hero-text ul li {
-            font-size: 1.1rem;
-            color: var(--success);
-            margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .hero-text ul li span {
-            color: var(--subtext-color);
-            font-size: 1rem;
+        .apri-gradient-text1 {
+            background: linear-gradient(135deg, #141726 0%, #3B4673 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline;
             font-weight: 400;
         }
 
-        .hero-text .price {
-            font-size: 2.2rem;
-            font-weight: 700;
-            color: var(--primary-color);
-            margin-bottom: 8px;
+        .hero-headline-accent {
+            background: linear-gradient(135deg, #141726 0%, #46517D 60%, #7DC4CA 100%);
+            font-weight: 600;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline;
         }
 
-        .hero-text .sub-price {
-            color: var(--subtext-color);
-            font-size: 1rem;
+        .hero1 {
+            font-size: clamp(3.0rem, 6.2vw, 5.8rem);
+            font-weight: 700;
+            line-height: 1.04;
+            letter-spacing: -0.035em;
+            color: var(--apri-ink);
             margin-bottom: 24px;
         }
 
-        .hero-image {
-            flex: 1;
+        .hero2 {
+            font-size: clamp(3.4rem, 6.2vw, 4.5rem);
+            font-weight: 400;
+            line-height: 1.04;
+            letter-spacing: -0.035em;
+            color: var(--apri-ink);
+            margin-bottom: 24px;
+        }
+
+        .section-title {
+            font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+            font-weight: 400;
+            line-height: 1.12;
+            letter-spacing: -0.02em;
+            color: var(--apri-ink);
+        }
+
+        .hero-headline {
+            font-size: clamp(3.0rem, 6.2vw, 5.8rem);
+            font-weight: 600;
+            line-height: 1.04;
+            letter-spacing: -0.035em;
+            color: var(--apri-ink);
+            margin-bottom: 24px;
+        }
+
+        .apri-pill-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 18px;
+            border-radius: var(--apri-radius-pill);
+            background: var(--apri-cream);
+            border: 1.5px solid var(--apri-border);
+            color: var(--apri-ink);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-family: 'JetBrains Mono', monospace;
+            box-shadow: 0 4px 15px rgba(185, 228, 232, 0.25);
+            margin-bottom: 20px;
+        }
+
+        .apri-pill-tag .pill-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #7DC4CA;
+            box-shadow: 0 0 10px rgba(143, 157, 214, 0.7);
+        }
+
+        /* Apricode Signature Explore Cue */
+        .apri-explore-cue {
+            display: inline-flex;
+            align-items: center;
+            gap: 16px;
+            cursor: pointer;
+            margin-bottom: 28px;
+            padding: 8px 0;
+            text-decoration: none;
+            transition: var(--apri-transition);
+        }
+
+        .explore-text {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--apri-ink);
+            letter-spacing: 0.3px;
+            position: relative;
+        }
+
+        .explore-text::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 100%;
+            height: 1.5px;
+            background: var(--apri-border);
+            transition: width 0.3s ease;
+        }
+
+        .explore-line-pin {
             display: flex;
             align-items: center;
-            justify-content: center;
+            position: relative;
+            width: 55px;
+            height: 16px;
         }
 
-        .hero-image img {
-            width: 613px;
-            margin-top:100px;
-            border-radius: 18px;
-          
+        .explore-line {
+            width: 44px;
+            height: 1.5px;
+            background: var(--apri-ink);
+            transition: width 0.35s ease;
         }
 
-        /* Responsive */
-        @media (max-width: 900px) {
-            .hero {
-                flex-direction: column;
-                padding: 40px 0 20px 0;
-            }
-
-            .hero-image {
-                margin-top: 32px;
-            }
+        .explore-pin {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #236B73;
+            box-shadow: 0 0 10px rgba(79, 92, 168, 0.7);
+            margin-left: -1px;
+            transition: transform 0.35s ease;
         }
 
-        @media (max-width: 600px) {
-            .navbar {
-                flex-direction: column;
-                gap: 18px;
-            }
-
-            .hero-text h1 {
-                font-size: 2rem;
-            }
-
-            .hero-text h2 {
-                font-size: 1.2rem;
-            }
+        .apri-explore-cue:hover .explore-line {
+            width: 58px;
         }
 
-        /* Features Section as Cards */
-        .features {
-            background: #fff;
-            padding: 80px 0;
-            max-width: 100vw !important;
-            overflow-x: hidden;
+        .apri-explore-cue:hover .explore-pin {
+            transform: scale(1.3);
+        }
+
+        .btn-apri-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--apri-gradient-btn);
+            color: var(--apri-ink) !important;
+            font-size: 0.92rem;
+            font-weight: 700;
+            padding: 13px 30px;
+            border-radius: var(--apri-radius-pill);
+            text-decoration: none;
+            border: 1.5px solid var(--apri-border);
+            transition: var(--apri-transition);
+            box-shadow: 0 4px 20px rgba(185, 228, 232, 0.4);
+            cursor: pointer;
+        }
+
+        .btn-apri-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--apri-glow);
+            border-color: #7DC4CA;
+            background: linear-gradient(135deg, #EEEEEE 0%, #B9E4E8 100%);
+        }
+
+        .btn-apri-glass {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #FFFFFF;
+            color: var(--apri-ink) !important;
+            font-size: 0.92rem;
+            font-weight: 700;
+            padding: 12px 28px;
+            border-radius: var(--apri-radius-pill);
+            text-decoration: none;
+            border: 1.5px solid var(--apri-border);
+            backdrop-filter: blur(12px);
+            transition: var(--apri-transition);
+            box-shadow: 0 4px 15px rgba(185, 228, 232, 0.25);
+            cursor: pointer;
+        }
+
+        .btn-apri-glass:hover {
+            background: var(--apri-cream);
+            border-color: #7DC4CA;
+            color: var(--apri-ink) !important;
+            transform: translateY(-2px);
+        }
+
+        /* ==========================================================================
+           HERO SECTION (Scenic Mountain Vista Backdrop)
+           ========================================================================== */
+        .about-hero {
+            position: relative;
+            min-height: 86vh;
+            padding: 160px 0 100px;
+            display: flex;
+            align-items: center;
+            background-color: #DDEEF3;
+            background-image: url('./landing_assets/images/about_hero_bg.png'), url('./landing_assets/images/about_hero_bg.png');
+            background-repeat: no-repeat;
+            background-position: right center;
+            background-size: cover;
+            overflow: hidden;
+        }
+
+        .about-hero-container {
+            max-width: 1560px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 48px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-content-col {
+            max-width: 580px;
+        }
+
+        .hero-headline {
+            margin-bottom: 24px;
+        }
+
+        .hero-topline {
+            font-size: clamp(2.8rem, 5.5vw, 4.5rem);
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: -0.03em;
+            color: var(--apri-ink);
+            display: inline-block;
+        }
+
+        .hero-accent {
+            font-size: clamp(3.2rem, 6.2vw, 5.8rem);
+            font-weight: 800;
+            line-height: 1.04;
+            letter-spacing: -0.035em;
+            background: linear-gradient(135deg, #141726 0%, #1A314B 35%, #2A7382 70%, #4FA3B3 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        .hero-lead {
+            font-size: 1.15rem;
+            color: #525A77;
+            line-height: 1.75;
+            max-width: 540px;
+            margin-bottom: 34px;
+            font-weight: 400;
+        }
+
+        .hero-btn-row {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        /* ==========================================================================
+           FLOATING IMPACT STATS BAR (#EEEEEE & #B9E4E8)
+           ========================================================================== */
+        .stats-section-wrap {
+            max-width: 1560px;
+            margin: -30px auto 70px;
+            padding: 0 48px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .stats-glass-card {
+            background: #FFFFFF;
+            border: 2px solid var(--apri-border);
+            border-radius: var(--apri-radius-card);
+            padding: 30px 28px;
+            box-shadow: 0 20px 50px -5px rgba(185, 228, 232, 0.35);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .stat-col {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .stat-col:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 20%;
+            height: 60%;
+            width: 1.5px;
+            background: var(--apri-border-subtle);
+        }
+
+        .stat-value {
+            font-size: 3.0rem;
+            font-weight: 400;
+            color: var(--apri-ink);
+            margin-bottom: 4px;
+        }
+
+        .stat-title {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #236B73;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        /* ==========================================================================
+           WHY CHOOSE US / FEATURES SECTION
+           ========================================================================== */
+        .features-section {
+            padding: 70px 0 80px;
+            max-width: 1560px;
+            margin: 0 auto;
+            padding-inline: 48px;
+        }
+
+        .features-header {
+            text-align: start;
+            /* max-width: 800px; */
+            margin: 0 auto 45px;
+        }
+
+        .features-header h2 {
+            font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+            font-weight: 400;
+            color: var(--apri-ink);
+            line-height: 1.12;
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+        }
+
+        .section-desc {
+            font-size: 1.05rem;
+            color: var(--apri-text-muted);
+            line-height: 1.6;
+            margin-top: 14px;
         }
 
         .features-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 36px;
-            max-width: 1100px;
-            margin: 0 auto;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 28px;
         }
 
         .feature-card {
-            background: #fff;
-            border-radius: 18px;
-            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
-            padding: 38px 28px 32px 28px;
-            text-align: center;
-            border: 2px solid transparent;
-            transition: box-shadow 0.2s, border-color 0.2s, transform 0.2s;
+            background: #FFFFFF;
+            border: 1.5px solid var(--apri-border);
+            border-radius: 24px;
+            padding: 32px 28px;
+            transition: var(--apri-transition);
+            box-shadow: 0 8px 24px rgba(185, 228, 232, 0.22);
+            display: flex;
+            flex-direction: column;
             position: relative;
         }
 
         .feature-card:hover {
-            box-shadow: 0 8px 32px rgba(163, 109, 22, 0.10);
-            border-color: #a36d16;
-            transform: translateY(-6px) scale(1.03);
+            transform: translateY(-6px);
+            border-color: var(--apri-border-hover);
+            box-shadow: 0 16px 36px rgba(185, 228, 232, 0.4);
         }
 
-        .feature-icon {
-            font-size: 2.7rem;
-            color: #a36d16;
-            margin-bottom: 18px;
-            display: inline-block;
+        .feature-card-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .feature-icon-box {
+            width: 54px;
+            height: 54px;
+            border-radius: 16px;
+            background: var(--apri-cream);
+            border: 1.5px solid var(--apri-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            color: #236B73;
+            box-shadow: 0 4px 12px rgba(185, 228, 232, 0.3);
+            transition: var(--apri-transition);
+            margin: 0;
+        }
+
+        .feature-card:hover .feature-icon-box {
+            background: var(--apri-periwinkle);
+            transform: scale(1.06);
+        }
+
+        .feature-venture-badge {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #236B73;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            font-family: 'JetBrains Mono', monospace;
+            background: var(--apri-cream);
+            padding: 5px 12px;
+            border-radius: var(--apri-radius-pill);
+            border: 1px solid var(--apri-border);
+            margin: 0;
         }
 
         .feature-card h3 {
-            font-size: 1.3rem;
-            font-weight: 700;
-            color: #a36d16;
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--apri-ink);
+            margin-bottom: 8px;
+            letter-spacing: -0.01em;
+        }
+
+        .feature-card p.feature-desc {
+            color: var(--apri-text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
             margin-bottom: 14px;
         }
 
-        .feature-card p {
-            color: #555;
-            font-size: 1.05rem;
-            line-height: 1.7;
+        .feature-solve-tag {
+            background: #F8FAFA;
+            border-left: 3px solid #236B73;
+            padding: 10px 14px;
+            border-radius: 0 12px 12px 0;
+            font-size: 0.88rem;
+            color: var(--apri-ink);
+            line-height: 1.5;
+            margin-bottom: 18px;
         }
 
-        @media (max-width: 800px) {
-            .features-grid {
-                grid-template-columns: 1fr;
-                gap: 24px;
-            }
+        .feature-solve-tag strong {
+            color: #236B73;
+            font-weight: 700;
         }
 
-        /* Footer Styles */
-        footer {
-            background: #111;
-            color: #fff;
-            padding: 80px 0 0;
-            position: relative;
-            overflow: hidden;
-            max-width: 100vw !important;
-            overflow-x: hidden;
-        }
-
-        footer::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: linear-gradient(90deg, var(--accent-color), #fff);
-        }
-
-        .footer-content {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 40px;
-            max-width: 1300px;
-            margin: 0 auto;
-            padding: 0 24px;
-        }
-
-        .footer-section {
-            margin-bottom: 40px;
-        }
-
-        .footer-section h3 {
-            color: var(--accent-color);
-            font-size: 1.3rem;
-            margin-bottom: 24px;
-            position: relative;
-            padding-bottom: 12px;
-        }
-
-        .footer-section h3::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 40px;
-            height: 2px;
-            background: var(--accent-color);
-        }
-
-        .footer-section p {
-            color: #aaa;
-            line-height: 1.6;
-            margin-bottom: 16px;
-        }
-
-        .footer-section ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        .footer-section ul li {
-            margin-bottom: 12px;
-        }
-
-        .footer-section ul li a {
-            color: #aaa;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            display: flex;
+        .feature-link-btn {
+            margin-top: auto;
+            padding-top: 14px;
+            display: inline-flex;
             align-items: center;
-            gap: 8px;
-        }
-
-        .footer-section ul li a:hover {
-            color: var(--accent-color);
-            transform: translateX(5px);
-        }
-
-        .footer-section ul li a i {
-            font-size: 0.9rem;
-        }
-
-        .contact-info {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-
-        .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            color: #aaa;
-        }
-
-        .contact-item i {
-            color: var(--accent-color);
-            font-size: 1.2rem;
-        }
-
-        .social-links {
-            display: flex;
-            gap: 16px;
-            margin-top: 24px;
-        }
-
-        .social-links a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 50%;
-            color: #fff;
-            transition: all 0.3s ease;
-        }
-
-        .social-links a:hover {
-            background: var(--accent-color);
-            transform: translateY(-3px);
-        }
-
-        .copyright {
-            text-align: center;
-            padding: 24px;
-            background: rgba(0, 0, 0, 0.2);
-            margin-top: 60px;
-            position: relative;
-            display: flex;
             justify-content: space-between;
-            align-items: center;
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: #236B73;
+            text-decoration: none;
+            transition: var(--apri-transition);
+            border-top: 1px solid var(--apri-border-subtle);
         }
 
-        .copyright p {
-            color: #aaa;
-            margin: 0;
+        .feature-link-btn:hover {
+            color: var(--apri-ink);
+            padding-left: 3px;
         }
 
-        .developer-credit {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            color: #aaa;
-            font-size: 0.9rem;
+        /* ==========================================================================
+           FOUNDATION PILLARS SECTION (Simple 3-Column Values)
+           ========================================================================== */
+        .pillars-section {
+            padding: 70px 0 80px;
+            background: #FFFFFF;
+            border-top: 1.5px solid var(--apri-border-subtle);
+            border-bottom: 1.5px solid var(--apri-border-subtle);
         }
 
-        .developer-logo {
-            width: 24px;
-            height: 24px;
-            border-radius: 4px;
-            background: var(--accent-color);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #111;
-            font-weight: 600;
-            font-size: 0.8rem;
-        }
-
-        .last-updated {
-            color: #666;
-            font-size: 0.85rem;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .last-updated i {
-            color: var(--accent-color);
-            font-size: 0.9rem;
-        }
-
-        @media (max-width: 768px) {
-            .copyright {
-                flex-direction: column;
-                gap: 16px;
-                text-align: center;
-            }
-
-            .developer-credit,
-            .last-updated {
-                justify-content: center;
-            }
-        }
-
-        /* FAQ Section Styles */
-        .faq-section {
-            background: #fafbfc;
-            padding: 100px 0;
-            position: relative;
-            overflow: hidden;
-            max-width: 100vw !important;
-            overflow-x: hidden;
-        }
-
-        .faq-section::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, rgba(163, 109, 22, 0.03) 0%, rgba(163, 109, 22, 0.1) 100%);
-            z-index: 0;
-        }
-
-        .faq-container {
-            position: relative;
-            z-index: 1;
-            max-width: 1100px;
+        .pillars-container {
+            max-width: 1560px;
             margin: 0 auto;
-            padding: 0 24px;
+            padding: 0 48px;
         }
 
-        .faq-title {
-            text-align: center;
-            margin-bottom: 60px;
+        .pillars-header {
+            text-align: start;
+            /* max-width: 700px; */
+            margin: 0 auto 40px;
         }
 
-        .faq-title h2 {
-            font-size: 2.5rem;
-            color: var(--text-color);
-            margin-bottom: 16px;
-            position: relative;
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .pillar-card {
+            background: var(--apri-cream-bg);
+            border: 1.5px solid var(--apri-border);
+            border-radius: 20px;
+            padding: 34px 28px;
+            transition: var(--apri-transition);
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--apri-border-hover);
+            box-shadow: 0 12px 30px rgba(185, 228, 232, 0.35);
+        }
+
+        .pillar-num {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.82rem;
+            font-weight: 800;
+            color: #236B73;
+            letter-spacing: 1.5px;
+            margin-bottom: 14px;
             display: inline-block;
         }
 
-        .faq-title h2::after {
-            content: '';
-            position: absolute;
-            bottom: -8px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 60px;
-            height: 3px;
-            background: var(--accent-color);
-            border-radius: 2px;
+        .pillar-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--apri-ink);
+            margin-bottom: 10px;
         }
 
-        .faq-title p {
-            color: var(--subtext-color);
-            font-size: 1.1rem;
-            max-width: 600px;
+        .pillar-card p {
+            color: var(--apri-text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* ==========================================================================
+           MEET OUR MD SECTION
+           ========================================================================== */
+        .md-section {
+            padding: 70px 0 80px;
+            max-width: 1560px;
             margin: 0 auto;
+            padding-inline: 48px;
         }
 
-        .faq-grid {
+        .md-card {
+            background: linear-gradient(135deg, #FFFFFF 0%, var(--apri-cream) 100%);
+            border: 2px solid var(--apri-border);
+            border-radius: 32px;
+            padding: 44px;
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 24px;
-        }
-
-        .faq-card {
-            background: #fff;
-            border-radius: 16px;
-            padding: 24px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-            transition: all 0.3s ease;
-            border: 1px solid rgba(163, 109, 22, 0.1);
+            grid-template-columns: 300px 1fr;
+            gap: 44px;
+            align-items: center;
+            box-shadow: 0 20px 50px rgba(185, 228, 232, 0.3);
             position: relative;
             overflow: hidden;
         }
 
-        .faq-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 4px;
-            height: 0;
-            background: var(--accent-color);
-            transition: height 0.3s ease;
+        .md-photo-wrap {
+            position: relative;
+            border-radius: 26px;
+            overflow: hidden;
+            border: 2px solid var(--apri-border);
+            background: #FFFFFF;
+            box-shadow: 0 12px 35px rgba(185, 228, 232, 0.35);
         }
 
-        .faq-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
-        }
-
-        .faq-card:hover::before {
+        .md-photo-wrap img {
+            width: 100%;
             height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: var(--apri-transition);
         }
 
-        .faq-question {
-            font-weight: 600;
-            font-size: 1.1rem;
-            color: var(--text-color);
-            cursor: pointer;
+        .md-card:hover .md-photo-wrap img {
+            transform: scale(1.04);
+        }
+
+        .md-quote-icon {
+            font-size: 3.4rem;
+            color: #236B73;
+            line-height: 1;
+            margin-bottom: 16px;
+        }
+
+        .md-statement {
+            font-size: clamp(1.35rem, 2.3vw, 1.75rem);
+            font-weight: 500;
+            line-height: 1.5;
+            color: var(--apri-ink);
+            margin-bottom: 28px;
+        }
+
+        .md-statement span {
+            color: #2F3964;
+            font-weight: 800;
+        }
+
+        .md-meta {
+            border-top: 1.5px solid var(--apri-border);
+            padding-top: 22px;
             display: flex;
             align-items: center;
             justify-content: space-between;
+            flex-wrap: wrap;
             gap: 16px;
-            padding-right: 24px;
+        }
+
+        .md-name-title h4 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--apri-ink);
+            margin: 0;
+        }
+
+        .md-name-title span {
+            font-size: 0.9rem;
+            color: #236B73;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .md-badge-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #FFFFFF;
+            border: 1.5px solid var(--apri-border);
+            border-radius: var(--apri-radius-pill);
+            padding: 8px 18px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--apri-ink);
+            box-shadow: 0 4px 12px rgba(185, 228, 232, 0.25);
+        }
+
+        /* ==========================================================================
+           8. GRAND CTA BANNER (Color Combo: #EEEEEE & #B9E4E8)
+           ========================================================================== */
+        .cta-section {
+            max-width: 1440px;
+            margin: 0 auto 50px;
+            padding: 0 32px;
+        }
+
+        .cta-grand-card {
             position: relative;
+            border-radius: 32px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #FFFFFF 0%, #EEEEEE 100%);
+            border: 2px solid var(--apri-border);
+            padding: 38px 45px;
+            box-shadow: 0 18px 50px rgba(185, 228, 232, 0.35);
+            transform: translateZ(0);
+        }
+
+        /* ==========================================================================
+           ORBITAL VENTURE ECOSYSTEM ANIMATION (Color Combo: #EEEEEE & #B9E4E8)
+           ========================================================================== */
+        :root {
+            --orbit-radius: 175px;
+            --orbit-speed: 46s;
+        }
+
+        .cta-layout {
+            display: grid;
+            grid-template-columns: 1.05fr 1fr;
+            gap: 28px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-content h2 {
+            font-size: clamp(2.1rem, 3.8vw, 3.2rem);
+            font-weight: 400;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+            color: var(--apri-ink);
+            margin-bottom: 14px;
+        }
+
+        .cta-desc-wrap {
+            display: flex;
+            align-items: stretch;
+            gap: 14px;
+            margin-bottom: 24px;
+            max-width: 480px;
+        }
+
+        .cta-accent-bar {
+            width: 4px;
+            background: linear-gradient(180deg, #236B73 0%, #B9E4E8 100%);
+            border-radius: 4px;
+            flex-shrink: 0;
+        }
+
+        .cta-desc-wrap p {
+            color: var(--apri-ink-muted);
+            font-size: 1rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Orbit Ecosystem Stage - Generous, Crisp & Balanced */
+        .orbit-ecosystem-stage {
+            position: relative;
+            width: 100%;
+            max-width: 470px;
+            height: 440px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            user-select: none;
+        }
+
+        /* Center Hub (Static Circle) */
+        .orbit-center-hub {
+            position: absolute;
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 35%, #4eaeb6 0%, #236B73 65%, #184e54 100%);
+            box-shadow: 0 0 0 9px rgba(185, 228, 232, 0.45),
+                        0 0 0 20px rgba(185, 228, 232, 0.18),
+                        0 18px 40px rgba(35, 107, 115, 0.35);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            z-index: 10;
+            pointer-events: none;
+            padding: 8px;
+        }
+
+        .orbit-center-hub .hub-icon {
+            color: #FFFFFF;
+            font-size: 1.55rem;
+            margin-bottom: 4px;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
+        }
+
+        .orbit-center-hub .hub-label-sub {
+            font-size: 0.64rem;
+            font-weight: 700;
+            letter-spacing: 0.22em;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.2;
+            text-transform: uppercase;
+        }
+
+        .orbit-center-hub .hub-label-main {
+            font-size: 0.82rem;
+            font-weight: 800;
+            letter-spacing: 0.14em;
+            color: #FFFFFF;
+            line-height: 1.15;
+            text-transform: uppercase;
+        }
+
+        .orbit-center-hub .hub-divider {
+            width: 24px;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 2px;
+            margin-top: 5px;
+        }
+
+        /* Static Dashed Orbit Track & Subtle Node Markers */
+        .orbit-track-ring {
+            position: absolute;
+            width: calc(var(--orbit-radius) * 2);
+            height: calc(var(--orbit-radius) * 2);
+            border-radius: 50%;
+            border: 1.5px dashed rgba(35, 107, 115, 0.38);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .orbit-track-ring::after {
+            content: '';
+            position: absolute;
+            inset: -22px;
+            border-radius: 50%;
+            border: 1px solid rgba(185, 228, 232, 0.4);
+        }
+
+        .orbit-track-node {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #236B73;
+            border: 1.5px solid #FFFFFF;
+            box-shadow: 0 0 5px rgba(35, 107, 115, 0.5);
+            top: 50%;
+            left: 50%;
+        }
+
+        .orbit-track-node.n-1 { transform: translate(-50%, -50%) rotate(-90deg) translateX(var(--orbit-radius)); }
+        .orbit-track-node.n-2 { transform: translate(-50%, -50%) rotate(-30deg) translateX(var(--orbit-radius)); }
+        .orbit-track-node.n-3 { transform: translate(-50%, -50%) rotate(30deg) translateX(var(--orbit-radius)); }
+        .orbit-track-node.n-4 { transform: translate(-50%, -50%) rotate(90deg) translateX(var(--orbit-radius)); }
+        .orbit-track-node.n-5 { transform: translate(-50%, -50%) rotate(150deg) translateX(var(--orbit-radius)); }
+        .orbit-track-node.n-6 { transform: translate(-50%, -50%) rotate(210deg) translateX(var(--orbit-radius)); }
+
+        /* Rotating Satellites Layer */
+        .orbit-rotator {
+            position: absolute;
+            inset: 0;
+            animation: orbitSpin var(--orbit-speed) linear infinite;
+            transform-origin: center center;
+            z-index: 5;
+            will-change: transform;
+        }
+
+        .orbit-slot {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            transform: rotate(var(--sat-angle));
+        }
+
+        .orbit-counter-align {
+            position: absolute;
+            top: 0;
+            left: 0;
+            transform: translateX(var(--orbit-radius)) rotate(calc(-1 * var(--sat-angle)));
+        }
+
+        .orbit-counter-spin {
+            position: absolute;
+            top: 0;
+            left: 0;
+            animation: orbitCounter var(--orbit-speed) linear infinite;
+            transform-origin: center center;
+            will-change: transform;
+        }
+
+        @keyframes orbitSpin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes orbitCounter {
+            from { transform: translate(-50%, -50%) rotate(0deg); }
+            to { transform: translate(-50%, -50%) rotate(-360deg); }
+        }
+
+        /* Hover Pause for Reading & Clicking */
+        .orbit-ecosystem-stage:hover .orbit-rotator,
+        .orbit-ecosystem-stage:hover .orbit-counter-spin {
+            animation-play-state: paused;
+        }
+
+        /* Clean Circular Venture Satellites (Planetary Badges) */
+        .orbit-circle-card {
+            width: 86px;
+            height: 86px;
+            border-radius: 50%;
+            background: #FFFFFF;
+            border: 2px solid rgba(185, 228, 232, 0.85);
+            box-shadow: 0 5px 16px rgba(35, 107, 115, 0.13), 0 1px 3px rgba(0, 0, 0, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            text-decoration: none;
+            transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+                        box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+                        border-color 0.25s ease;
+            cursor: pointer;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
+        .orbit-circle-card:hover {
+            transform: scale(1.15);
+            border-color: #236B73;
+            box-shadow: 0 12px 28px rgba(35, 107, 115, 0.28);
+            z-index: 25;
+        }
+
+        .orbit-circle-logo {
+            max-width: 66%;
+            max-height: 66%;
+            object-fit: contain;
+            transition: transform 0.25s ease;
+            filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.06));
+        }
+
+        .orbit-circle-card:hover .orbit-circle-logo {
+            transform: scale(1.08);
+        }
+
+        .orbit-card-tooltip {
+            position: absolute;
+            bottom: -32px;
+            left: 50%;
+            transform: translateX(-50%) translateY(4px);
+            background: #141726;
+            color: #FFFFFF;
+            padding: 4px 11px;
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            white-space: nowrap;
+            pointer-events: none;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            border: 1px solid rgba(185, 228, 232, 0.3);
+            z-index: 30;
+        }
+
+        .orbit-circle-card:hover .orbit-card-tooltip {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* ==========================================================================
+           FAQ SECTION (Simple, Clean, Minimalist Accordion)
+           ========================================================================== */
+        .faq-section {
+            padding: 70px 0 90px;
+            border-top: 1.5px solid var(--apri-border-subtle);
+            background: var(--apri-cream-bg);
+        }
+
+        .faq-container {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .faq-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 35px;
+        }
+
+        .faq-header h2 {
+            font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+            font-weight: 400;
+            color: var(--apri-ink);
+            line-height: 1.12;
+            margin-bottom: 10px;
+            letter-spacing: -0.02em;
+        }
+
+        .faq-list-simple {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .faq-item {
+            background: #FFFFFF;
+            border: 1.5px solid var(--apri-border);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: var(--apri-transition);
+            box-shadow: 0 4px 14px rgba(185, 228, 232, 0.18);
+        }
+
+        .faq-item:hover {
+            border-color: var(--apri-border-hover);
+        }
+
+        .faq-question {
+            padding: 18px 22px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            user-select: none;
+            gap: 16px;
+            background: #FFFFFF;
+            transition: background 0.25s ease;
+        }
+
+        .faq-question span {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--apri-ink);
+            line-height: 1.4;
         }
 
         .faq-question i {
-            color: var(--accent-color);
-            font-size: 1.2rem;
+            color: #236B73;
+            font-size: 0.9rem;
             transition: transform 0.3s ease;
+            flex-shrink: 0;
         }
 
-        .faq-card.active .faq-question i {
+        .faq-item.active .faq-question i {
             transform: rotate(180deg);
         }
 
         .faq-answer {
-            color: var(--subtext-color);
-            margin-top: 16px;
-            padding-top: 16px;
-            border-top: 1px solid rgba(0, 0, 0, 0.05);
-            display: none;
-            animation: fadeIn 0.3s ease;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1), padding 0.3s ease;
+            color: var(--apri-text-muted);
+            font-size: 0.94rem;
+            line-height: 1.65;
+            padding: 0 22px;
+            background: #FFFFFF;
         }
 
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(-10px);
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+            padding: 0 22px 18px;
+        }
+
+        /* ==========================================================================
+           RESPONSIVE BREAKPOINTS
+           ========================================================================== */
+        @media (max-width: 1200px) {
+            .about-hero {
+                background-position: 70% center;
             }
 
-            to {
-                opacity: 1;
-                transform: translateY(0);
+            .md-card {
+                grid-template-columns: 1fr;
+                gap: 50px;
+                padding-inline: 32px;
             }
-        }
 
-        .faq-card.active .faq-answer {
-            display: block;
-        }
-
-        @media (max-width: 768px) {
-            .faq-grid {
+            .pillars-grid {
                 grid-template-columns: 1fr;
             }
 
-            .faq-title h2 {
-                font-size: 2rem;
+            .stats-glass-card {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
             }
         }
 
-        /* Responsive Styles */
-        @media (max-width: 1200px) {
-            .container {
-                max-width: 100%;
-                padding: 0 40px;
+        @media (max-width: 991px) {
+            .about-hero {
+                min-height: auto;
+                padding: 130px 0 80px;
+                background-position: 80% center;
             }
 
-            .hero-text h1 {
+            .hero-content-col {
+                max-width: 100%;
+                background: rgba(255, 255, 255, 0.65);
+                backdrop-filter: blur(14px);
+                -webkit-backdrop-filter: blur(14px);
+                padding: 36px 30px;
+                border-radius: 28px;
+                border: 1px solid rgba(255, 255, 255, 0.85);
+                box-shadow: 0 15px 35px rgba(185, 228, 232, 0.25);
+            }
+
+            .cta-layout {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                text-align: center;
+            }
+
+            .cta-desc-wrap {
+                margin-inline: auto;
+                text-align: left;
+            }
+
+            .cta-content p {
+                margin-inline: auto;
+            }
+
+            .cta-layout .btn-row {
+                justify-content: center;
+            }
+
+            :root {
+                --orbit-radius: 155px;
+            }
+
+            .orbit-ecosystem-stage {
+                max-width: 420px;
+                height: 400px;
+                margin: 10px auto 0;
+            }
+
+            .orbit-center-hub {
+                width: 125px;
+                height: 125px;
+            }
+
+            .orbit-circle-card {
+                width: 76px;
+                height: 76px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            :root {
+                --orbit-radius: 132px;
+                --orbit-speed: 40s;
+            }
+
+            .cta-section {
+                margin: 0 auto 35px;
+                padding: 0 16px;
+            }
+
+            .cta-grand-card {
+                padding: 28px 18px;
+            }
+
+            .about-hero {
+                padding: 120px 0 60px;
+            }
+
+            .hero-topline {
                 font-size: 2.4rem;
             }
 
-            .hero-text h2 {
-                font-size: 1.8rem;
+            .hero-accent {
+                font-size: 2.8rem;
             }
 
-            .features-grid {
-                gap: 24px;
-            }
-        }
-
-        @media (max-width: 992px) {
-            .hero {
-                flex-direction: column;
-                text-align: center;
-                padding: 60px 0;
+            .about-hero-container, .pillars-container, .md-card, .faq-container {
+                padding-inline: 20px;
             }
 
-            .hero-text {
-                margin-bottom: 40px;
+            .stats-glass-card {
+                grid-template-columns: 1fr;
+                gap: 20px;
             }
 
-            .hero-image {
-                max-width: 80%;
-                margin: 0 auto;
-            }
-
-            .nav-links {
+            .stat-col:not(:last-child)::after {
                 display: none;
             }
 
-            .mobile-menu-btn {
-                display: block;
-            }
-
-            .features-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .faq-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .footer-content {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 768px) {
-            .container {
-                padding: 0 24px;
-            }
-
-            .hero-text h1 {
-                font-size: 1.8rem;
-            }
-
-            .hero-text h2 {
-                font-size: 1.4rem;
-            }
-
-            .hero-text ul li {
-                font-size: 0.9rem;
+            .stats-section-wrap {
+                padding: 0 20px;
+                margin: -15px auto 50px;
             }
 
             .features-grid {
                 grid-template-columns: 1fr;
             }
 
-            .feature-card {
-                padding: 24px;
+            .md-card {
+                padding: 32px 24px;
             }
 
-            .footer-content {
-                grid-template-columns: 1fr;
+            .orbit-ecosystem-stage {
+                max-width: 350px;
+                height: 340px;
             }
 
-            .copyright {
-                flex-direction: column;
-                gap: 16px;
-                text-align: center;
+            .orbit-center-hub {
+                width: 110px;
+                height: 110px;
             }
 
-            .login-modal {
-                width: 95%;
-                padding: 20px;
-                max-height: 85vh;
+            .orbit-center-hub .hub-icon {
+                font-size: 1.25rem;
             }
 
-            .modal-header {
-                margin-bottom: 16px;
+            .orbit-center-hub .hub-label-sub {
+                font-size: 0.52rem;
             }
 
-            .modal-header h2 {
-                font-size: 1.2rem;
+            .orbit-center-hub .hub-label-main {
+                font-size: 0.68rem;
             }
 
-            .login-options {
-                gap: 12px;
+            .orbit-circle-card {
+                width: 66px;
+                height: 66px;
             }
 
-            .login-option {
-                padding: 12px;
-            }
-
-            .login-option i {
-                font-size: 1.2rem;
-            }
-
-            .option-title {
-                font-size: 0.9rem;
-            }
-
-            .option-description {
-                font-size: 0.8rem;
-            }
-
-            .close-modal {
-                padding: 4px;
-                font-size: 1.2rem;
+            .orbit-circle-logo {
+                max-width: 65%;
+                max-height: 65%;
             }
         }
 
         @media (max-width: 576px) {
-            .container {
-                padding: 0 16px;
+            .about-hero {
+                padding: 110px 0 50px;
+                background-position: 85% center;
             }
 
-            .hero-text,
-            .hero-image {
-                max-width: 100% !important;
+            .hero-content-col {
+                padding: 24px 18px;
             }
 
-            .features-grid {
-                max-width: 100% !important;
+            .hero-topline {
+                font-size: 2.1rem;
             }
 
-            .faq-grid {
-                max-width: 100% !important;
-            }
-
-            .footer-content {
-                max-width: 100% !important;
-            }
-
-            /* Make flex containers stack vertically */
-            .hero .container {
-                flex-direction: column !important;
-            }
-
-            .registration-process .container {
-                flex-direction: column !important;
-            }
-
-            .meet-md .container {
-                flex-direction: column !important;
-            }
-
-            .support-section .container {
-                flex-direction: column !important;
-            }
-
-            .nav-right {
-                flex-direction: column !important;
-                align-items: center !important;
-                gap: 12px !important;
-            }
-
-            .nav-left {
-                flex-direction: column !important;
-                align-items: center !important;
-                gap: 12px !important;
-            }
-
-            .login-option {
-                flex-direction: column !important;
-                text-align: center !important;
-            }
-
-            .login-option i {
-                margin-bottom: 8px !important;
-            }
-
-            .contact-item {
-                flex-direction: column !important;
-                text-align: center !important;
-                gap: 8px !important;
-            }
-
-            .social-links {
-                justify-content: center !important;
-            }
-
-            .developer-credit {
-                flex-direction: column !important;
-                align-items: center !important;
-                gap: 8px !important;
-            }
-
-            .copyright {
-                flex-direction: column !important;
-                gap: 12px !important;
-                text-align: center !important;
-            }
-
-            .last-updated {
-                justify-content: center !important;
+            .hero-accent {
+                font-size: 2.5rem;
             }
         }
 
-        @media (max-width: 400px) {
-            .hero-text h1 {
-                font-size: 1.3rem;
+        @media (max-width: 480px) {
+            :root {
+                --orbit-radius: 115px;
             }
 
-            .hero-text h2 {
-                font-size: 1.1rem;
+            .orbit-ecosystem-stage {
+                max-width: 310px;
+                height: 300px;
             }
 
-            .hero-text ul li {
-                font-size: 0.8rem;
+            .orbit-circle-card {
+                width: 56px;
+                height: 56px;
             }
 
-            .btn {
-                font-size: 0.85rem;
-                padding: 8px 16px;
+            .orbit-center-hub {
+                width: 96px;
+                height: 96px;
             }
 
-            .feature-card {
-                padding: 16px;
+            .orbit-center-hub .hub-icon {
+                font-size: 1.05rem;
             }
 
-            .feature-card h3 {
-                font-size: 1rem;
+            .orbit-center-hub .hub-label-sub {
+                font-size: 0.48rem;
             }
 
-            .feature-card p {
-                font-size: 0.85rem;
-            }
-
-            .login-modal {
-                padding: 16px;
-                width: 92%;
-            }
-
-            .modal-header h2 {
-                font-size: 1rem;
-            }
-
-            .login-option {
-                padding: 10px;
-            }
-
-            .option-title {
-                font-size: 0.85rem;
-            }
-
-            .option-description {
-                font-size: 0.75rem;
-            }
-
-            /* Additional mobile-specific flex adjustments */
-            .hero-image img {
-                max-width: 100% !important;
-                height: auto !important;
-            }
-
-            .registration-process img {
-                max-width: 100% !important;
-                height: auto !important;
-            }
-
-            .meet-md img {
-                max-width: 100% !important;
-                height: auto !important;
-            }
-        }
-
-        /* Mobile Menu */
-        .mobile-menu-btn {
-            display: none;
-            background: none;
-            border: none;
-            color: var(--text-color);
-            font-size: 1.5rem;
-            cursor: pointer;
-            padding: 8px;
-        }
-
-        .mobile-menu {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.9);
-            z-index: 1000;
-            padding: 80px 24px 24px;
-            max-width: 100vw !important;
-            overflow-x: hidden;
-        }
-
-        .mobile-menu.active {
-            display: block;
-        }
-
-        .mobile-menu-close {
-            position: absolute;
-            top: 24px;
-            right: 24px;
-            background: none;
-            border: none;
-            color: #fff;
-            font-size: 1.5rem;
-            cursor: pointer;
-        }
-
-        .mobile-nav-links {
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-        }
-
-        .mobile-nav-links a {
-            color: #fff;
-            text-decoration: none;
-            font-size: 1.2rem;
-            padding: 12px 0;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .mobile-nav-links a i {
-            color: var(--accent-color);
-        }
-
-        @media (max-width: 992px) {
-            .mobile-menu-btn {
-                display: block;
+            .orbit-center-hub .hub-label-main {
+                font-size: 0.62rem;
             }
         }
     </style>
 </head>
 
 <body>
-    <!-- Header -->
-<?php include '../components/navbar.php'; ?>
 
-    <!-- Login Modal -->
-    <div class="modal-overlay" id="loginModal">
-        <div class="login-modal">
-            <div class="modal-header">
-                <h2>Choose Login Type</h2>
-                <button class="close-modal" onclick="closeLoginModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-            <div class="login-options">
-                <a href="../customer" class="login-option">
-                    <i class="fas fa-user-circle"></i>
-                    <div class="option-content">
-                        <div class="option-title">Login as Customer</div>
-                        <div class="option-description">Access your investment dashboard</div>
-                    </div>
-                </a>
-                <a href="../promoter/" class="login-option">
-                    <i class="fas fa-user-tie"></i>
-                    <div class="option-content">
-                        <div class="option-title">Login as Promoter</div>
-                        <div class="option-description">Manage your promoter account</div>
-                    </div>
-                </a>
-                <div style="text-align: center; margin-top: 20px; padding-top: 20px; border-top: 1px solid #eee;">
-                    <!-- <p style="color: var(--subtext-color); margin-bottom: 15px;">Don't have an account? <a href="https://lb.liyasgoldsavings.in//refer?id=GDP0001&ref=NTAw" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">Register Now</a></p> -->
-                </div>
-            </div>
-        </div>
-    </div>
+    <!-- Ambient Glow Tracker -->
+    <div class="apri-cursor-glow" id="cursorGlow"></div>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:40px;">
-            <div class="hero-text">
-                <h2>Empowering Your Financial Future</h2>
-                <h1>Grow Your Wealth with Golden Dream</h1>
-                <ul>
-                    <li>✔ <span>Secure, trusted investment schemes</span></li>
-                    <li>✔ <span>Flexible payment options</span></li>
-                    <li>✔ <span>Expert financial guidance</span></li>
-                    <li>✔ <span>24/7 customer support</span></li>
-                </ul>
-                <div class="price">Start from just <span style="color:#000;font-weight:700;">₹1000</span> <span class="sub-price">minimum investment</span></div>
-                <!-- <a href="https://lb.liyasgoldsavings.in//refer?id=GDP0001&ref=NTAw" class="btn">Start Your Journey</a> -->
-            </div>
-            <div class="hero-image">
-                <img src="./landing_assets/images/hero.gif" alt="Golden Dream Platform">
-            </div>
-        </div>
-    </section>
+    <!-- Header Navigation (Apricode Top Bar) -->
+    <?php include __DIR__ . '/../components/navbar.php'; ?>
 
-    <!-- Features Section -->
-    <section class="features" id="features">
-        <div class="container">
-            <div class="section-title">
-                <h2>Why Choose Golden Dream?</h2>
-                <p>Discover the benefits of joining our platform and how we can help you achieve your financial goals.</p>
-            </div>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3>Secure Investments</h3>
-                    <p>Your investments are protected with our state-of-the-art security measures and transparent processes.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Growth Opportunities</h3>
-                    <p>Access a variety of investment schemes designed to maximize your returns and grow your wealth.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-hand-holding-usd"></i>
-                    </div>
-                    <h3>Flexible Payments</h3>
-                    <p>Choose from multiple payment options and manage your investments with ease through our platform.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <!-- ==========================================================================
+         ABOUT HERO SECTION (Scenic Mountain Vista Backdrop)
+         ========================================================================== -->
+    <section class="about-hero">
+        <div class="about-hero-container">
+            <div class="hero-content-col">
+                <h1 class="hero-headline">
+                    <span class="hero-topline">About Liyas</span><br>
+                    <span class="hero-accent">International</span>
+                </h1>
+                <p class="hero-lead">
+                    Liyas International unites purpose-driven enterprises across fine jewelry, tech education, digital agency, modern home living, and packaged drinking water—delivering certified quality, innovation, and generational value.
+                </p>
 
-    <!-- CTA Section -->
-    <section class="cta">
-        <div class="container">
-            <h2>Ready to Start Your Investment Journey?</h2>
-            <p>Join thousands of satisfied investors who have already discovered the benefits of Golden Dream.</p>
-            <!-- <a href="https://lb.liyasgoldsavings.in//refer?id=GDP0001&ref=NTAw" class="btn">Sign Up Now</a> -->
-        </div>
-    </section>
-
-    <!-- Registration Process Section -->
-    <section class="registration-process" style="background:#f7f7fa; padding: 80px 0;">
-        <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:40px;">
-            <div style="flex:1.2;">
-                <h2 style="font-size:2.3rem;font-weight:700;margin-bottom:32px;color:#111;">Register with Golden Dream in 3 easy steps</h2>
-                <div style="border-left:3px solid #111;padding-left:18px;margin-bottom:32px;">
-                    <div style="margin-bottom:32px;">
-                        <span style="font-size:1.3rem;font-weight:600;color:#111;">1. Create your account</span>
-                    </div>
-                    <div style="margin-bottom:32px;">
-                        <span style="font-size:1.3rem;font-weight:600;color:#a36d16;">2. Complete your profile</span>
-                        <div style="color:#555;font-size:1rem;margin-top:8px;max-width:420px;">Fill in your personal and financial details to unlock personalized investment opportunities. Your information is always secure with us.</div>
-                    </div>
-                    <div style="margin-bottom:32px;">
-                        <span style="font-size:1.3rem;font-weight:600;color:#111;">3. Start investing</span>
-                    </div>
-                </div>
-                <!-- <a href="https://lb.liyasgoldsavings.in//refer?id=GDP0001&ref=NTAw" class="btn" style="margin-top:12px;">Get started</a> -->
-            </div>
-            <div style="flex:1;display:flex;align-items:center;justify-content:center;">
-                <div style="background:#fff;border-radius:24px;padding:32px 24px;box-shadow:0 8px 32px rgba(0,0,0,0.08);display:flex;align-items:center;justify-content:center;min-width:320px;min-height:320px;">
-                    <img src="./landing_assets/images/register.png" alt="Register with Golden Dream" style="max-width:260px;border-radius:16px;">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Meet Our MD Section -->
-    <section class="meet-md" style="background:#fff; padding: 80px 0;">
-        <div class="container" style="display:flex;align-items:center;gap:48px;">
-            <div style="flex:1;position:relative;min-width:320px;max-width:400px;">
-                <div style="position:relative;z-index:2;">
-                    <a href="https://www.linkedin.com/in/sameer-akbar-27966033b/" target="_blank" style="display: block; cursor: pointer;">
-                        <img src="./landing_assets/images/sameer.png" alt="Sameer Akbar, MD" style="width:80%;border-radius:18px;filter:grayscale(1);transition: filter 0.3s ease;" onmouseover="this.style.filter='grayscale(0)'" onmouseout="this.style.filter='grayscale(1)'">
+                <div class="hero-btn-row">
+                    <a href="#ventures-overview" class="btn-apri-primary">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Explore Verticals</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#leadership" class="btn-apri-glass">
+                        <span>Our Leadership</span>
                     </a>
                 </div>
-                <!-- Geometric overlays -->
-                <div style="position:absolute;top:30px;left:30px;width:60px;height:60px;background:#e6ff00;z-index:1;opacity:0.7;"></div>
-                <div style="position:absolute;bottom:40px;right:20px;width:40px;height:40px;background:#111;z-index:1;opacity:0.7;"></div>
-                <div style="position:absolute;bottom:10px;left:60px;width:30px;height:30px;background:#e6ff00;z-index:1;opacity:0.7;"></div>
             </div>
-            <div style="flex:2;">
-                <div style="color:#a36d16;font-size:2.5rem;line-height:1;">&#10077;</div>
-                <div style="font-size:2rem;font-weight:500;color:#222;margin-bottom:32px;max-width:700px;">
-                    At <span style="color:#a36d16;font-weight:600;">Golden Dream</span>, our mission is to <span style="color:#a36d16;font-weight:600;">empower every individual</span> to achieve financial freedom. We believe in <span style="color:#a36d16;font-weight:600;">trust, transparency,</span> and <span style="color:#a36d16;font-weight:600;">growth for all</span>.
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         FLOATING IMPACT STATS BAR (#EEEEEE & #B9E4E8)
+         ========================================================================== -->
+    <section class="stats-section-wrap">
+        <div class="stats-glass-card">
+            <div class="stat-col">
+                <span class="stat-value">05+</span>
+                <span class="stat-title">Business Verticals</span>
+            </div>
+            <div class="stat-col">
+                <span class="stat-value">50,000+</span>
+                <span class="stat-title">Customers & Learners</span>
+            </div>
+            <div class="stat-col">
+                <span class="stat-value">100%</span>
+                <span class="stat-title">Certified Standards</span>
+            </div>
+            <div class="stat-col">
+                <span class="stat-value">01</span>
+                <span class="stat-title">Shared Vision</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         OUR IMPACT VERTICALS (Clean, Short, Direct)
+         ========================================================================== -->
+    <section class="features-section" id="ventures-overview">
+        <div class="features-header">
+            <h2 class="section-title">
+                Diverse Verticals,<br>
+                <span class="apri-gradient-text">One Standard of Trust</span>
+            </h2>
+            <!-- <p class="section-desc">
+                Purpose-built enterprises designed to solve real-world industry challenges.
+            </p> -->
+        </div>
+
+        <div class="features-grid">
+            <!-- 1. Liyas Gold & Diamonds -->
+            <div class="feature-card">
+                <div class="feature-card-header">
+                    <div class="feature-icon-box">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <span class="feature-venture-badge">Fine Jewellery</span>
                 </div>
-                <div style="margin-top:32px;border-top:1px solid #eee;padding-top:18px;">
-                    <div style="font-weight:700;font-size:1.1rem;color:#222;">Sameer Akbar</div>
-                    <div style="color:#a36d16;font-weight:600;">Managing Director</div>
-                    <div style="color:#555;font-size:1rem;">Visionary leader dedicated to helping you build a brighter financial future with Golden Dream.</div>
+                <h3>Liyas Gold & Diamonds</h3>
+                <p class="feature-desc">100% BIS 916 hallmarked pure gold and certified diamonds with complete pricing transparency.</p>
+                <a href="https://liyasgoldanddiamonds.com/" target="_blank" rel="noopener" class="feature-link-btn">
+                    <span>Visit Website</span>
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+
+            <!-- 2. GD Edu Tech -->
+            <div class="feature-card">
+                <div class="feature-card-header">
+                    <div class="feature-icon-box">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <span class="feature-venture-badge">Tech Education</span>
+                </div>
+                <h3>GD Edu Tech</h3>
+                <p class="feature-desc">ISO & MSME certified practical bootcamps in Full Stack, UI/UX, and Architecture for career readiness.</p>
+                <a href="https://gdedutech.com/" target="_blank" rel="noopener" class="feature-link-btn">
+                    <span>Visit Website</span>
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+
+            <!-- 3. The Brand Weave -->
+            <div class="feature-card">
+                <div class="feature-card-header">
+                    <div class="feature-icon-box">
+                        <i class="fas fa-bezier-curve"></i>
+                    </div>
+                    <span class="feature-venture-badge">Digital Agency</span>
+                </div>
+                <h3>The Brand Weave</h3>
+                <p class="feature-desc">Full-service digital agency delivering brand identity, high-performance web apps, and targeted growth.</p>
+                <a href="https://thebrandweave.com/" target="_blank" rel="noopener" class="feature-link-btn">
+                    <span>Visit Website</span>
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+
+            <!-- 4. Liyas Furniture and Electronics -->
+            <div class="feature-card">
+                <div class="feature-card-header">
+                    <div class="feature-icon-box">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <span class="feature-venture-badge">Home Living</span>
+                </div>
+                <h3>Liyas Furniture & Electronics</h3>
+                <p class="feature-desc">Curated showroom featuring handcrafted living furniture, smart LED TVs, and home appliances.</p>
+                <a href="https://www.liyaselectronicsandfurniture.com/" target="_blank" rel="noopener" class="feature-link-btn">
+                    <span>Visit Website</span>
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+
+            <!-- 5. Liyas Mineral Water -->
+            <div class="feature-card">
+                <div class="feature-card-header">
+                    <div class="feature-icon-box">
+                        <i class="fas fa-bottle-water"></i>
+                    </div>
+                    <span class="feature-venture-badge">Pure Hydration</span>
+                </div>
+                <h3>Liyas Mineral Water</h3>
+                <p class="feature-desc">Scientific multi-stage RO+UV purified drinking water bottled with automated contactless hygiene.</p>
+                <a href="https://liyasinternational.com/" target="_blank" rel="noopener" class="feature-link-btn">
+                    <span>Visit Website</span>
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         FOUNDATION PILLARS (Clean 3-Card Value Grid)
+         ========================================================================== -->
+    <section class="pillars-section" id="pillars">
+        <div class="pillars-container">
+            <div class="pillars-header">
+                <h2 class="section-title">
+                    Built on <br>
+                    <span class="apri-gradient-text">Principles That Endure</span>
+                </h2>
+            </div>
+
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <span class="pillar-num">01 / INTEGRITY</span>
+                    <h3>Certified Standards</h3>
+                    <p>Strict statutory compliance across all ventures—including 100% BIS gold hallmarking, ISO certifications, and health lab accreditations.</p>
+                </div>
+
+                <div class="pillar-card">
+                    <span class="pillar-num">02 / PURPOSE</span>
+                    <h3>Problem-First Focus</h3>
+                    <p>Engineering practical, accessible solutions designed around genuine consumer needs, cutting out friction and delivering direct value.</p>
+                </div>
+
+                <div class="pillar-card">
+                    <span class="pillar-num">03 / TRUST</span>
+                    <h3>Generational Value</h3>
+                    <p>Prioritizing long-term relationships, ethical transparency, and sustainable community stewardship over short-term gains.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Support Section -->
-    <section class="support-section" style="background:#fff; padding: 80px 0;">
-        <div class="container" style="display:flex;align-items:center;gap:48px;">
-            <div style="flex:1.2;">
-                <h2 style="font-size:2.3rem;font-weight:700;margin-bottom:32px;color:#222;">We're here for you 24/7</h2>
-                <ul style="list-style:none;padding:0;margin:0;">
-                    <li style="margin-bottom:22px;display:flex;align-items:flex-start;gap:12px;">
-                        <span style="color:#00b67a;font-size:1.3rem;">✔</span>
-                        <span style="font-size:1.1rem;color:#222;">Reach us on live chat, phone, or email—whenever you need help.</span>
-                    </li>
-                    <li style="margin-bottom:22px;display:flex;align-items:flex-start;gap:12px;">
-                        <span style="color:#00b67a;font-size:1.3rem;">✔</span>
-                        <span style="font-size:1.1rem;color:#222;">No long waits—our team resolves most issues within minutes.</span>
-                    </li>
-                    <li style="margin-bottom:22px;display:flex;align-items:flex-start;gap:12px;">
-                        <span style="color:#00b67a;font-size:1.3rem;">✔</span>
-                        <span style="font-size:1.1rem;color:#222;">Support in 10+ languages for a smooth experience, wherever you are.</span>
-                    </li>
-                </ul>
+    <!-- ==========================================================================
+         LEADERSHIP / MEET OUR MD (Clean & Dignified, No LinkedIn)
+         ========================================================================== -->
+    <section class="md-section" id="leadership">
+        <div class="md-card">
+            <div class="md-photo-wrap">
+                <img src="./landing_assets/images/sameer.png" alt="Sameer Akbar - Managing Director" loading="lazy">
             </div>
-            <div style="flex:1;display:flex;align-items:center;justify-content:center;position:relative;min-width:380px;">
-                <!-- Geometric accent -->
-                <div style="position:absolute;top:0;left:30px;width:260px;height:320px;background:#e6ff00;border-radius:24px;z-index:0;"></div>
-                <!-- Chat UI -->
-                <div style="position:relative;z-index:2;">
-                    <div style="display:flex;align-items:center;gap:16px;margin-bottom:18px;">
-                        <img src="https://cdn.dribbble.com/userupload/41685542/file/original-4b859c8a666e90fc4624a44648c1f886.gif" alt="Support Agent" style="width:56px;height:56px;border-radius:50%;border:4px solid #a36d16;object-fit:cover;">
-                        <div style="background:#f7f7fa;padding:16px 22px;border-radius:14px;font-size:1.08rem;color:#222;box-shadow:0 2px 8px rgba(0,0,0,0.04);max-width:260px;">Hey, can you tell me how to start investing?</div>
+
+            <div class="md-content">
+                <div class="md-quote-icon">&#10077;</div>
+                <div class="md-statement">
+                    At <span>Liyas International</span>, our mission is to unite foundational industries—from <span>precious commodities and education</span> to <span>modern living and technology</span>—under an unwavering standard of <span>trust, innovation, and long-term customer value</span>.
+                </div>
+                <div class="md-meta">
+                    <div class="md-name-title">
+                        <h4>Sameer Akbar</h4>
+                        <span>Managing Director & Founder</span>
                     </div>
-                    <div style="display:flex;align-items:center;gap:16px;">
-                        <div style="background:#111;padding:16px 22px;border-radius:14px;font-size:1.08rem;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,0.08);max-width:260px;">
-                            Absolutely! Our team will guide you through every step. If you need help, just ask anytime.
+                    <div class="md-badge-pill">
+                        <i class="fas fa-shield-alt" style="color: #236B73;"></i>
+                        <span>Executive Leadership</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         CALL TO ACTION: GRAND CTA BANNER & ORBITAL VENTURE ECOSYSTEM
+         ========================================================================== -->
+    <div class="cta-section" id="gold-savings">
+        <div class="cta-grand-card">
+            <div class="cta-layout">
+                <div class="cta-content">
+                    <h2>
+                       Grow With Us<br>
+                        <span class="apri-gradient-text">Build Something</span>
+                        <span class="apri-gradient-text1"> Extraordinary</span>
+                    </h2>
+                    <div class="cta-desc-wrap">
+                        <span class="cta-accent-bar"></span>
+                        <p>
+                            Discover the LIYAS ecosystem, explore our diverse businesses and connect with us to create meaningful opportunities through collaboration and shared growth.
+                        </p>
+                    </div>
+                    <div class="btn-row" style="display: flex; gap: 16px; flex-wrap: wrap;">
+                        <!-- <a href="javascript:void(0)" onclick="openLoginModal()" class="btn-apri-primary">
+                            <i class="fa-solid fa-coins"></i>
+                            <span>Gold Savings Portal</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a> -->
+                        <!-- <a href="https://liyasgoldanddiamonds.com/" target="_blank" rel="noopener noreferrer" class="btn-apri-glass">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Jewelry Store</span>
+                        </a> -->
+                    </div>
+                </div>
+
+                <!-- Orbital Venture Ecosystem Interactive Stage -->
+                <div class="orbit-ecosystem-stage" aria-label="Our Venture Ecosystem interactive orbital display">
+                    <!-- Center Hub (Static, Never Tilts) -->
+                    <div class="orbit-center-hub">
+                        <div class="hub-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <div class="hub-label-sub">OUR</div>
+                        <div class="hub-label-main">VENTURE</div>
+                        <div class="hub-label-main">ECOSYSTEM</div>
+                        <div class="hub-divider"></div>
+                    </div>
+
+                    <!-- Orbit Track Ring (Static subtle dashed circle with accent nodes) -->
+                    <div class="orbit-track-ring">
+                        <span class="orbit-track-node n-1" title="The Brandweave node"></span>
+                        <span class="orbit-track-node n-2" title="GD Edu Tech node"></span>
+                        <span class="orbit-track-node n-3" title="Liyas Property &amp; Builders node"></span>
+                        <span class="orbit-track-node n-4" title="GD Store node"></span>
+                        <span class="orbit-track-node n-5" title="Liyas International node"></span>
+                        <span class="orbit-track-node n-6" title="Liyas Gold &amp; Diamonds node"></span>
+                    </div>
+
+                    <!-- Slow, Smooth Revolving Circular Orbit Satellites -->
+                    <div class="orbit-rotator">
+                        <!-- 1. The Brandweave (Top / 12 o'clock) -->
+                        <div class="orbit-slot" style="--sat-angle: -90deg;">
+                            <div class="orbit-counter-align">
+                                <div class="orbit-counter-spin">
+                                    <a href="https://thebrandweave.com/" target="_blank" rel="noopener noreferrer" class="orbit-circle-card" title="The Brandweave - Digital &amp; Creative Solutions">
+                                        <img src="landing_assets/images/gdlogo5.png" alt="The Brandweave" class="orbit-circle-logo">
+                                        <span class="orbit-card-tooltip">The Brandweave</span>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
-                        <img src="https://cdn.dribbble.com/userupload/41685542/file/original-4b859c8a666e90fc4624a44648c1f886.gif" alt="Customer" style="width:56px;height:56px;border-radius:50%;border:4px solid #a36d16;object-fit:cover;">
-                    </div>
-                </div>
-                <!-- Decorative squares -->
-                <div style="position:absolute;top:30px;right:0;width:16px;height:16px;background:#a36d16;z-index:3;"></div>
-                <div style="position:absolute;bottom:30px;right:40px;width:16px;height:16px;background:#a36d16;z-index:3;"></div>
-            </div>
-        </div>
-    </section>
 
-    <!-- FAQ Section -->
-    <section class="faq-section">
-        <div class="faq-container">
-            <div class="faq-title">
-                <h2>Golden Dream FAQs</h2>
-                <p>Find answers to frequently asked questions about Golden Dream and our investment platform.</p>
-            </div>
-            <div class="faq-grid">
-                <!-- Column 1 -->
-                <div class="faq-card">
-                    <div class="faq-question">
-                        <span>What is Golden Dream?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Golden Dream is a secure investment platform designed to help you grow your wealth through trusted schemes and expert guidance. We provide a range of investment options tailored to your financial goals.
-                    </div>
-                </div>
-                <div class="faq-card">
-                    <div class="faq-question">
-                        <span>How do I register on Golden Dream?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Click the 'Start Your Journey' button and follow the simple steps to create your account. You'll need to provide basic information and complete your profile to start investing.
-                    </div>
-                </div>
-                <div class="faq-card">
-                    <div class="faq-question">
-                        <span>Is my investment safe?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Yes, we use advanced security measures and only offer thoroughly vetted investment schemes. Your funds are protected with state-of-the-art encryption and security protocols.
-                    </div>
-                </div>
-                <div class="faq-card">
-                    <div class="faq-question">
-                        <span>What is the minimum investment amount?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        You can start investing with as little as ₹1000 on Golden Dream. We offer flexible investment options to suit various budgets and financial goals.
-                    </div>
-                </div>
-                <div class="faq-card">
-                    <div class="faq-question">
-                        <span>How do I withdraw my earnings?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        You can request a withdrawal anytime from your dashboard. Funds are typically processed within 1-2 business days and transferred to your registered bank account.
-                    </div>
-                </div>
-                <!-- Column 2 -->
-                <div class="faq-card">
-                    <div class="faq-question">
-                        <span>Can I invest in multiple schemes?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Yes, you can diversify your portfolio by investing in multiple schemes at once. This helps spread risk and maximize potential returns.
-                    </div>
-                </div>
-                <div class="faq-card">
-                    <div class="faq-question">
-                        <span>Is there any lock-in period?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Some schemes may have a lock-in period. Please check the details of each scheme before investing. We offer both short-term and long-term investment options.
-                    </div>
-                </div>
-                <div class="faq-card">
-                    <div class="faq-question">
-                        <span>How do I contact support?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        You can reach our support team 24/7 via live chat, phone, or email. We're committed to providing prompt and helpful assistance for all your queries.
-                    </div>
-                </div>
-                <div class="faq-card">
-                    <div class="faq-question">
-                        <span>Are there any hidden charges?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        No, Golden Dream is fully transparent. All fees are clearly mentioned before you invest. We believe in complete transparency with our investors.
-                    </div>
-                </div>
-                <div class="faq-card">
-                    <div class="faq-question">
-                        <span>Can I track my investments online?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Yes, you can monitor all your investments and returns in real-time from your Golden Dream dashboard. We provide detailed analytics and reports for better tracking.
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                        <!-- 2. GD Edu Tech (Top-Right / 2 o'clock) -->
+                        <div class="orbit-slot" style="--sat-angle: -30deg;">
+                            <div class="orbit-counter-align">
+                                <div class="orbit-counter-spin">
+                                    <a href="https://gdedutech.com/" target="_blank" rel="noopener noreferrer" class="orbit-circle-card" title="GD Edu Tech - Education &amp; Training">
+                                        <img src="landing_assets/images/gdlogo2.png" alt="GD Edu Tech" class="orbit-circle-logo">
+                                        <span class="orbit-card-tooltip">GD Edu Tech</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
 
-<?php include '../components/footer.php'; ?>
-    <!-- Mobile Menu -->
-    <div class="mobile-menu" id="mobileMenu">
-        <button class="mobile-menu-close" onclick="toggleMobileMenu()">
-            <i class="fas fa-times"></i>
-        </button>
-        <div class="mobile-nav-links">
-            <a href="./"><i class="fas fa-home"></i> Home</a>
-            <a href="./about.php"><i class="fas fa-info-circle"></i> About Us</a>
-            <!-- <a href="./Gallery"><i class="fas fa-images"></i> Gallery</a>
-            <a href="./Certificates"><i class="fas fa-certificate"></i> Certificates</a>
-            <a href="./SavingsPlan"><i class="fas fa-piggy-bank"></i> Savings Plan</a>
-            <a href="./Blog"><i class="fas fa-blog"></i> Blog</a>
-            <a href="./ContactUs"><i class="fas fa-envelope"></i> Contact Us</a> -->
+                        <!-- 3. Liyas Property & Builders (Bottom-Right / 4 o'clock) -->
+                        <div class="orbit-slot" style="--sat-angle: 30deg;">
+                            <div class="orbit-counter-align">
+                                <div class="orbit-counter-spin">
+                                    <a href="./about.php" class="orbit-circle-card" title="Liyas Property &amp; Builders - Real Estate &amp; Development">
+                                        <img src="landing_assets/images/gdlogo4.png" alt="Liyas Property &amp; Builders" class="orbit-circle-logo">
+                                        <span class="orbit-card-tooltip">Liyas Builders</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4. GD Store (Bottom / 6 o'clock) -->
+                        <div class="orbit-slot" style="--sat-angle: 90deg;">
+                            <div class="orbit-counter-align">
+                                <div class="orbit-counter-spin">
+                                    <a href="https://www.liyaselectronicsandfurniture.com/" target="_blank" rel="noopener noreferrer" class="orbit-circle-card" title="GD Store / Liyas Furniture &amp; Electronics - Retail &amp; E-Commerce">
+                                        <img src="landing_assets/images/gdlogo1.png" alt="GD Store" class="orbit-circle-logo">
+                                        <span class="orbit-card-tooltip">GD Store</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 5. Liyas International (Bottom-Left / 8 o'clock) -->
+                        <div class="orbit-slot" style="--sat-angle: 150deg;">
+                            <div class="orbit-counter-align">
+                                <div class="orbit-counter-spin">
+                                    <a href="https://liyasinternational.com/" target="_blank" rel="noopener noreferrer" class="orbit-circle-card" title="Liyas International - Trading &amp; Distribution">
+                                        <img src="landing_assets/images/gdlogo3.webp" alt="Liyas International" class="orbit-circle-logo">
+                                        <span class="orbit-card-tooltip">Liyas Water</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 6. Liyas Gold & Diamonds (Top-Left / 10 o'clock) -->
+                        <div class="orbit-slot" style="--sat-angle: 210deg;">
+                            <div class="orbit-counter-align">
+                                <div class="orbit-counter-spin">
+                                    <a href="https://liyasgoldanddiamonds.com/" target="_blank" rel="noopener noreferrer" class="orbit-circle-card" title="Liyas Gold &amp; Diamonds - Jewellery">
+                                        <img src="landing_assets/images/gdlogo6.png" alt="Liyas Gold &amp; Diamonds" class="orbit-circle-logo">
+                                        <span class="orbit-card-tooltip">Liyas Gold</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
+    <!-- ==========================================================================
+         FAQ SECTION (Simple, Single-Column, Clean & Minimal)
+         ========================================================================== -->
+    <section class="faq-section" id="faq">
+        <div class="faq-container">
+            <div class="faq-header">
+                <h2 class="section-title">
+                    Frequently Asked <br>
+                    <span class="apri-gradient-text">Questions</span>
+                </h2>
+                <!-- <p class="section-desc">
+                    Quick answers about Liyas International and our ventures.
+                </p> -->
+            </div>
+
+            <div class="faq-list-simple">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is Liyas International?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Liyas International is a diversified enterprise uniting purpose-driven ventures across fine jewelry (Liyas Gold & Diamonds), tech education (GD Edu Tech), digital agency (The Brand Weave), home living (Liyas Furniture & Electronics), and packaged mineral water.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What are the group's core business verticals?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Our ecosystem spans five dedicated verticals: Liyas Gold & Diamonds, GD Edu Tech, The Brand Weave, Liyas Furniture & Electronics, and Liyas Mineral Water.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is the Liyas Gold Savings Scheme?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        A disciplined micro-savings initiative allowing individuals to accumulate 100% BIS 916 hallmarked pure gold from ₹1,000/month with zero making charges upon jewelry redemption.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How can I connect with your teams?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        You can reach our advisory desk anytime through our online portal or by emailing support@liyasinternational.com.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Apricode Master Theme) -->
+    <?php include __DIR__ . '/../components/footer.php'; ?>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
     <script>
-        // Auto show login modal after 2 seconds
-        setTimeout(() => {
-            openLoginModal();
-        }, 2000);
+        // Lenis Smooth Scroll Single Pipeline
+        let lenis = null;
 
-        function openLoginModal() {
-            const modal = document.getElementById('loginModal');
-            modal.style.display = 'block';
-            setTimeout(() => {
-                modal.classList.add('active');
-                document.querySelector('.login-modal').classList.add('active');
-            }, 10);
+        // Global smooth anchor scroll utility
+        function apriScrollTo(target, customDuration = 1.6) {
+            const el = typeof target === 'string' ? document.querySelector(target) : target;
+            if (!el) return;
+            const duration = typeof customDuration === 'number' ? customDuration : 1.6;
+            if (lenis) {
+                lenis.scrollTo(el, { 
+                    offset: -70, 
+                    duration: duration, 
+                    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)) 
+                });
+            } else {
+                el.scrollIntoView({ behavior: 'smooth' });
+            }
         }
 
-        function closeLoginModal() {
-            const modal = document.getElementById('loginModal');
-            modal.classList.remove('active');
-            document.querySelector('.login-modal').classList.remove('active');
-            setTimeout(() => {
-                modal.style.display = 'none';
-            }, 300);
+        try {
+            if (typeof Lenis !== 'undefined') {
+                lenis = new Lenis({
+                    duration: 1.2,
+                    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+                    orientation: 'vertical',
+                    gestureOrientation: 'vertical',
+                    smoothWheel: true,
+                    wheelMultiplier: 1.0,
+                    touchMultiplier: 1.0,
+                    infinite: false
+                });
+
+                if (typeof gsap !== 'undefined') {
+                    if (typeof ScrollTrigger !== 'undefined') {
+                        lenis.on('scroll', ScrollTrigger.update);
+                    }
+                    gsap.ticker.add((time) => lenis.raf(time * 1000));
+                    gsap.ticker.lagSmoothing(0);
+                } else {
+                    function raf(time) {
+                        lenis.raf(time);
+                        requestAnimationFrame(raf);
+                    }
+                    requestAnimationFrame(raf);
+                }
+                lenis.start();
+                window.lenis = lenis;
+            }
+        } catch(e) {}
+
+        // Handle incoming URL hash smoothly
+        function handleIncomingHash() {
+            const hash = window.location.hash;
+            if (hash && hash.length > 1) {
+                const target = document.querySelector(hash);
+                if (target && !window.__apriHashScrolled) {
+                    window.__apriHashScrolled = true;
+                    if (lenis) {
+                        lenis.scrollTo(0, { immediate: true });
+                    } else {
+                        window.scrollTo(0, 0);
+                    }
+                    setTimeout(() => {
+                        apriScrollTo(target, 1.8);
+                    }, 200);
+                }
+            }
         }
 
-        // Close modal when clicking outside
-        document.getElementById('loginModal').addEventListener('click', function(e) {
-            if (e.target === this) {
-                closeLoginModal();
+        if (document.readyState === 'complete') {
+            setTimeout(handleIncomingHash, 100);
+        } else {
+            window.addEventListener('load', () => setTimeout(handleIncomingHash, 100));
+            setTimeout(handleIncomingHash, 450);
+        }
+
+        window.addEventListener('hashchange', () => {
+            const hash = window.location.hash;
+            if (hash && document.querySelector(hash)) {
+                apriScrollTo(hash, 1.6);
             }
         });
 
-        // FAQ Accordion
-        const faqCards = document.querySelectorAll('.faq-card');
-        faqCards.forEach(card => {
-            const question = card.querySelector('.faq-question');
-            question.addEventListener('click', () => {
-                const isActive = card.classList.contains('active');
-                faqCards.forEach(c => c.classList.remove('active'));
-                if (!isActive) {
-                    card.classList.add('active');
-                }
+        // Bind all local and relative anchor links to smooth scroller
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('a[href*="#"]').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (!href || href === '#' || href.startsWith('javascript:')) return;
+
+                    const hashIndex = href.indexOf('#');
+                    if (hashIndex === -1) return;
+
+                    const path = href.substring(0, hashIndex);
+                    const hash = href.substring(hashIndex);
+
+                    if (!hash || hash === '#') return;
+
+                    const isLocal = (
+                        path === '' || 
+                        path === 'about.php' || 
+                        path === './about.php'
+                    );
+
+                    if (isLocal) {
+                        const target = document.querySelector(hash);
+                        if (target) {
+                            e.preventDefault();
+                            if (history.pushState) {
+                                history.pushState(null, '', hash);
+                            }
+                            apriScrollTo(target, 1.6);
+                        }
+                    }
+                });
             });
         });
 
-        // Mobile Menu Toggle
-        function toggleMobileMenu() {
-            const mobileMenu = document.getElementById('mobileMenu');
-            mobileMenu.classList.toggle('active');
-            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+        // GSAP & Interactive Behaviors
+        document.addEventListener('DOMContentLoaded', function() {
+            // High-performance Cursor Glow (quickTo, Centered, GPU Accelerated)
+            const cursorGlow = document.getElementById('cursorGlow');
+            if (cursorGlow && window.innerWidth > 991 && typeof gsap !== 'undefined') {
+                cursorGlow.style.opacity = '1';
+                gsap.set(cursorGlow, { xPercent: -50, yPercent: -50 });
+                const xTo = gsap.quickTo(cursorGlow, "x", { duration: 0.3, ease: "power3" });
+                const yTo = gsap.quickTo(cursorGlow, "y", { duration: 0.3, ease: "power3" });
+                window.addEventListener('mousemove', (e) => {
+                    xTo(e.clientX);
+                    yTo(e.clientY);
+                }, { passive: true });
+            }
+
+            // Safe Non-Destructive GSAP Progressive Enhancements
+            // NOTE: We do NOT use opacity: 0 with from() so elements NEVER get stuck blank
+            if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+                gsap.registerPlugin(ScrollTrigger);
+
+                gsap.from('.about-hero .hero-content-col', {
+                    y: 25,
+                    duration: 0.85,
+                    ease: 'power3.out',
+                    clearProps: 'all'
+                });
+
+                gsap.from('.cta-grand-card', {
+                    scrollTrigger: {
+                        trigger: '.cta-section',
+                        start: 'top 85%',
+                    },
+                    scale: 0.98,
+                    duration: 0.75,
+                    ease: 'power3.out',
+                    clearProps: 'all'
+                });
+            }
+
+            // FAQ Accordion (Single-Open Minimalist)
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const q = item.querySelector('.faq-question');
+                if (!q) return;
+                q.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    faqItems.forEach(other => other.classList.remove('active'));
+                    if (!isActive) {
+                        item.classList.add('active');
+                    }
+                });
+            });
+        });
+
+        // Login Modal Handlers
+        function openLoginModal() {
+            const overlay = document.getElementById('loginModal');
+            if (overlay) {
+                overlay.style.display = 'block';
+                setTimeout(() => {
+                    overlay.classList.add('active');
+                    const modal = overlay.querySelector('.login-modal') || overlay.querySelector('.modal-content') || overlay;
+                    if (modal) modal.classList.add('active');
+                }, 10);
+            } else {
+                window.location.href = './';
+            }
         }
 
-        // Close mobile menu when clicking outside
-        document.getElementById('mobileMenu').addEventListener('click', function(e) {
-            if (e.target === this) {
-                toggleMobileMenu();
+        function closeLoginModal() {
+            const overlay = document.getElementById('loginModal');
+            if (overlay) {
+                overlay.classList.remove('active');
+                const modal = overlay.querySelector('.login-modal') || overlay.querySelector('.modal-content') || overlay;
+                if (modal) modal.classList.remove('active');
+                setTimeout(() => {
+                    overlay.style.display = 'none';
+                }, 300);
             }
+        }
+
+        document.getElementById('loginModal')?.addEventListener('click', function(e) {
+            if (e.target === this) closeLoginModal();
         });
     </script>
 </body>
-
 </html>

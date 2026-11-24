@@ -88,7 +88,7 @@ include("./components/topbar.php");
     }
 
     .customers-icon {
-        background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+        background: linear-gradient(135deg, #000000, #878b8b);
     }
 
     .revenue-icon {
@@ -701,7 +701,7 @@ include("./components/topbar.php");
             <h3 class="quick-access-title">Quick Actions</h3>
             <div class="actions-grid">
                 <a href="<?php echo $menuPath; ?>addCustomer.php" class="action-card">
-                    <div class="action-icon" style="background: linear-gradient(135deg, #3a7bd5, #00d2ff)">
+                    <div class="action-icon" style="background: linear-gradient(135deg, #000000, #878b8b)">
                         <i class="fas fa-user-plus"></i>
                     </div>
                     <div class="action-name">Add Customer</div>
@@ -743,7 +743,7 @@ include("./components/topbar.php");
             <h3 class="activity-title">Recent Activity</h3>
             <div class="activity-list">
                 <div class="activity-item">
-                    <div class="activity-icon" style="background: #3a7bd5">
+                    <div class="activity-icon" style="background: #000000">
                         <i class="fas fa-user-plus"></i>
                     </div>
                     <div class="activity-content">
@@ -826,42 +826,32 @@ include("./components/topbar.php");
 
 <script>
     document.addEventListener('DOMContentLoaded', function() {
-        // Initialize charts after a small delay to ensure the DOM is ready
-        setTimeout(function() {
-            initRevenueChart();
-            initCustomersChart();
+        initRevenueChart();
+        initCustomersChart();
 
-            // Add click event for chart period buttons
-            const chartActions = document.querySelectorAll('.chart-action');
-            chartActions.forEach(button => {
-                button.addEventListener('click', function() {
-                    // Get parent chart card
-                    const chartCard = this.closest('.chart-card');
-                    // Remove active class from all siblings
-                    chartCard.querySelectorAll('.chart-action').forEach(btn => {
-                        btn.classList.remove('active');
-                    });
-                    // Add active class to this button
-                    this.classList.add('active');
-
-                    // Update chart based on selected period
-                    // In a real application, you would fetch new data based on the period
-                    const period = this.getAttribute('data-period');
-                    const chartId = chartCard.querySelector('.chart-container').id;
-
-                    // Simulate chart update with loading state
-                    showLoading();
-                    setTimeout(() => {
-                        if (chartId === 'revenue-chart') {
-                            updateRevenueChart(period);
-                        } else if (chartId === 'customers-chart') {
-                            updateCustomersChart(period);
-                        }
-                        hideLoading();
-                    }, 800);
+        // Add click event for chart period buttons
+        const chartActions = document.querySelectorAll('.chart-action');
+        chartActions.forEach(button => {
+            button.addEventListener('click', function() {
+                // Get parent chart card
+                const chartCard = this.closest('.chart-card');
+                // Remove active class from all siblings
+                chartCard.querySelectorAll('.chart-action').forEach(btn => {
+                    btn.classList.remove('active');
                 });
+                // Add active class to this button
+                this.classList.add('active');
+
+                const period = this.getAttribute('data-period');
+                const chartId = chartCard.querySelector('.chart-container').id;
+
+                if (chartId === 'revenue-chart') {
+                    updateRevenueChart(period);
+                } else if (chartId === 'customers-chart') {
+                    updateCustomersChart(period);
+                }
             });
-        }, 300);
+        });
     });
 
     function showLoading() {
@@ -899,7 +889,7 @@ include("./components/topbar.php");
             stroke: {
                 curve: 'smooth',
                 width: 3,
-                colors: ['#3a7bd5']
+                colors: ['#000000']
             },
             xaxis: {
                 categories: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
@@ -939,12 +929,12 @@ include("./components/topbar.php");
                     stops: [0, 90, 100],
                     colorStops: [{
                             offset: 0,
-                            color: '#3a7bd5',
+                            color: '#000000',
                             opacity: 0.4
                         },
                         {
                             offset: 100,
-                            color: '#3a7bd5',
+                            color: '#000000',
                             opacity: 0.1
                         }
                     ]
@@ -959,7 +949,7 @@ include("./components/topbar.php");
             },
             markers: {
                 size: 4,
-                colors: ['#3a7bd5'],
+                colors: ['#000000'],
                 strokeColors: '#fff',
                 strokeWidth: 2,
                 hover: {
@@ -1073,7 +1063,7 @@ include("./components/topbar.php");
                     stops: [50, 100]
                 },
             },
-            colors: ['#3a7bd5', '#00d2ff'],
+            colors: ['#000000', '#878b8b'],
             tooltip: {
                 y: {
                     formatter: function(val) {

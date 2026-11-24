@@ -1,5 +1,6 @@
 <?php
-// Simple PHP for dynamic date
+// Liyas Gold Savings & Pro Gee Dee Ventures - Modern Apricode Agency UI
+// Primary Color Palette: #B9E4E8 (Periwinkle) & #EEEEEE (Warm Cream)
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -7,3360 +8,2672 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GoldenDream - Your Financial Future</title>
-    <link rel="icon" type="image/png" href="./landing_assets/images/gdlogofooter.png">
-    <link rel="shortcut icon" type="image/png" href="./landing_assets/images/gdlogofooter.png">
-    <link rel="apple-touch-icon" href="./landing_assets/images/gdlogofooter.png">
-    <meta name="description" content="GoldenDream - Strategic investments across high-growth sectors. We partner with visionary companies to create sustainable value and drive innovation.">
-    <meta name="keywords" content="venture capital, private equity, investments, portfolio companies, technology, healthcare, renewable energy, GoldenDream, India">
-    <meta name="author" content="GoldenDream">
-    <meta name="robots" content="index, follow">
-    <meta name="language" content="English">
-    <meta name="revisit-after" content="7 days">
+    <title>Liyas Gold Savings - Strategic Multi-Venture Investment Ecosystem</title>
+    <link rel="icon" type="image/webp" href="./assets/logo.webp">
+    <link rel="shortcut icon" type="image/webp" href="./assets/logo.webp">
+    <link rel="apple-touch-icon" href="./assets/logo.webp">
+    <meta name="description" content="Liyas Gold Savings & Pro Gee Dee Ventures - Strategic investments across high-growth sectors: gold savings, precious assets, venture scaling, and infrastructure.">
+    <meta name="keywords" content="gold savings, venture capital, private equity, precious assets, Sameer Akbar, India">
 
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
-
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="GoldenDream - Building Tomorrow's Market Leaders">
-    <meta property="og:description" content="Strategic investments across high-growth sectors that are shaping tomorrow's economy.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://lb.liyasgoldsavings.in">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop">
-    <meta property="og:site_name" content="GoldenDream">
-
-    <!-- Twitter Card Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="GoldenDream - Building Tomorrow's Market Leaders">
-    <meta name="twitter:description" content="Strategic investments across high-growth sectors that are shaping tomorrow's economy.">
-    <meta name="twitter:image" content="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <!-- Structured Data -->
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            "name": "GoldenDream",
-            "description": "Strategic investments across high-growth sectors that are shaping tomorrow's economy.",
-            "url": "https://lb.liyasgoldsavings.in",
-            "logo": "https://placehold.co/200x200/0a2540/ffffff?text=GD&font=raleway",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "2-108/C-7, Ground Floor, Sri Mantame Complex, Near Soorya Infotech Park, Kurnadu Post, Mudipu Road, Bantwal- 574153",
-                "addressLocality": "Bantwal",
-                "addressRegion": "Karnataka",
-                "postalCode": "574153",
-                "addressCountry": "IN"
-            },
-            "contactPoint": {
-                "@type": "ContactPoint",
-                "telephone": "+91-99951-94472",
-                "contactType": "customer service",
-                "email": "goldendream175@gmail.com"
-            },
-            "sameAs": [
-                "https://linkedin.com/company/goldendream",
-                "https://twitter.com/goldendream"
-            ]
+    <!-- GSAP & Lenis Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+        // Smooth Anchor Transition: Prevent instant browser snap on incoming hash
+        if (window.location.hash) {
+            if ('scrollRestoration' in history) {
+                history.scrollRestoration = 'manual';
+            }
+            window.scrollTo(0, 0);
         }
     </script>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
     <style>
+        /* ==========================================================================
+           Apricode Agency Design System - Master Theme (Light Ivory & Periwinkle)
+           Primary Palette: #B9E4E8 (Periwinkle) & #EEEEEE (Warm Cream) on Light Ivory
+           ========================================================================== */
         :root {
-            --c-primary: #0a0a0a;
-            --c-secondary: #dc3545;
-            --c-accent: #00d4aa;
-            --c-text: #1a1a1a;
-            --c-text-muted: #6b7280;
-            --c-bg-light: #fafafa;
-            --c-border: #e5e7eb;
-            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
-            --primary-color: #0a0a0a;
-            --secondary-color: #ffffff;
-            --accent-color: #dc3545;
-            --text-color: #ffffff;
-            --subtext-color: #e5e7eb;
-            --border-color: rgba(255, 255, 255, 0.1);
-            --btn-bg: #dc3545;
-            --btn-text: #ffffff;
-            --btn-hover-bg: #c82333;
-            --success: #00d4aa;
+            --apri-cream-bg: #F8FAFA;
+            --apri-cream: #EEEEEE;
+            --apri-cream-dark: #E0E4E5;
+            --apri-periwinkle: #B9E4E8;
+            --apri-periwinkle-light: #E0F5F7;
+            --apri-periwinkle-subtle: rgba(185, 228, 232, 0.28);
+            --apri-ink: #141726;
+            --apri-ink-muted: #525A77;
+            --apri-ink-subtle: #7982A3;
+            --apri-card-bg: #FFFFFF;
+            --apri-border: #B9E4E8;
+            --apri-border-subtle: rgba(185, 228, 232, 0.55);
+            --apri-border-hover: #7DC4CA;
+            --apri-glow: 0 10px 30px rgba(185, 228, 232, 0.35);
+            --apri-shadow-card: 0 16px 45px -5px rgba(185, 228, 232, 0.35), 0 0 25px rgba(185, 228, 232, 0.15);
+            --apri-gradient-main: linear-gradient(135deg, #B9E4E8 0%, #EEEEEE 100%);
+            --apri-gradient-reverse: linear-gradient(135deg, #EEEEEE 0%, #B9E4E8 100%);
+            --apri-gradient-text: linear-gradient(135deg, #141726 0%, #3B4673 100%);
+            --apri-radius-card: 28px;
+            --apri-radius-pill: 9999px;
+            --apri-transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         * {
             box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: auto !important;
+            overflow-x: hidden;
+            overflow-y: auto !important;
+        }
+
+        html.lenis, html.lenis body {
+            height: auto;
+        }
+
+        .lenis.lenis-smooth {
+            scroll-behavior: auto !important;
+        }
+
+        .lenis.lenis-smooth [data-lenis-prevent] {
+            overscroll-behavior: contain;
+        }
+
+        .lenis.lenis-stopped {
+            overflow: visible !important;
+        }
+
+        .lenis.lenis-smooth iframe {
+            pointer-events: none;
         }
 
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            background-color: #fff;
-            color: var(--c-text);
+            font-family: "Montserrat", sans-serif;
+            background-color: var(--apri-cream-bg);
+            color: var(--apri-ink);
             line-height: 1.6;
+            overflow-x: hidden;
+            overflow-y: visible !important;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            font-weight:400;
+            font-style :normal;
+        }
+
+        /* Ambient Cursor Follower (Soft Periwinkle / Cream Glow) */
+        .apri-cursor-glow {
+            position: fixed;
+            width: 420px;
+            height: 420px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(185, 228, 232, 0.25) 0%, rgba(255, 242, 224, 0.2) 45%, transparent 70%);
+            pointer-events: none !important;
+            transform: translate3d(-50%, -50%, 0);
+            z-index: 0;
+            opacity: 0;
+            will-change: transform;
+        }
+
+        /* Card visibility safety guarantee: NEVER blank */
+        .bento-tile, .capability-box, .media-card, .cta-grand-card, .stat-col, .portal-sculpture-shell, .hero-left-col > * {
+            opacity: 1 !important;
+            visibility: visible !important;
+            transform: translateZ(0);
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
+        /* Typography & Core UI Tokens */
+        .apri-gradient-text {
+            background: linear-gradient(135deg, #141726 0%, #3B4673 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline;
+            font-weight: 600;
+        }
+         .apri-gradient-text1 {
+            background: linear-gradient(135deg, #141726 0%, #3B4673 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline;
             font-weight: 400;
         }
 
-        /* Navbar Styles */
-        .container {
-            max-width: 100vw !important;
-            margin: 0 auto;
-            padding: 0 24px;
-            overflow-x: hidden;
-        }
-
-        header {
-            background: #fffff;
-            border-bottom: 1px solid var(--border-color);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            /* backdrop-filter: blur(10px); */
-            max-width: 100vw !important;
-            /* overflow-x: hidden; */
-            transition: all 0.3s ease;
-        }
-
-        header.scrolled {
-            background: rgba(0, 0, 0, 0.95);
-            backdrop-filter: blur(15px);
-        }
-
-        .navbar {
-            display: flex;
+        .apri-pill-tag {
+            display: inline-flex;
             align-items: center;
-            justify-content: space-between;
-            padding: 24px 0;
-            transition: all 0.3s ease;
-        }
-
-        .nav-left {
-            display: flex;
-            align-items: center;
-            gap: 32px;
-        }
-
-        .logo {
-            font-size: 1.7rem;
+            gap: 8px;
+            padding: 7px 18px;
+            border-radius: var(--apri-radius-pill);
+            background: var(--apri-cream);
+            border: 1.5px solid var(--apri-border);
+            color: var(--apri-ink);
+            font-size: 0.78rem;
             font-weight: 700;
-            color: #ffffff;
-            text-decoration: none;
-            letter-spacing: 1px;
-            display: flex;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            font-family: 'JetBrains Mono', monospace;
+            box-shadow: 0 4px 15px rgba(185, 228, 232, 0.25);
+            margin-bottom: 22px;
+        }
+
+        .apri-pill-tag .pill-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #7DC4CA;
+            box-shadow: 0 0 10px rgba(143, 157, 214, 0.7);
+            animation: pulseDot 2s infinite ease-in-out;
+        }
+
+        @keyframes pulseDot {
+            0%, 100% { opacity: 0.5; transform: scale(0.9); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        .btn-apri-primary {
+            display: inline-flex;
             align-items: center;
             gap: 10px;
-            transition: all 0.3s ease;
+            background: var(--apri-gradient-main);
+            color: var(--apri-ink) !important;
+            font-size: 0.94rem;
+            font-weight: 700;
+            padding: 13px 32px;
+            border-radius: var(--apri-radius-pill);
+            text-decoration: none;
+            border: 1.5px solid var(--apri-border);
+            transition: var(--apri-transition);
+            box-shadow: 0 4px 20px rgba(185, 228, 232, 0.4);
+            cursor: pointer;
         }
 
-        .logo img {
-            transition: all 0.3s ease;
+        .btn-apri-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(185, 228, 232, 0.65);
+            background: var(--apri-gradient-reverse);
+            border-color: var(--apri-border-hover);
         }
 
-        header.scrolled .logo img {
-            opacity: 0;
-            transform: scale(0.8);
+        .btn-apri-glass {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #FFFFFF;
+            color: var(--apri-ink) !important;
+            font-size: 0.94rem;
+            font-weight: 600;
+            padding: 13px 32px;
+            border-radius: var(--apri-radius-pill);
+            text-decoration: none;
+            border: 1.5px solid var(--apri-border);
+            box-shadow: 0 4px 15px rgba(185, 228, 232, 0.25);
+            transition: var(--apri-transition);
+            cursor: pointer;
         }
 
-        .logo:hover {
-            color: var(--accent-color);
-            transition: color 0.3s ease;
+        .btn-apri-glass:hover {
+            background: var(--apri-cream);
+            border-color: var(--apri-border-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(185, 228, 232, 0.4);
         }
 
-        .nav-links {
+        /* ==========================================================================
+           1. MODERN APRICODE EDITORIAL HERO (Light Ivory & Periwinkle)
+           ========================================================================== */
+        .hero-portal-section {
+            position: relative;
+            padding: 111px 0 80px;
+            min-height: 94vh;
             display: flex;
-            gap: 24px;
+            flex-direction: column;
+            justify-content: center;
+            overflow: hidden;
+            background: 
+                radial-gradient(ellipse 65% 55% at 20% 25%, rgba(185, 228, 232, 0.35) 0%, transparent 70%),
+                radial-gradient(ellipse 60% 50% at 85% 75%, rgba(255, 242, 224, 0.6) 0%, transparent 70%),
+                var(--apri-cream-bg);
+        }
+
+        .hero-portal-section::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 30%;
+            background: linear-gradient(180deg, transparent 0%, rgba(255, 242, 224, 0.4) 100%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .hero-portal-container {
+            max-width: 1560px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 48px;
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1.15fr 1fr;
+            gap: 60px;
             align-items: center;
         }
 
-        .nav-links a {
-            color: var(--text-color);
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 1rem;
-            transition: all 0.3s ease;
-            position: relative;
-            padding: 8px 0;
+        .hero-left-col {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
         }
 
-        .nav-links a::after {
+        .hero-headline {
+            font-size: clamp(3.0rem, 6.2vw, 5.8rem);
+            font-weight: 600;
+            line-height: 1.04;
+            letter-spacing: -0.03em;
+            color: var(--apri-ink);
+            margin-bottom: 24px;
+        }
+.hero1{
+    font-size: clamp(3.0rem, 6.2vw, 4.8rem);
+            font-weight: 400;
+            line-height: 1.04;
+            letter-spacing: -0.035em;
+            color: var(--apri-ink);
+            margin-bottom: 24px;
+}
+
+.hero2{
+    font-size: clamp(3.4rem, 6.2vw, 5.8rem);
+            font-weight: 400;
+            line-height: 1.04;
+            letter-spacing: -0.035em;
+            color: var(--apri-ink);
+            margin-bottom: 24px;
+}
+        .hero-headline-accent {
+            background: linear-gradient(135deg, #141726 0%, #46517D 60%, #7DC4CA 100%);
+            font-weight:700;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline;
+        }
+
+        .hero-lead {
+            font-size: 1.15rem;
+            color: var(--apri-ink-muted);
+            line-height: 1.7;
+            max-width: 580px;
+            margin-bottom: 30px;
+        }
+
+        /* Apricode Signature Explore Cue */
+        .apri-explore-cue {
+            display: inline-flex;
+            align-items: center;
+            gap: 16px;
+            cursor: pointer;
+            margin-bottom: 36px;
+            padding: 8px 0;
+            text-decoration: none;
+            transition: var(--apri-transition);
+        }
+
+        .explore-text {
+            font-size: 0.94rem;
+            font-weight: 600;
+            color: var(--apri-ink);
+            letter-spacing: 0.3px;
+            position: relative;
+        }
+
+        .explore-text::after {
             content: '';
             position: absolute;
-            bottom: 0;
+            bottom: -3px;
             left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--accent-color);
+            width: 100%;
+            height: 1.5px;
+            background: var(--apri-border);
             transition: width 0.3s ease;
         }
 
-        .nav-links a:hover {
-            color: var(--accent-color);
-        }
-
-        .nav-links a:hover::after {
-            width: 100%;
-        }
-
-        @media (max-width: 1024px) {
-            .nav-links {
-                display: none;
-            }
-        }
-
-        .nav-right {
+        .explore-line-pin {
             display: flex;
             align-items: center;
-            gap: 24px;
-        }
-
-        .country-flag {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            color: var(--text-color);
-            font-weight: 500;
-        }
-
-        .country-flag img {
-            width: 24px;
+            position: relative;
+            width: 55px;
             height: 16px;
-            border-radius: 2px;
         }
 
-        .login-dropdown {
-            position: relative;
+        .explore-line {
+            width: 44px;
+            height: 1.5px;
+            background: var(--apri-ink);
+            transition: width 0.35s ease;
         }
 
-        .login-btn {
-            background: var(--btn-bg);
-            color: var(--btn-text);
-            border: none;
-            border-radius: 6px;
-            padding: 10px 24px;
-            font-size: 1rem;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .login-btn:hover {
-            background: var(--btn-hover-bg);
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(99, 91, 255, 0.3);
-        }
-
-        .login-btn i {
-            font-size: 1.1rem;
-        }
-
-        /* Modal Styles */
-        .modal-overlay {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.7);
-            backdrop-filter: blur(5px);
-            z-index: 1000;
-            opacity: 0;
-            transition: opacity 0.3s ease;
-        }
-
-        .modal-overlay.active {
-            opacity: 1;
-        }
-
-        .login-modal {
-            position: fixed;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%) scale(0.9);
-            background: #1f2937;
-            padding: 32px;
-            border-radius: 16px;
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
-            z-index: 1001;
-            width: 90%;
-            max-width: 400px;
-            opacity: 0;
-            transition: all 0.3s ease;
-            max-height: 90vh;
-            overflow-x: hidden;
-        }
-
-        .login-modal.active {
-            transform: translate(-50%, -50%) scale(1);
-            opacity: 1;
-        }
-
-        .modal-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 24px;
-        }
-
-        .modal-header h2 {
-            font-size: 1.5rem;
-            color: #ffffff;
-            margin: 0;
-        }
-
-        .close-modal {
-            background: none;
-            border: none;
-            font-size: 1.5rem;
-            color: #ffffff;
-            cursor: pointer;
-            padding: 8px;
-            transition: color 0.3s ease;
-        }
-
-        .close-modal:hover {
-            color: var(--accent-color);
-        }
-
-        .login-options {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-
-        .login-option {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            padding: 16px;
-            border-radius: 12px;
-            background: #374151;
-            transition: all 0.3s ease;
-            cursor: pointer;
-            text-decoration: none;
-            color: #ffffff;
-        }
-
-        .login-option:hover {
-            background: #4b5563;
-            transform: translateX(5px);
-        }
-
-        .login-option i {
-            font-size: 1.5rem;
-            color: var(--accent-color);
-            transition: transform 0.3s ease;
-        }
-
-        .login-option:hover i {
-            transform: scale(1.1);
-        }
-
-        .option-content {
-            flex: 1;
-        }
-
-        .option-title {
-            font-weight: 600;
-            margin-bottom: 4px;
-            color: #ffffff;
-        }
-
-        .option-description {
-            font-size: 0.85rem;
-            color: #d1d5db;
-        }
-
-        /* Mobile Menu */
-        .mobile-menu-btn {
-            display: none;
-            background: none;
-            border: none;
-            color: var(--text-color);
-            font-size: 1.5rem;
-            cursor: pointer;
-            padding: 8px;
-        }
-
-        .mobile-menu {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.9);
-            z-index: 1000;
-            padding: 80px 24px 24px;
-            max-width: 100vw !important;
-            overflow-x: hidden;
-        }
-
-        .mobile-menu.active {
-            display: block;
-        }
-
-        .mobile-menu-close {
-            position: absolute;
-            top: 24px;
-            right: 24px;
-            background: none;
-            border: none;
-            color: #fff;
-            font-size: 1.5rem;
-            cursor: pointer;
-        }
-
-        .mobile-nav-links {
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-        }
-
-        .mobile-nav-links a {
-            color: #fff;
-            text-decoration: none;
-            font-size: 1.2rem;
-            padding: 12px 0;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .mobile-nav-links a i {
-            color: var(--accent-color);
-        }
-
-        @media (max-width: 992px) {
-            .mobile-menu-btn {
-                display: block;
-            }
-        }
-
-        /* Footer Styles */
-        footer {
-            background: #0a0a0a;
-            color: #fff;
-            padding: 80px 0 0;
-            position: relative;
-            overflow: hidden;
-            max-width: 100vw !important;
-            overflow-x: hidden;
-        }
-
-        /* .cta-card::before{
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 2px;
-            background: linear-gradient(135deg, #e6ca9f 0%, #a16b14 60%, #a16b14 100%);
-        } */
-
-        footer::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 2px;
-            background: linear-gradient(135deg, #e6ca9f 0%, #fff5e5 60%, #ffeed2 100%);
-        }
-
-        .footer-content {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 40px;
-            max-width: 1300px;
-            margin: 0 auto;
-            padding: 0 24px;
-        }
-
-        .footer-section {
-            margin-bottom: 40px;
-        }
-
-        .footer-section h3 {
-            background:linear-gradient(180deg, #e6ca9f 0%, #a16b14 60%, #a16b14 100%);
-            font-size: 1.2rem;
-            margin-bottom: 24px;
-            position: relative;
-            font-weight:600;
-            padding-bottom: 12px;
-              -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-        }
-
-        .footer-section h3::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 40px;
-            height: 2px;
-            background:linear-gradient(135deg, #e6ca9f 0%, #a16b14 60%, #a16b14 100%);
-        }
-
-        .footer-section p {
-            color: #e5e7eb;
-            line-height: 1.6;
-            margin-bottom: 16px;
-        }
-
-        .footer-section ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        .footer-section ul li {
-            margin-bottom: 12px;
-        }
-
-        .footer-section ul li a {
-            color: #e5e7eb;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .footer-section ul li a:hover {
-            background: linear-gradient(180deg, #e6ca9f 0%, #a16b14 60%, #a16b14 100%);
-              -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-            transform: translateX(5px);
-        }
-
-        .footer-section ul li a i {
-            font-size: 0.9rem;
-            background:linear-gradient(135deg, #e6ca9f 0%, #a16b14 60%, #a16b14 100%);
-              -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-        }
-
-        .contact-info {
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-        }
-
-        .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            color: #e5e7eb;
-        }
-
-        .contact-item i {
-            background:linear-gradient(180deg, #e6ca9f 0%, #a16b14 60%, #a16b14 100%);
-              -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-            font-size: 1.2rem;
-        }
-
-        .social-links {
-            display: flex;
-            gap: 16px;
-            margin-top: 24px;
-        }
-
-        .social-links a {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            background: rgba(255, 255, 255, 0.1);
+        .explore-pin {
+            width: 8px;
+            height: 8px;
             border-radius: 50%;
-            color: #fff;
-            transition: all 0.3s ease;
-            text-decoration:none;
+            background: #236B73;
+            box-shadow: 0 0 10px rgba(79, 92, 168, 0.7);
+            margin-left: -1px;
+            transition: transform 0.35s ease;
         }
 
-        .social-links a:hover {
-            background: linear-gradient(0deg, #dfb270 0%, #f9bf68 10%, #000000 100%);
-            transform: translateY(-3px);
+        .apri-explore-cue:hover .explore-line {
+            width: 58px;
         }
 
-        .copyright {
-            text-align: center;
-            padding: 24px;
-            border-top: 1px solid #1f2937;
-            margin-top: 40px;
+        .apri-explore-cue:hover .explore-pin {
+            transform: scale(1.3);
         }
 
-        .developer-credit {
+        .hero-btn-row {
             display: flex;
             align-items: center;
-            justify-content: center;
-            gap: 8px;
-            margin-bottom: 12px;
+            gap: 16px;
+            flex-wrap: wrap;
         }
 
-        .last-updated {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            color: #9ca3af;
-            font-size: 0.9rem;
-        }
-
-        /* Responsive Footer */
-        @media (max-width: 768px) {
-            .footer-content {
-                grid-template-columns: 1fr;
-                gap: 24px;
-            }
-
-            .contact-item {
-                flex-direction: column !important;
-                text-align: center !important;
-                gap: 8px !important;
-            }
-
-            .social-links {
-                justify-content: center !important;
-            }
-
-            .developer-credit {
-                flex-direction: column !important;
-                align-items: center !important;
-                gap: 8px !important;
-            }
-
-            .copyright {
-                flex-direction: column !important;
-                gap: 12px !important;
-                text-align: center !important;
-            }
-
-            .last-updated {
-                justify-content: center !important;
-            }
-        }
-
-        /* Hero Section */
-        .hero {
-            min-height: 100vh;
-            background: none;
-            position: relative;
-            overflow: hidden;
-            margin-top: -100px;
-            padding-top: 80px;
-        }
-
-        .hero .carousel {
-            position: relative;
-            z-index: 1;
-        }
-
-        .hero .carousel-inner {
-            position: relative;
-            z-index: 1;
-        }
-
-        .hero .carousel-item {
-            position: relative;
-            z-index: 1;
-            transition: all 0.5s ease;
-        }
-
-        .carousel-item {
-            transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .carousel-item.active,
-        .carousel-item-next,
-        .carousel-item-prev {
-            display: block;
-        }
-
-        .carousel-item-next:not(.carousel-item-start),
-        .active.carousel-item-end {
-            transform: translateX(100%);
-        }
-
-        .carousel-item-prev:not(.carousel-item-end),
-        .active.carousel-item-start {
-            transform: translateX(-100%);
-        }
-
-        .carousel {
-            overflow: hidden;
-        }
-
-        .carousel-inner {
-            transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .carousel-item {
-            width: 100%;
-            height: 100%;
-        }
-
-        .hero-title,
-        .hero-subtitle,
-        .hero-card {
-            will-change: opacity, transform;
-        }
-
-        .carousel-item .row {
-            min-height: 400px;
-            align-items: center;
-            padding: 2rem 0;
-        }
-
-        .carousel-item .col-lg-6 {
+        /* ==========================================================================
+           Apricode 3D Sculptural Portal Showcase (Right Column)
+           ========================================================================== */
+        .hero-right-col {
             display: flex;
             flex-direction: column;
-            justify-content: center;
-            padding: 1rem;
-        }
-
-        .hero-title {
-            font-weight: 800;
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            color: #fff;
-            line-height: 1.1;
-            letter-spacing: -0.02em;
-            margin-bottom: 1.5rem;
-            transition: all 0.5s ease;
-        }
-
-        .hero-subtitle {
-            font-size: 1.1rem;
-            color: rgba(255, 255, 255, 0.9);
-            line-height: 1.5;
-            margin-bottom: 1.5rem;
-            max-width: 450px;
-            overflow-wrap: break-word;
-            word-wrap: break-word;
-            transition: all 0.5s ease;
-        }
-
-        .hero-img {
+            align-items: center;
             width: 100%;
-            height: 400px;
-            object-fit: cover;
-            border-radius: 1.5rem;
-            box-shadow: 0 8px 32px rgba(99, 91, 255, 0.10);
-            transition: all 0.5s ease;
+            perspective: 1200px;
         }
 
-        .btn {
-            font-weight: 600;
-            padding: 16px 32px;
-            border-radius: 12px;
-            border: none;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            text-decoration: none;
+        .portal-sculpture-shell {
+            position: relative;
+            width: 100%;
+            max-width: 540px;
+            aspect-ratio: 1 / 1.05;
+            border-radius: 46px;
+            padding: 14px;
+            background: linear-gradient(145deg, #FFFFFF 0%, #F5F7FD 50%, #EDEFFF 100%);
+            border: 2px solid var(--apri-border);
+            box-shadow: 
+                0 30px 70px -15px rgba(185, 228, 232, 0.65),
+                0 0 40px rgba(255, 242, 224, 0.5);
+            transform: perspective(1200px) rotateY(-8deg) rotateX(4deg);
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s ease;
+            transform-style: preserve-3d;
+        }
+
+        .portal-sculpture-shell:hover {
+            transform: perspective(1200px) rotateY(-3deg) rotateX(2deg) translateY(-6px);
+            box-shadow: 
+                0 40px 90px -10px rgba(185, 228, 232, 0.8),
+                0 0 60px rgba(255, 242, 224, 0.7);
+        }
+
+        /* Concentric stacked contour bevels (Apricode portal style) */
+        .portal-contour-1 {
+            position: absolute;
+            inset: 10px;
+            border-radius: 38px;
+            border: 2px solid rgba(185, 228, 232, 0.45);
+            box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.85);
+            pointer-events: none;
+        }
+
+        .portal-contour-2 {
+            position: absolute;
+            inset: 20px;
+            border-radius: 32px;
+            border: 1.5px solid rgba(255, 242, 224, 0.35);
+            box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.75);
+            pointer-events: none;
+        }
+
+        .portal-contour-3 {
+            position: absolute;
+            inset: 30px;
+            border-radius: 26px;
+            border: 1px solid rgba(185, 228, 232, 0.3);
+            box-shadow: inset 0 0 35px rgba(0, 0, 0, 0.65);
+            pointer-events: none;
+        }
+
+        .portal-viewport {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid rgba(185, 228, 232, 0.4);
+            background: #070912;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 36px;
+            z-index: 2;
+        }
+
+        .portal-display-bg {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s ease;
+            z-index: 1;
+            will-change: transform, opacity;
+        }
+
+        .portal-viewport::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(8, 10, 18, 0.15) 0%, rgba(8, 10, 18, 0.88) 100%);
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .portal-display-content {
+            position: relative;
+            z-index: 3;
+        }
+
+        .portal-tag {
             display: inline-block;
-            text-align: center;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: #B9E4E8;
+            background: rgba(185, 228, 232, 0.22);
+            border: 1px solid rgba(185, 228, 232, 0.5);
+            padding: 5px 14px;
+            border-radius: 9999px;
+            margin-bottom: 12px;
+            backdrop-filter: blur(8px);
         }
 
-        .btn-primary {
-            background: var(--c-secondary);
-            color: white;
-            box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+        .portal-title {
+            font-size: clamp(1.5rem, 2.5vw, 2rem);
+            font-weight: 800;
+            color: #FFFFFF;
+            margin-bottom: 10px;
+            line-height: 1.2;
         }
 
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(220, 53, 69, 0.6);
-            color: white;
+        .portal-desc {
+            color: #D3DCF2;
+            font-size: 0.94rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            max-width: 440px;
         }
 
-        .carousel-control-prev,
-        .carousel-control-next {
+        /* Slide Counter Badge */
+        .portal-slide-counter {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            z-index: 8;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.82rem;
+            font-weight: 700;
+            padding: 5px 14px;
+            border-radius: 9999px;
+            background: rgba(12, 15, 28, 0.85);
+            border: 1px solid rgba(185, 228, 232, 0.5);
+            color: #EEEEEE;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Slide Progress Fill Line (Contained cleanly inside viewport) */
+        .portal-progress-bar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            width: 100%;
+            height: 4px;
+            background: rgba(185, 228, 232, 0.22);
+            z-index: 8;
+            overflow: hidden;
+            border-top-left-radius: 24px;
+            border-top-right-radius: 24px;
+        }
+
+        .portal-progress-fill {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, #B9E4E8, #FFFFFF);
+            box-shadow: 0 0 12px rgba(185, 228, 232, 0.95);
+            transform: scaleX(0);
+            transform-origin: left center;
+            will-change: transform;
+        }
+
+        /* Prev & Next Navigation Arrows */
+        .portal-nav-arrow {
+            position: absolute;
             top: 50%;
             transform: translateY(-50%);
-            width: 48px;
-            height: 48px;
-            z-index: 10;
-            opacity: 0.85;
-            background: rgba(0, 0, 0, 0.3);
+            width: 44px;
+            height: 44px;
             border-radius: 50%;
-            border: none;
-            transition: all 0.3s ease;
+            background: #FFFFFF;
+            border: 1.5px solid var(--apri-border);
+            color: var(--apri-ink);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 10;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 16px rgba(185, 228, 232, 0.35);
+            transition: var(--apri-transition);
         }
 
-        .carousel-control-prev:hover,
-        .carousel-control-next:hover {
-            background: rgba(0, 0, 0, 0.6);
-            opacity: 1;
+        .portal-nav-arrow:hover {
+            background: var(--apri-gradient-main);
+            color: var(--apri-ink);
+            border-color: var(--apri-border-hover);
+            transform: translateY(-50%) scale(1.12);
+            box-shadow: 0 8px 25px rgba(185, 228, 232, 0.55);
         }
 
-        .carousel-control-prev {
-            left: 20px;
-            right: auto;
-            display: none !important;
+        .portal-nav-arrow.prev {
+            left: -22px;
         }
 
-        .carousel-control-next {
-            right: 20px;
-            left: auto;
+        .portal-nav-arrow.next {
+            right: -22px;
         }
 
-        .section-1 {
-            padding: 3rem 0 6rem;
-            z-index:-10;
-            background:linear-gradient(340deg, #000000 30%, #a16a13 100%, #a16a13 100%);
+        /* Interactive Venture Pill Selector underneath the portal */
+        .portal-venture-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            max-width: 540px;
+            margin-top: 24px;
+            z-index: 3;
         }
-          .section-2 {
-            padding: 3rem 0 5rem;
-            /* background-color: black; */
+
+        .portal-tab-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            border-radius: 9999px;
+            background: #FFFFFF;
+            border: 1.5px solid var(--apri-border);
+            color: var(--apri-ink-muted);
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--apri-transition);
+            box-shadow: 0 4px 14px rgba(185, 228, 232, 0.25);
+            user-select: none;
+        }
+
+        .portal-tab-pill .pill-idx {
+            font-family: 'JetBrains Mono', monospace;
+            color: #236B73;
+        }
+
+        .portal-tab-pill:hover {
+            color: var(--apri-ink);
+            background: var(--apri-cream);
+            border-color: var(--apri-border-hover);
+            transform: translateY(-2px);
+        }
+
+        .portal-tab-pill.active {
+            background: var(--apri-gradient-main);
+            color: var(--apri-ink);
+            border-color: var(--apri-border-hover);
+            box-shadow: 0 6px 20px rgba(185, 228, 232, 0.45);
+        }
+
+        .portal-tab-pill.active .pill-idx {
+            color: var(--apri-ink);
+        }
+
+        /* ==========================================================================
+           2. FLOATING IMPACT STATS BAR (#EEEEEE & #B9E4E8)
+           ========================================================================== */
+        .stats-section-wrap {
+            max-width: 1560px;
+            margin: -25px auto 80px;
+            padding: 0 48px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .stats-glass-card {
+            background: #FFFFFF;
+            border: 2px solid var(--apri-border);
+            border-radius: var(--apri-radius-card);
+            padding: 30px 28px;
+            box-shadow: 0 20px 50px -5px rgba(185, 228, 232, 0.35);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .stat-col {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .stat-col:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 20%;
+            height: 60%;
+            width: 1.5px;
+            background: var(--apri-border-subtle);
+        }
+
+        .stat-value {
+            font-size: 3.0rem;
+            font-weight: 400;
+            color: var(--apri-ink);
+            margin-bottom: 4px;
+        }
+
+        .stat-title {
+            font-size: 1.00rem;
+            font-weight: 800;
+            color: #236B73;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        /* ==========================================================================
+           3. RUNNING TICKER
+           ========================================================================== */
+        .marquee-section {
+            overflow: hidden;
+            background: var(--apri-cream);
+            border-top: 1.5px solid var(--apri-border);
+            border-bottom: 1.5px solid var(--apri-border);
+            padding: 16px 0;
+            margin-bottom: 90px;
+            user-select: none;
+        }
+
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            animation: marqueeRail 35s linear infinite;
+            will-change: transform;
+            transform: translate3d(0, 0, 0);
+        }
+
+        .marquee-section:hover .marquee-track {
+            animation-play-state: paused;
+        }
+
+        .marquee-block {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            padding-right: 40px;
+        }
+
+        .marquee-node {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.88rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--apri-ink);
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        .marquee-node i {
+            color: #236B73;
+            font-size: 0.8rem;
+        }
+
+        @keyframes marqueeRail {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-50%, 0, 0); }
+        }
+
+        /* ==========================================================================
+           4. BENTO GRID
+           ========================================================================== */
+        .bento-section {
+            max-width: 1560px;
+            margin: 0 auto 110px;
+            padding: 0 48px;
+        }
+
+        .section-header-row {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            margin-bottom: 40px;
+            gap: 24px;
+            flex-wrap: wrap;
         }
 
         .section-title {
-            font-weight: 800;
-            color: white;
-            font-size: clamp(2rem, 4vw, 3rem);
+            font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+            font-weight: 400;
+            line-height: 1.12;
             letter-spacing: -0.02em;
+            color: var(--apri-ink);
         }
 
-        .section-subtitle {
-            font-size: 1.2rem;
-            color: var(--c-text-muted);
-            max-width: 700px;
-            margin: 1.5rem auto 0 auto;
+        .bento-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-auto-rows: 180px;
+            gap: 20px;
         }
 
-        .video-card {
-            border-radius: 20px;
-            overflow: hidden;
-            background: white;
-            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-            border: 1px solid var(--c-border);
-            text-decoration: none;
-            color: inherit;
-            height: 100%;
-        }
-
-        .video-card:hover {
-            text-decoration: none;
-            color: inherit;
-            transform: translateY(-8px);
-            box-shadow: var(--shadow-lg);
-            border-color: transparent;
-        }
-
-        .video-thumbnail {
+        .bento-tile {
             position: relative;
-            border-radius: 12px;
+            border-radius: var(--apri-radius-card);
             overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-            aspect-ratio: 16/9;
+            background: #FFFFFF;
+            border: 1.5px solid var(--apri-border);
+            transition: var(--apri-transition);
+            box-shadow: 0 14px 40px -5px rgba(185, 228, 232, 0.3);
+            cursor: pointer;
+            transform: translateZ(0);
+            will-change: transform;
         }
 
-        .play-button-overlay {
+        .bento-tile:hover {
+            border-color: var(--apri-border-hover);
+            transform: translateY(-6px);
+            box-shadow: 0 25px 60px -5px rgba(185, 228, 232, 0.5), 0 0 35px rgba(185, 228, 232, 0.3);
+        }
+
+        .bento-tile img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .bento-tile.tile-water img {
+            object-position: center top !important;
+        }
+
+        .bento-tile:hover img {
+            transform: scale(1.08);
+        }
+
+        .bento-tile-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(8, 10, 18, 0.15) 0%, rgba(8, 10, 18, 0.88) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 24px;
+            z-index: 2;
+        }
+
+        .bento-tile-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .bento-chip {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--apri-ink);
+            background: var(--apri-gradient-main);
+            border: 1px solid var(--apri-border);
+            padding: 5px 14px;
+            border-radius: var(--apri-radius-pill);
+        }
+
+        .bento-circle-btn {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FFFFFF;
+            font-size: 0.85rem;
+            transition: var(--apri-transition);
+        }
+
+        .bento-tile:hover .bento-circle-btn {
+            background: var(--apri-gradient-main);
+            color: var(--apri-ink);
+            transform: rotate(45deg);
+        }
+
+        .bento-tile-bottom h3 {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #FFFFFF;
+            margin: 0;
+        }
+
+        .bento-tile-bottom p.bento-tile-desc {
+            font-size: 0.86rem;
+            color: rgba(238, 238, 238, 0.92);
+            margin-top: 6px;
+            line-height: 1.42;
+            font-weight: 500;
+            max-width: 96%;
+        }
+
+        /* Bento Grid Dimensions */
+        .tile-col-7-row-2 { grid-column: span 7; grid-row: span 2; }
+        .tile-col-5-row-1 { grid-column: span 5; grid-row: span 1; }
+        .tile-col-6-row-1 { grid-column: span 6; grid-row: span 1; }
+
+        /* ==========================================================================
+           5. PHILOSOPHY & PILLARS
+           ========================================================================== */
+        .capabilities-section {
+            padding: 50px 0;
+            background: var(--apri-cream);
+            border-top: 1.5px solid var(--apri-border);
+            border-bottom: 1.5px solid var(--apri-border);
+            margin-bottom: 30px;
+        }
+
+        .capabilities-container {
+            max-width: 1560px;
+            margin: 0 auto;
+            padding: 0 48px;
+        }
+
+        .capabilities-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 48px;
+        }
+
+        .capability-box {
+            background: #FFFFFF;
+            border: 1.5px solid var(--apri-border);
+            border-radius: var(--apri-radius-card);
+            padding: 36px 30px;
+            transition: var(--apri-transition);
+            box-shadow: 0 14px 35px -5px rgba(185, 228, 232, 0.25);
+            transform: translateZ(0);
+        }
+
+        .capability-box:hover {
+            border-color: var(--apri-border-hover);
+            transform: translateY(-6px);
+            box-shadow: 0 22px 50px rgba(185, 228, 232, 0.45), 0 0 35px rgba(185, 228, 232, 0.25);
+        }
+
+        .capability-num {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: #3B4673;
+            background: var(--apri-cream);
+            border: 1px solid var(--apri-border);
+            padding: 4px 12px;
+            border-radius: var(--apri-radius-pill);
+            display: inline-block;
+            margin-bottom: 18px;
+        }
+
+        .capability-box h4 {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--apri-ink);
+            margin-bottom: 12px;
+        }
+
+        .capability-box p {
+            color: var(--apri-ink-muted);
+            font-size: 0.98rem;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        /* ==========================================================================
+           6. CURATED MILESTONES
+           ========================================================================== */
+        .gallery-rail-section {
+            padding: 40px 0 100px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .gallery-rail-container {
+            width: 100%;
+            overflow: hidden;
+            margin:50px 0 0 0;
+        }
+
+        .gallery-rail-track {
+            display: flex;
+            gap: 24px;
+            width: max-content;
+            animation: galleryRail 40s linear infinite;
+            will-change: transform;
+            transform: translate3d(0, 0, 0);
+        }
+
+        .gallery-rail-container:hover .gallery-rail-track {
+            animation-play-state: paused;
+        }
+
+        .gallery-rail-card {
+            width: 320px;
+            height: 380px;
+            border-radius: var(--apri-radius-card);
+            overflow: hidden;
+            border: 1.5px solid var(--apri-border);
+            background: #FFFFFF;
+            box-shadow: 0 14px 35px -5px rgba(185, 228, 232, 0.25);
+            flex-shrink: 0;
+            transition: var(--apri-transition);
+            transform: translateZ(0);
+        }
+
+        .gallery-rail-card:hover {
+            border-color: var(--apri-border-hover);
+            transform: translateY(-6px);
+            box-shadow: 0 22px 50px rgba(185, 228, 232, 0.45);
+        }
+
+        .gallery-rail-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .gallery-rail-card:hover img {
+            transform: scale(1.06);
+        }
+
+        @keyframes galleryRail {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-50%, 0, 0); }
+        }
+
+        /* ==========================================================================
+           7. MEDIA HUB & VIDEO GRID
+           ========================================================================== */
+        .media-section {
+            max-width: 1560px;
+            margin: 0 auto 110px;
+            padding: 0 48px;
+        }
+
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 40px;
+        }
+
+        .media-card {
+            background: #FFFFFF;
+            border: 1.5px solid var(--apri-border);
+            border-radius: var(--apri-radius-card);
+            padding: 16px;
+            transition: var(--apri-transition);
+            box-shadow: 0 14px 35px -5px rgba(185, 228, 232, 0.25);
+            transform: translateZ(0);
+        }
+
+        .media-card:hover {
+            border-color: var(--apri-border-hover);
+            transform: translateY(-5px);
+            box-shadow: 0 22px 50px rgba(185, 228, 232, 0.45);
+        }
+
+        .media-thumbnail {
+            position: relative;
+            border-radius: 18px;
+            overflow: hidden;
+            aspect-ratio: 16/9;
+            background: #000;
+            cursor: pointer;
+        }
+
+        .media-thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .media-thumbnail:hover img {
+            transform: scale(1.05);
+        }
+
+        .media-play-pill {
             position: absolute;
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
-            background: #a16b14;
-            width: 60px;
-            height: 60px;
+            width: 56px;
+            height: 56px;
             border-radius: 50%;
+            background: var(--apri-gradient-main);
+            border: 1.5px solid var(--apri-border);
+            color: var(--apri-ink);
             display: flex;
             align-items: center;
             justify-content: center;
-            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(185, 228, 232, 0.6);
+            transition: var(--apri-transition);
         }
 
-        @media (max-width: 991.98px) {
-            .hero {
-                top: 0 !important;
-                margin-top: -150px !important;
-                padding-top: 0 !important;
+        .media-thumbnail:hover .media-play-pill {
+            transform: translate(-50%, -50%) scale(1.15);
+            background: var(--apri-gradient-reverse);
+        }
+
+        .media-info {
+            padding: 16px 8px 6px;
+        }
+
+        .media-info h6 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--apri-ink);
+            margin-bottom: 6px;
+        }
+
+        .media-info p {
+            font-size: 0.9rem;
+            color: var(--apri-ink-muted);
+            margin: 0;
+        }
+
+        /* ==========================================================================
+           8. GRAND CTA BANNER (Color Combo: #EEEEEE & #B9E4E8)
+           ========================================================================== */
+        .cta-section {
+            max-width: 1440px;
+            margin: 0 auto 50px;
+            padding: 0 32px;
+        }
+
+        .cta-grand-card {
+            position: relative;
+            border-radius: 32px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #FFFFFF 0%, #EEEEEE 100%);
+            border: 2px solid var(--apri-border);
+            padding: 2px 45px;
+            box-shadow: 0 18px 50px rgba(185, 228, 232, 0.35);
+            transform: translateZ(0);
+        }
+
+        /* ==========================================================================
+           ORBITAL VENTURE ECOSYSTEM ANIMATION (Color Combo: #EEEEEE & #B9E4E8)
+           ========================================================================== */
+        :root {
+            --orbit-radius: 175px;
+            --orbit-speed: 46s;
+        }
+
+        .cta-layout {
+            display: grid;
+            grid-template-columns: 1.05fr 1fr;
+            gap: 28px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+           .cta-content h2 {
+            font-size: clamp(2.1rem, 3.8vw, 3.2rem);
+            font-weight: 400;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+            color: var(--apri-ink);
+            margin-bottom: 14px;
+        }   
+
+        .cta-desc-wrap {
+            display: flex;
+            align-items: stretch;
+            gap: 14px;
+            margin-bottom: 24px;
+            max-width: 480px;
+        }
+
+        .cta-accent-bar {
+            width: 4px;
+            background: linear-gradient(180deg, #236B73 0%, #B9E4E8 100%);
+            border-radius: 4px;
+            flex-shrink: 0;
+        }
+
+        .cta-desc-wrap p {
+            color: var(--apri-ink-muted);
+            font-size: 1rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Orbit Ecosystem Stage - Generous, Crisp & Balanced */
+        .orbit-ecosystem-stage {
+            position: relative;
+            width: 100%;
+            max-width: 470px;
+            height: 440px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            user-select: none;
+        }
+
+        /* Center Hub (Static Circle) */
+        .orbit-center-hub {
+            position: absolute;
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 35%, #4eaeb6 0%, #236B73 65%, #184e54 100%);
+            box-shadow: 0 0 0 9px rgba(185, 228, 232, 0.45),
+                        0 0 0 20px rgba(185, 228, 232, 0.18),
+                        0 18px 40px rgba(35, 107, 115, 0.35);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            z-index: 10;
+            pointer-events: none;
+            padding: 8px;
+        }
+
+        .orbit-center-hub .hub-icon {
+            color: #FFFFFF;
+            font-size: 1.55rem;
+            margin-bottom: 4px;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
+        }
+
+        .orbit-center-hub .hub-label-sub {
+            font-size: 0.64rem;
+            font-weight: 700;
+            letter-spacing: 0.22em;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.2;
+            text-transform: uppercase;
+        }
+
+        .orbit-center-hub .hub-label-main {
+            font-size: 0.82rem;
+            font-weight: 800;
+            letter-spacing: 0.14em;
+            color: #FFFFFF;
+            line-height: 1.15;
+            text-transform: uppercase;
+        }
+
+        .orbit-center-hub .hub-divider {
+            width: 24px;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 2px;
+            margin-top: 5px;
+        }
+
+        /* Static Dashed Orbit Track & Subtle Node Markers */
+        .orbit-track-ring {
+            position: absolute;
+            width: calc(var(--orbit-radius) * 2);
+            height: calc(var(--orbit-radius) * 2);
+            border-radius: 50%;
+            border: 1.5px dashed rgba(35, 107, 115, 0.38);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .orbit-track-ring::after {
+            content: '';
+            position: absolute;
+            inset: -22px;
+            border-radius: 50%;
+            border: 1px solid rgba(185, 228, 232, 0.4);
+        }
+
+        .orbit-track-node {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #236B73;
+            border: 1.5px solid #FFFFFF;
+            box-shadow: 0 0 5px rgba(35, 107, 115, 0.5);
+            top: 50%;
+            left: 50%;
+        }
+
+        .orbit-track-node.n-1 { transform: translate(-50%, -50%) rotate(-90deg) translateX(var(--orbit-radius)); }
+        .orbit-track-node.n-2 { transform: translate(-50%, -50%) rotate(-30deg) translateX(var(--orbit-radius)); }
+        .orbit-track-node.n-3 { transform: translate(-50%, -50%) rotate(30deg) translateX(var(--orbit-radius)); }
+        .orbit-track-node.n-4 { transform: translate(-50%, -50%) rotate(90deg) translateX(var(--orbit-radius)); }
+        .orbit-track-node.n-5 { transform: translate(-50%, -50%) rotate(150deg) translateX(var(--orbit-radius)); }
+        .orbit-track-node.n-6 { transform: translate(-50%, -50%) rotate(210deg) translateX(var(--orbit-radius)); }
+
+        /* Rotating Satellites Layer */
+        .orbit-rotator {
+            position: absolute;
+            inset: 0;
+            animation: orbitSpin var(--orbit-speed) linear infinite;
+            transform-origin: center center;
+            z-index: 5;
+            will-change: transform;
+        }
+
+        .orbit-slot {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            transform: rotate(var(--sat-angle));
+        }
+
+        .orbit-counter-align {
+            position: absolute;
+            top: 0;
+            left: 0;
+            transform: translateX(var(--orbit-radius)) rotate(calc(-1 * var(--sat-angle)));
+        }
+
+        .orbit-counter-spin {
+            position: absolute;
+            top: 0;
+            left: 0;
+            animation: orbitCounter var(--orbit-speed) linear infinite;
+            transform-origin: center center;
+            will-change: transform;
+        }
+
+        @keyframes orbitSpin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes orbitCounter {
+            from { transform: translate(-50%, -50%) rotate(0deg); }
+            to { transform: translate(-50%, -50%) rotate(-360deg); }
+        }
+
+        /* Hover Pause for Reading & Clicking */
+        .orbit-ecosystem-stage:hover .orbit-rotator,
+        .orbit-ecosystem-stage:hover .orbit-counter-spin {
+            animation-play-state: paused;
+        }
+
+        /* Clean Circular Venture Satellites (Planetary Badges) */
+        .orbit-circle-card {
+            width: 86px;
+            height: 86px;
+            border-radius: 50%;
+            background: #FFFFFF;
+            border: 2px solid rgba(185, 228, 232, 0.85);
+            box-shadow: 0 5px 16px rgba(35, 107, 115, 0.13), 0 1px 3px rgba(0, 0, 0, 0.05);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            text-decoration: none;
+            transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+                        box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+                        border-color 0.25s ease;
+            cursor: pointer;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+        }
+
+        .orbit-circle-card:hover {
+            transform: scale(1.15);
+            border-color: #236B73;
+            box-shadow: 0 12px 28px rgba(35, 107, 115, 0.28);
+            z-index: 25;
+        }
+
+        .orbit-circle-logo {
+            max-width: 66%;
+            max-height: 66%;
+            object-fit: contain;
+            transition: transform 0.25s ease;
+            filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.06));
+        }
+
+        .orbit-circle-card:hover .orbit-circle-logo {
+            transform: scale(1.08);
+        }
+
+        .orbit-card-tooltip {
+            position: absolute;
+            bottom: -32px;
+            left: 50%;
+            transform: translateX(-50%) translateY(4px);
+            background: #141726;
+            color: #FFFFFF;
+            padding: 4px 11px;
+            border-radius: 20px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            white-space: nowrap;
+            pointer-events: none;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+            border: 1px solid rgba(185, 228, 232, 0.3);
+            z-index: 30;
+        }
+
+        .orbit-circle-card:hover .orbit-card-tooltip {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        /* Backward Compatibility Fallback */
+        .partner-logos-grid, .orbit-card {
+            display: none;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 991px) {
+            .hero-portal-container {
+                grid-template-columns: 1fr;
+                gap: 48px;
+                padding: 0 24px;
+                text-align: center;
             }
 
-            .hero-img {
-                width: 100%;
-                height: 300px;
-                margin-bottom: 1rem;
+            .stats-section-wrap,
+            .bento-section,
+            .capabilities-container,
+            .media-section,
+            .cta-section {
+                padding-inline: 24px;
             }
 
-            .carousel-item .row {
-                min-height: 300px;
+            .hero-left-col {
+                align-items: center;
             }
 
-            .carousel-item .col-lg-6 {
-                min-height: 200px;
+            .hero-lead {
+                margin-inline: auto;
+            }
+
+            .portal-sculpture-shell {
+                transform: none;
+                max-width: 480px;
+            }
+
+            .portal-sculpture-shell:hover {
+                transform: translateY(-4px);
+            }
+
+            .stats-glass-card {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+
+            .stat-col:nth-child(2)::after {
+                display: none;
+            }
+
+            .capabilities-grid, .media-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-layout {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                text-align: center;
+            }
+
+            .cta-desc-wrap {
+                margin-inline: auto;
+                text-align: left;
+            }
+
+            .cta-content p {
+                margin-inline: auto;
+            }
+
+            .hero-btn-row, .cta-layout .btn-row {
+                justify-content: center;
+            }
+
+            :root {
+                --orbit-radius: 155px;
+            }
+
+            .orbit-ecosystem-stage {
+                max-width: 420px;
+                height: 400px;
+                margin: 10px auto 0;
+            }
+
+            .orbit-center-hub {
+                width: 125px;
+                height: 125px;
+            }
+
+            .orbit-circle-card {
+                width: 76px;
+                height: 76px;
             }
         }
 
-        @media (max-width: 575.98px) {
-            .hero {
-                top: 0 !important;
-                margin-top: -150px !important;
-                padding-top: 0 !important;
+        @media (max-width: 768px) {
+            :root {
+                --orbit-radius: 132px;
+                --orbit-speed: 40s;
             }
 
-            .hero-title {
-                font-size: clamp(1.5rem, 3vw, 2rem);
-                line-height: 1.4;
-                margin-bottom: 0.75rem;
+            .cta-section {
+                margin: 0 auto 35px;
+                padding: 0 16px;
             }
 
-            .hero-subtitle {
-                font-size: 0.9rem;
-                line-height: 1.3;
-                margin-bottom: 1rem;
+            .cta-grand-card {
+                padding: 28px 18px;
+            }
+
+            .hero-portal-section {
+                padding: 110px 0 40px;
+            }
+
+            .hero-headline {
+                font-size: 2.3rem;
+            }
+
+            .stats-glass-card {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-col:not(:last-child)::after {
+                display: none;
+            }
+
+            .tile-col-7-row-2, .tile-col-5-row-1, .tile-col-6-row-1 {
+                grid-column: span 12;
+                grid-row: span 1;
+            }
+
+            .orbit-ecosystem-stage {
                 max-width: 350px;
+                height: 340px;
             }
 
-            .carousel-item .row {
-                min-height: 250px;
-                padding: 1rem 0;
-            }
-        }
-        /* ==========================
-   HERO SECTION
-========================== */
-
-.hero {
-    position: relative;
-    width: 100%;
-    height: 100vh;
-    overflow: hidden;
-}
-
-.hero .carousel,
-.hero .carousel-inner,
-.hero .carousel-item,
-.hero-slide {
-    width: 100%;
-    height: 100vh;
-}
-
-.hero-slide {
-    position: relative;
-}
-
-.hero-slide img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-/* Dark Overlay */
-.hero-slide::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-   /* background: rgba(0, 0, 0, 0.55);*/
-    z-index: 1;
-}
-
-/* Content */
-.hero-content {
-    position: absolute;
-    bottom: 100px;
-    left: 70px;
-    z-index: 2;
-    color: #fff;
-    max-width: 700px;
-}
-
-.hero-line {
-     width: 4px;
-    height: 75px;
-    background: #d4af37;
-    margin-bottom: -88px;
-}
-
-.hero-content h1 {
-    font-size: 4rem;
-    font-weight: 700;
-    line-height: 1.15;
-    margin-bottom: 25px;
-    color: #fff;
-    /* margin-left: 16px; */
-}
-
-.hero-btn {
-    display: inline-block;
-    padding: 14px 32px;
-    color: #fff;
-    border: 2px solid #fff;
-    text-decoration: none;
-    font-weight: 600;
-    transition: 0.3s ease;
-    margin-left: 16px;
-}
-
-.hero-content {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    align-items: flex-start;
-
-    padding: 0 60px 80px;
-    z-index: 2;
-/* 
-    background: linear-gradient(
-        to top,
-        rgba(0, 0, 0, 0.95) 0%,
-        rgba(0, 0, 0, 0.75) 25%,
-        rgba(0, 0, 0, 0.35) 50%,
-        rgba(0, 0, 0, 0.05) 75%,
-        transparent 100%
-    ); */
-}
-
-.hero,
-.hero-slide,
-.carousel-item {
-    width: 100%;
-    height: 100vh;
-    position: relative;
-}
-.hero-btn:hover {
-    background: #fff;
-    color: #000;
-}
-
-/* Arrows */
-.carousel-control-prev,
-.carousel-control-next {
-    width: 55px;
-    height: 55px;
-    top: 50%;
-    transform: translateY(-50%);
-    background: rgba(255,255,255,0.15);
-    border-radius: 50%;
-    opacity: 1;
-}
-
-@media (max-width: 768px) {
-    .hero-content {
-        padding: 0 30px 70px;
-    }
-}
-
-.carousel-control-prev {
-    left: 30px;
-}
-
-.carousel-control-next {
-    right: 30px;
-}
-
-.carousel-control-prev:hover,
-.carousel-control-next:hover {
-    background: rgba(255,255,255,0.3);
-}
-
-/* Navbar on top */
-header {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 999;
-    background: transparent !important;
-    border: none !important;
-}
-
-.nav-links a,
-.logo {
-    color: #fff !important;
-}
-
-/* Responsive */
-@media(max-width:768px){
-
-    .hero-content{
-        left:30px;
-        right:30px;
-        bottom:70px;
-    }
-
-    .hero-content h1{
-        font-size:2.3rem;
-    }
-
-    .hero-line{
-        height:40px;
-    }
-
-    .carousel-control-prev{
-        left:15px;
-    }
-
-    .carousel-control-next{
-        right:15px;
-    }
-}
-
-/* Hero Section Layout */
-.hero-section {
-    background-color: #0b0b0b;
-    position: relative;
-    overflow: hidden;
-}
-
-.hero-slide {
-    height: 100vh;
-    min-height: 700px;
-    background-size: cover;
-    background-position: center right;
-    display: flex;
-    align-items: center;
-    position: relative;
-}
-
-.hero-container {
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    position: relative;
-    padding-top: 80px; /* Accounts for fixed navbar space */
-}
-
-/* Typography & Content styling */
-.hero-content {
-    max-width: 580px;
-    z-index: 2;
-    margin-bottom: auto;
-    margin-top: auto;
-}
-
-.hero-subtitle {
-    font-size: 0.75rem;
-    letter-spacing: 3px;
-    color: #c5a880;
-    text-transform: uppercase;
-    font-weight: 600;
-    display: block;
-    margin-bottom: 1.5rem;
-    position: relative;
-}
-
-.hero-subtitle::before {
-    content: '';
-    display: inline-block;
-    width: 25px;
-    height: 1px;
-    background-color: #c5a880;
-    vertical-align: middle;
-    margin-right: 10px;
-}
-
-.hero-subtitle-1::before {
-    content: '';
-    display: inline-block;
-    width: 23px;
-    height: 1px;
-    background-color: #c5a880;
-    vertical-align: middle;
-    margin-right: 10px;
-}
-.hero-subtitle-1::after {
-    content: '';
-    display: inline-block;
-    width: 23px;
-    height: 1px;
-    background-color: #c5a880;
-    vertical-align: middle;
-    margin-left: 10px;
-}
-
-.hero-subtitle-1 {
-    font-size: 0.75rem;
-    letter-spacing: 3px;
-    color: #c5a880;
-    text-transform: uppercase;
-    font-weight: 600;
-    display: block;
-    margin-bottom: 1.5rem;
-    position: relative;
-}
-
-.hero-title {
-    font-size: 4rem;
-    font-weight: 700;
-    color: #ffffff;
-    line-height: 1.1;
-    margin-bottom: 1.5rem;
-}
-
-.text-gold {
-    color: #a16b14;
-    background: linear-gradient(135deg, #e6ca9f 0%, #a16b14 60%, #a16b14 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-.hero-description {
-    color: #b0b0b0;
-    font-size: 0.95rem;
-    line-height: 1.6;
-    margin-bottom: 2.5rem;
-}
-
-/* Action Buttons */
-.hero-actions {
-    display: flex;
-    gap: 1rem;
-    align-items: center;
-}
-
-.btn-gold {
-    background: linear-gradient(135deg, #a16b14 30%,#e6ca9f  100%);
-    color: #000000 !important;
-    font-weight: 600;
-    padding: 0.75rem 2rem;
-    border-radius: 6px;
-    border: none;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 0.9rem;
-}
-
-.btn-gold:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
-}
-
-.video-btn {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.22);
-    color: #ffffff !important;
-    padding: 0.3rem 1rem;
-    border-radius: 6px;
-    font-size: 0.9rem;
-    backdrop-filter: blur(5px);
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
- transition: transform 0.2s ease, box-shadow 0.2s ease;
-    duration:300;
-}
-
-.video-btn:hover {
- background: linear-gradient(135deg, #a16b14 30%,#e6ca9f  100%);
- color:black;
-   transform: translateY(-2px);
-   border:none;
-}
-
-/* Metrics Cards at Bottom */
-.hero-metrics {
-    display: flex;
-    gap: 2rem;
-    z-index: 2;
-    margin-bottom: 2rem;
-    background: rgba(255, 255, 255, 0.02);
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    padding: 1.5rem 2rem;
-    border-radius: 12px;
-    backdrop-filter: blur(10px);
-    max-width: max-content;
-}
-
-.metric-item {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-}
-
-.metric-icon {
-    font-size: 1.5rem;
-    color: #d4af37;
-    background: rgba(212, 175, 55, 0.1);
-    width: 45px;
-    height: 45px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 8px;
-    border: 1px solid rgba(212, 175, 55, 0.2);
-}
-
-.metric-text h3 {
-    color: #ffffff;
-    font-size: 1.35rem;
-    font-weight: 700;
-    margin: 0;
-}
-
-.metric-text p {
-    color: #8c8c8c;
-    font-size: 0.75rem;
-    margin: 0;
-    line-height: 1.3;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-
-/* Scroll Down Component */
-.scroll-down {
-    position: absolute;
-    bottom: 2rem;
-    left: 50%;
-    transform: translateX(-50%);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-    color: #8c8c8c;
-    font-size: 0.7rem;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    z-index: 2;
-}
-
-.mouse-icon {
-    width: 20px;
-    height: 32px;
-    border: 2px solid rgba(255, 255, 255, 0.3);
-    border-radius: 10px;
-    position: relative;
-}
-
-.mouse-icon::before {
-    content: '';
-    width: 4px;
-    height: 8px;
-    background-color: #d4af37;
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    top: 6px;
-    border-radius: 2px;
-    animation: scrollMouse 1.5s infinite;
-}
-
-@keyframes scrollMouse {
-    0% { opacity: 1; top: 6px; }
-    100% { opacity: 0; top: 16px; }
-}
-
-/* Responsive adjustments */
-@media (max-width: 768px) {
-    .hero-title { font-size: 2.5rem; }
-    .hero-metrics { 
-        flex-direction: column; 
-        gap: 1.5rem; 
-        width: 100%;
-        max-width: 100%;
-    }
-    .hero-actions { flex-direction: column; align-items: stretch; }
-    .scroll-down { display: none; }
-}
-
-/* Container to keep static elements like 'Scroll Down' from sliding away */
-.global-hero-overlays {
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    height: 100%;
-    width: 100%;
-    pointer-events: none; /* Allows interacting with buttons beneath it */
-    z-index: 3;
-}
-
-.global-hero-overlays .scroll-down {
-    pointer-events: auto;
-}
-
-/* Customized Carousel Arrow Buttons */
-.hero-section .carousel-control-prev,
-.hero-section .carousel-control-next {
-    width: 4%;
-    height:4%;
-    opacity: 0.3;
-    transition: opacity 0.2s;
-    z-index: 4;
-}
-
-.hero-section .carousel-control-prev:hover,
-.hero-section .carousel-control-next:hover {
-    opacity: 0.9;
-}
-
-.hero-section .carousel-control-prev-icon,
-.hero-section .carousel-control-next-icon {
-    width: 2rem;
-    height: 2rem;
-    background-size: 50%;
-    /* background-color: rgba(212, 175, 55, 0.1);
-    border: 1px solid rgba(212, 175, 55, 0.3); */
-    border-radius: 50%;
-    padding: 1.5rem;
-}
-
-/* Custom Bottom Dash Indicators */
-.hero-section .carousel-indicators {
-    bottom: 3rem;
-    justify-content: flex-start;
-    left: calc((100vw - 1140px) / 2); /* Matches standard Bootstrap container alignment */
-    margin-left: 15px;
-    z-index: 4;
-}
-
-@media (max-width: 1200px) {
-    .hero-section .carousel-indicators {
-        left: 10%;
-    }
-}
-
-.hero-section .carousel-indicators [data-bs-target] {
-    width: 30px;
-    height: 3px;
-    background-color: #ffffff;
-    opacity: 0.2;
-    border: none;
-    transition: all 0.3s ease;
-}
-
-.hero-section .carousel-indicators .active {
-    opacity: 1;
-    background: linear-gradient(135deg, #d4af37 0%, #aa7c11 100%);
-    width: 50px;
-}
-
-/* Container & Section Styles */
-.ventures-section {
-    background: linear-gradient(300deg, #000000 40%, #a16a13 100%, #a16a13 100%);
-    /* background-color:black; */
-    padding: 50px 0 80px 0;
-    font-family: 'Poppins', sans-serif;
-    overflow: hidden;
-      padding:130px 5%;
-}
-
-
-.ventures-header .subtitle {
-    font-size: 0.75rem;
-    letter-spacing: 3px;
-    color: #ffffff;
-    text-transform: uppercase;
-    font-weight: 600;
-    display: block;
-    margin-bottom: 5px;
-}
-
-.ventures-header .title {
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: #ffffff;
-}
-
-/* Full-Height Accordion Core Layout */
-.funky-accordion-container {
-    display: flex;
-    width: 100%;
-    height: 75vh;
-    min-height: 550px;
-    background-color: #000;
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
-}
-
-.accordion-panel {
-    position: relative;
-    flex: 1;
-    height: 100%;
-    background-image: var(--bg-image);
-    background-size: cover;
-    background-position: center;
-    cursor: pointer;
-    overflow: hidden;
-    transition: flex 0.6s cubic-bezier(0.25, 1, 0.5, 1);
-}
-
-/* Linear dark mask on image background */
-.panel-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.95) 10%, rgba(0, 0, 0, 0.2) 50%);
-    transition: background 0.4s ease;
-    z-index: 1;
-}
-
-.accordion-panel:hover .panel-overlay {
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 10%, rgba(0, 0, 0, 0.2) 40%);
-}
-
-/* Expanded State Behavior */
-.accordion-panel.active {
-    flex: 4;
-    cursor: default;
-}
-
-.panel-content {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    z-index: 2;
-}
-
-/* Collapsed Title Rotated Vertical Text */
-.panel-collapsed-title {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%) rotate(-90deg);
-    white-space: nowrap;
-    opacity: 1;
-    transition: opacity 0.3s ease;
-    pointer-events: none;
-}
-
-.panel-collapsed-title h3 {
-    color: rgba(255, 255, 255, 0.5);
-    font-size: 1.25rem;
-    font-weight: 600;
-    letter-spacing: 1px;
-    margin: 0;
-    text-transform: uppercase;
-    transition: color 0.3s ease;
-}
-
-.accordion-panel:hover .panel-collapsed-title h3 {
-    color: #ffffff;
-}
-
-.accordion-panel.active .panel-collapsed-title {
-    opacity: 0;
-}
-
-/* Expanded Content Area Layout */
-.panel-expanded-content {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    padding: 40px;
-    opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 0.4s ease, transform 0.4s ease;
-    max-width: 650px;
-}
-
-.accordion-panel.active .panel-expanded-content {
-    opacity: 1;
-    transform: translateY(0);
-    transition-delay: 0.2s;
-}
-
-/* Inner Elements Text Styling */
-.venture-tag {
-    font-size: 0.7rem;
-    letter-spacing: 2px;
-    color: #d4af37;
-    text-transform: uppercase;
-    font-weight: 600;
-    display: inline-block;
-    margin-bottom: 10px;
-}
-
-.panel-expanded-content h2 {
-    color: #ffffff;
-    font-size: 2.2rem;
-    font-weight: 700;
-    margin-bottom: 15px;
-}
-
-.venture-desc {
-    color: #b0b0b0;
-    font-size: 0.95rem;
-    line-height: 1.6;
-    margin-bottom: 25px;
-}
-
-/* Glassmorphism Offer Badge Card */
-.offer-badge {
-    background: rgba(212, 175, 55, 0.06);
-    border: 1px solid rgba(212, 175, 55, 0.2);
-    border-radius: 8px;
-    padding: 15px 20px;
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    backdrop-filter: blur(10px);
-}
-
-.offer-badge i {
-    font-size: 1.5rem;
-    color: #d4af37;
-    background: rgba(212, 175, 55, 0.1);
-    width: 40px;
-    height: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    flex-shrink: 0;
-}
-
-.offer-badge span {
-    color: #e0e0e0;
-    font-size: 0.9rem;
-    line-height: 1.4;
-}
-
-.offer-badge strong {
-    color: #ffffff;
-    font-weight: 600;
-    background: linear-gradient(135deg, #ffe0a3 0%, #d4af37 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-/* Responsiveness: Switch to vertical stack accordion layout on smaller screens */
-@media (max-width: 991px) {
-    .funky-accordion-container {
-        flex-direction: column;
-        height: auto;
-    }
-    
-    .accordion-panel {
-        width: 100%;
-        height: 120px;
-        transition: height 0.5s cubic-bezier(0.25, 1, 0.5, 1);
-    }
-    
-    .accordion-panel.active {
-        height: 420px;
-        flex: none;
-    }
-    
-    .panel-collapsed-title {
-        transform: translate(-50%, -50%) rotate(0deg);
-        top: 50%;
-        left: 50%;
-    }
-    
-    .panel-expanded-content {
-        padding: 20px;
-    }
-    
-    .panel-expanded-content h2 {
-        font-size: 1.6rem;
-    }
-}
-
-/* Container hides the horizontal scrollbar */
-.smooth-slider-container {
-    overflow: hidden;
-    width: 100%;
-    position: relative;
-    padding: 10px 0;
-}
-
-/* The track where images line up horizontally */
-.smooth-slider-track {
-    display: flex;
-    width: max-content;
-    gap:15px;
-    /* Adjust '40s' to make it faster (lower number) or slower (higher number) */
-    animation: scrollContinuous 110s linear infinite; 
-}
-
-/* Individual slide item spacing and sizing */
-.smooth-slider-item {
-    width: 350px; /* Forces a consistent width for gallery items */
-    flex-shrink: 0;
-}
-
-/* Pause the slider animation on hover so users can look closer */
-.smooth-slider-container:hover .smooth-slider-track {
-    animation-play-state: paused;
-}
-
-/* Keyframe for seamless infinite scrolling */
-@keyframes scrollContinuous {
-    0% {
-        transform: translateX(0);
-    }
-    100% {
-        /* Translates exactly halfway because we duplicated the image array */
-        transform: translateX(-50%); 
-    }
-}
-.bento-grid{
-    display:grid;
-    grid-template-columns: 2fr 1fr 1fr 1fr;
-    grid-template-rows: 220px 220px;
-    gap:15px;
-}
-
-.card-1{
-    grid-column:1;
-    grid-row:1 / span 2;
-}
-
-.card-2{
-    grid-column:2 / span 3;
-    grid-row:1;
-}
-
-.card-3{
-    grid-column:2;
-    grid-row:2;
-}
-
-.card-4{
-    grid-column:3;
-    grid-row:2;
-}
-
-.card-5{
-    grid-column:4;
-    grid-row:2;
-}
-
-.bento-card{
-    position:relative;
-    overflow:hidden;
-    border-radius:20px;
-    cursor:pointer;
-}
-
-.bento-card img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    transition:.5s;
-}
-
-.bento-card:hover img{
-    transform:scale(1.1);
-}
-
-.overlay{
-    position:absolute;
-    inset:0;
-    display:flex;
-    align-items:flex-end;
-    padding:20px;
-    background:linear-gradient(
-        to top,
-        rgba(0,0,0,.8),
-        rgba(0,0,0,.2),
-        transparent
-    );
-}
-
-.overlay h3{
-    color:#fff;
-    margin:0;
-    font-size:1.3rem;
-}
-
-@media(max-width:768px){
-
-    .bento-grid{
-        grid-template-columns:1fr;
-        grid-template-rows:auto;
-    }
-
-    .card-1,
-    .card-2,
-    .card-3,
-    .card-4,
-    .card-5{
-        grid-column:auto;
-        grid-row:auto;
-        min-height:250px;
-    }
-
-}
-
-
-
-.ventures-layout{
-    display:grid;
-    grid-template-columns: 70% 30%;
-    gap:60px;
-    align-items:center;
-}
-
-/* Left Side */
-
-.ventures-content{
-    color:#fff;
-}
-
-.subtitle{
-    color:#c8a24d;
-    font-size:14px;
-    letter-spacing:3px;
-}
-
-.title{
-    font-size:4rem;
-    margin:15px 0;
-    line-height:1.1;
-}
-
-.text-gold{
-    color:#c8a24d;
-    font-weight:600;
-}
-
-.explore{
-       font-size:4rem;
-    font-weight:600;
-}
-
-.about-title{
-    font-size:4rem;
-    font-weight:500;
-}
-
-.venture-text{
-    color:rgba(255,255,255,.75);
-    line-height:1.8;
-    margin:25px 0;
-}
-
-.venture-btn{
-    display:inline-block;
-    padding:14px 32px;
-    border:1px solid #c8a24d;
-    color:#c8a24d;
-    text-decoration:none;
-    border-radius:50px;
-    transition:.3s;
-}
-
-.venture-btn:hover{
-    background:#c8a24d;
-    color:#000;
-}
-
-/* Right Side Bento Grid */
-
-.bento-grid{
-    display:grid;
-    grid-template-columns:2fr 1fr 1fr 1fr;
-    grid-template-rows:220px 220px;
-    gap:15px;
-}
-
-.card-1{
-    grid-column:1;
-    grid-row:1 / span 2;
-}
-
-.card-2{
-    grid-column:2 / span 3;
-    grid-row:1;
-}
-
-.card-3{
-    grid-column:2;
-    grid-row:2;
-}
-
-.card-4{
-    grid-column:3;
-    grid-row:2;
-}
-
-.card-5{
-    grid-column:4;
-    grid-row:2;
-}
-
-.bento-card{
-    position:relative;
-    overflow:hidden;
-    border-radius:24px;
-}
-
-.bento-card img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    transition:.5s;
-}
-
-.bento-card:hover img{
-    transform:scale(1.1);
-}
-
-.overlay{
-    position:absolute;
-    inset:0;
-    display:flex;
-    align-items:flex-end;
-    padding:20px;
-    background:linear-gradient(
-        to top,
-        rgba(0,0,0,.85),
-        rgba(0,0,0,.2),
-        transparent
-    );
-}
-
-.overlay h3{
-    color:#fff;
-    margin:0;
-    font-size:1.2rem;
-}
-
-/* Mobile */
-
-@media(max-width:992px){
-
-    .ventures-layout{
-        grid-template-columns:1fr;
-    }
-
-    .title{
-        font-size:3rem;
-    }
-
-    .bento-grid{
-        grid-template-columns:1fr;
-        grid-template-rows:auto;
-    }
-
-    .card-1,
-    .card-2,
-    .card-3,
-    .card-4,
-    .card-5{
-        grid-column:auto;
-        grid-row:auto;
-        min-height:250px;
-    }
-}
-
-
-.border{
-    margin-top:-50px;
-    /* margin-bottom:33px; */
-    z-index:99999;
-    border-top-right-radius:50px;
-    border-top-left-radius:50px;
-     /* border-bottom-right-radius:50px;
-    border-bottom-left-radius:50px; */
-}
-
-
-.text-gold-1{
-    color: #a16b14;
-    /* font-weight:800; */
-    background:linear-gradient(135deg, #e6ca9f 0%, #a16b14 60%, #a16b14 100%);
-      -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    font-weight:800;
-}
-.gold-text {
-  background: linear-gradient(135deg, #e6ca9f 0%, #a16b14 60%, #a16b14 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  display: inline-block; /* Ensures the gradient bounds apply correctly to the symbol */
-}
-/* 
-.cta{
-    background:linear-gradient(135deg, #f59c15 0%, #675333 50%, #ff9d00 100%);
-}
-
-  .cta-card{
-            position:relative;
-            overflow:hidden;
-            background:linear-gradient(90deg, #5c3b0b 0%, #c98211 30%, #ffffff 100%);
-     
-            min-height:340px;
-            padding:80px 70px;
- 
-            box-shadow:0 20px 50px rgba(0,0,0,.12);
-        }
-
-        .content{
-            position:relative;
-            z-index:2;
-            max-width:550px;
-        }
-
-        .content h2{
-            color:#000;
-            font-size:56px;
-            font-weight:700;
-            margin-bottom:15px;
-        }
-
-        .content p{
-            color:rgba(255,255,255,.9);
-            line-height:1.7;
-            max-width:400px;
-            margin-bottom:35px;
-        }
-
-        .buttons{
-            display:flex;
-            gap:15px;
-            flex-wrap:wrap;
-        }
-
-        .btn{
-            display:flex;
-            align-items:center;
-            gap:20px;
-            background:#000;
-            color:#fff;
-            text-decoration:none;
-            padding:14px 25px;
-            border-radius:50px;
-            transition:.3s;
-        }
-
-        .btn:hover{
-            transform:translateY(-3px);
-        }
-
-        .btn span{
-            width:16px;
-            height:16px;
-            background:#fff;
-            border-radius:50%;
-        }
-
-
-        @media(max-width:768px){
-
-            .cta-card{
-                padding:50px 30px;
+            .orbit-center-hub {
+                width: 110px;
+                height: 110px;
             }
 
-            .content h2{
-                font-size:40px;
+            .orbit-center-hub .hub-icon {
+                font-size: 1.25rem;
             }
 
-            .circles{
-                right:-300px;
+            .orbit-center-hub .hub-label-sub {
+                font-size: 0.52rem;
             }
-        } */
 
-        .cta-card{
-    position:relative;
-    overflow:hidden;
-    background:linear-gradient(0deg, #dfb270 0%, #f9bf68 10%, #000000 100%);
-    /* border-radius:30px; */
-    padding:80px;
-}
+            .orbit-center-hub .hub-label-main {
+                font-size: 0.68rem;
+            }
 
-.cta-wrapper{
-    position:relative;
-    z-index:2;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:80px;
-}
+            .orbit-circle-card {
+                width: 66px;
+                height: 66px;
+            }
 
-.content{
-    flex:1;
-    max-width:550px;
-}
+            .orbit-circle-logo {
+                max-width: 65%;
+                max-height: 65%;
+            }
+        }
 
-.footer-logo {
-    width: 104px;
-    height: 100px;
-    margin: 0 0 0 -20px;
+        @media (max-width: 480px) {
+            :root {
+                --orbit-radius: 115px;
+            }
 
-    filter: brightness(0) invert(1);
-}
+            .orbit-ecosystem-stage {
+                max-width: 310px;
+                height: 300px;
+            }
 
-.logo-grid{
-    flex:1;
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:13px;
-    max-width:500px;
-}
-.logo-grid img{
-    width:76%;
-    height:100%;
-    object-fit:contain;
-    background:#fff;
-    padding:10px;
-    border-radius:96px;
-    border:1px solid rgba(161,106,19,.15);
-    transition:.4s;
-}
+            .orbit-circle-card {
+                width: 56px;
+                height: 56px;
+            }
 
-.logo-grid img:hover{
-    transform:translateY(-5px);
-    border-color:#a16a13;
-    box-shadow:0 15px 35px rgba(161,106,19,.15);
-}
+            .orbit-center-hub {
+                width: 96px;
+                height: 96px;
+            }
 
-@keyframes float{
-    0%,100%{
-        transform:translateY(0);
-    }
-    50%{
-        transform:translateY(-10px);
-    }
-}
-.content h2{
-    font-size:50px;
-    font-weight: 800;
-    line-height: 1.1;
-    color: #ffffff;
-    margin-bottom: 25px;
-    letter-spacing: -1px;
-    position: relative;
-}
+            .orbit-center-hub .hub-icon {
+                font-size: 1.05rem;
+            }
 
-.content h2::after{
-    content: "";
-    width: 90px;
-    height: 4px;
-    background: linear-gradient(
-        90deg,
-        #f59c15,
-        #a16a13
-    );
-    display: block;
-    margin-top: 18px;
-    border-radius: 20px;
-}
+            .orbit-center-hub .hub-label-sub {
+                font-size: 0.48rem;
+            }
 
-.content p{
-    font-size: 1.1rem;
-    line-height: 1.9;
-    color: #ffffff;
-    max-width: 540px;
-    margin-bottom: 40px;
-}
-
-.buttons{
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.text-gold-2{
-        background: linear-gradient(0deg, #e6ca9f 0%, #a16b14 60%, #a16b14 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-
-}
-
-.btn{
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    padding: 16px 34px;
-    border-radius: 60px;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    overflow: hidden;
-    transition: all .4s ease;
-}
-.btn:first-child{
-    background: linear-gradient(
-        135deg,
-        #f59c15 0%,
-        #a16a13 100%
-    );
-    color: #fff;
-    box-shadow: 0 15px 35px rgba(161,106,19,.25);
-}
-
-.btn:first-child:hover{
-    transform: translateY(-4px);
-    box-shadow: 0 20px 45px rgba(161,106,19,.35);
-}
-
-.btn:last-child{
-    background: white;
-    color: #a16a13;
-    border: 2px solid #a16a13;
-}
-
-.btn:last-child:hover{
-    background: #a16a13;
-    color: #fff;
-    transform: translateY(-4px);
-}
-
-.btn{
-    display:inline-flex;
-    align-items:center;
-    gap:12px;
-}
-
-.btn i{
-    font-size:16px;
-    transition:transform .3s ease;
-}
-
-.btn:hover i{
-    transform:translateX(3px);
-}
-
-.logo-img-1{
-        height: 85px;
-    width: auto;
-    filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.05));
-    transition: var(--transition-smooth);
-}
-
-</style>
+            .orbit-center-hub .hub-label-main {
+                font-size: 0.62rem;
+            }
+        }
+    </style>
 </head>
 
 <body>
-    <!-- Header -->
+    <!-- Hardware-Accelerated Ambient Cursor -->
+    <div class="apri-cursor-glow" id="cursorGlow"></div>
 
+    <!-- Header Navigation -->
+    <?php include __DIR__ . '/../components/navbar.php'; ?>
 
-<?php include '../components/navbar.php'; ?>
+    <!-- ==========================================================================
+         1. APRICODE EDITORIAL & 3D SCULPTURAL PORTAL HERO
+         ========================================================================== -->
+    <section class="hero-portal-section">
+        <div class="hero-portal-container">
+            
+            <!-- Left Column: Apricode Giant Editorial Typography & Explore Pin -->
+            <div class="hero-left-col">
+                <div class="apri-pill-tag">
+                    <span class="pill-dot"></span>
+                    <span>Since ·2017</span>
+                </div>
+                <h1 class="hero-headline">
+                    <span class="hero1">An Enterprise<br></span>
+                    <span class="hero-headline-accent">Of Possibilities</span>
+                    <!-- <span class="hero2"> What Lasts</span> -->
+                </h1>
+                <p class="hero-lead">
+                    Connecting ideas, businesses and opportunities through a shared vision of excellence.
+                    Growing with purpose. Building for generations.
+                </p>
 
-    <!-- Login Modal -->
-    <div class="modal-overlay" id="loginModal">
-        <div class="login-modal">
-            <div class="modal-header">
-                <h2>Choose Login Type</h2>
-                <button class="close-modal" onclick="closeLoginModal()">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-            <div class="login-options">
-                <a href="../../customer" class="login-option">
-                    <i class="fas fa-user-circle"></i>
-                    <div class="option-content">
-                        <div class="option-title">Login as Customer</div>
-                        <div class="option-description">Access your investment dashboard</div>
+                <!-- Apricode Signature Explore Cue -->
+                <div class="apri-explore-cue" onclick="apriScrollTo('#ventures')">
+                    <span class="explore-text">Explore the experience</span>
+                    <div class="explore-line-pin">
+                        <span class="explore-line"></span>
+                        <span class="explore-pin"></span>
                     </div>
+                </div>
+
+                <div class="hero-btn-row">
+                    <!-- <a href="/opportunities.php" class="btn-apri-primary">
+                        <span>Explore Opportunities</span>
+                        <i class="fas fa-arrow-right"></i> -->
+                    </a>
+                    <!-- <a href="./about.php" class="btn-apri-glass">
+                        <span>Our Philosophy</span>
+                    </a> -->
+                </div>
+            </div>
+
+            <!-- Right Column: Apricode 3D Sculptural Portal Showcase (Automated Continuous Venture Slider) -->
+            <div class="hero-right-col">
+                <div class="portal-sculpture-shell" id="portalShell">
+                    <div class="portal-contour-1"></div>
+                    <div class="portal-contour-2"></div>
+                    <div class="portal-contour-3"></div>
+
+                    <!-- Prev & Next Glass Navigation Arrows -->
+                    <button class="portal-nav-arrow prev" id="portalPrev" aria-label="Previous Venture">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="portal-nav-arrow next" id="portalNext" aria-label="Next Venture">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <div class="portal-viewport">
+                        <!-- Slide Progress Fill Line (Cleanly contained within viewport with 24px border-radius) -->
+                        <div class="portal-progress-bar">
+                            <div class="portal-progress-fill" id="portalProgress"></div>
+                        </div>
+
+                        <!-- Slide Counter Badge -->
+                        <div class="portal-slide-counter">
+                            <span id="slideCurrent">01</span> / <span id="slideTotal">05</span>
+                        </div>
+
+                        <div class="portal-display-bg" id="displayBg" style="background-image: url('./assets/card_gold_diamonds.jpg');"></div>
+                        <div class="portal-contour-1" style="inset: 6px; border-color: rgba(185, 228, 232, 0.25);"></div>
+                        <div class="portal-display-content" id="displayContent">
+                            <!-- <span class="portal-tag" id="displayTag">✦ LUXURY COMMODITIES & JEWELRY</span> -->
+                            <h3 class="portal-title" id="displayTitle">Liyas Gold & Diamonds</h3>
+                            <p class="portal-desc" id="displayDesc">
+                                100% BIS hallmarked gold and certified diamond jewelry with transparent pricing and disciplined micro-savings schemes.
+                            </p>
+                            <div>
+                                <!-- <a href="https://liyasgoldanddiamonds.com/" target="_blank" class="btn-apri-primary" id="displayLink" style="padding: 10px 24px; font-size: 0.88rem;"> -->
+                                    <!-- <span>Explore Vertical</span>
+                                    <i class="fas fa-arrow-right"></i> -->
+                                <!-- </a> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Venture Selector Pills (Underneath Portal) -->
+                <div class="portal-venture-pills" id="ventureTabs">
+                    <button class="portal-tab-pill active" data-index="0">
+                        <span class="pill-idx">01</span>
+                        <span>Gold & Diamonds</span>
+                    </button>
+                    <button class="portal-tab-pill" data-index="1">
+                        <span class="pill-idx">02</span>
+                        <span>GD Edu Tech</span>
+                    </button>
+                    <button class="portal-tab-pill" data-index="2">
+                        <span class="pill-idx">03</span>
+                        <span>The Brand Weave</span>
+                    </button>
+                    <button class="portal-tab-pill" data-index="3">
+                        <span class="pill-idx">04</span>
+                        <span>Furniture & Electronics</span>
+                    </button>
+                    <button class="portal-tab-pill" data-index="4">
+                        <span class="pill-idx">05</span>
+                        <span>Liyas Water</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         2. IMPACT STATS BAR (#EEEEEE & #B9E4E8)
+         ========================================================================== -->
+    <section class="stats-section-wrap">
+        <div class="stats-glass-card">
+            <div class="stat-col">
+                <span class="stat-value">05+</span>
+                <span class="stat-title">Business Ventures</span>
+            </div>
+            <div class="stat-col">
+                <span class="stat-value">50,000+</span>
+                <span class="stat-title">Trusted Customers</span>
+            </div>
+            <div class="stat-col">
+                <span class="stat-value">100%</span>
+                <span class="stat-title">COMMITMENT TO QUALITY</span>
+            </div>
+            <div class="stat-col">
+                <span class="stat-value">01</span>
+                <span class="stat-title">Shared Vision</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         3. CONTINUOUS RUNNING TICKER
+         ========================================================================== -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-block">
+                <span class="marquee-node"><i class="fas fa-diamond"></i> CUSTOMER TRUST</span>
+                <span class="marquee-node"><i class="fas fa-diamond"></i> Venture Capital</span>
+                <span class="marquee-node"><i class="fas fa-diamond"></i> EDUCATION & INNOVATION</span>
+                <span class="marquee-node"><i class="fas fa-diamond"></i> Sustainable Infrastructure</span>
+                <span class="marquee-node"><i class="fas fa-diamond"></i> Digital Innovation</span>
+                <span class="marquee-node"><i class="fas fa-diamond"></i> Generational Wealth</span>
+                <span class="marquee-node"><i class="fas fa-diamond"></i> Strategic Growth</span>
+            </div>
+            <div class="marquee-block">
+                <span class="marquee-node"><i class="fas fa-diamond"></i> CUSTOMER TRUST</span>
+                <span class="marquee-node"><i class="fas fa-diamond"></i> Venture Capital</span>
+                <span class="marquee-node"><i class="fas fa-diamond"></i> EDUCATION & INNOVATION</span>
+                <span class="marquee-node"><i class="fas fa-diamond"></i> Sustainable Infrastructure</span>
+                <span class="marquee-node"><i class="fas fa-diamond"></i> Digital Innovation</span>
+                <span class="marquee-node"><i class="fas fa-diamond"></i> Generational Wealth</span>
+                <span class="marquee-node"><i class="fas fa-diamond"></i> Strategic Growth</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         4. ARCHITECTURAL BENTO GRID (Our Verticals)
+         ========================================================================== -->
+    <section class="bento-section" id="ventures">
+        <div class="section-header-row">
+            <div>
+                <!-- <div class="apri-pill-tag"> -->
+                    <!-- <span class="pill-dot"></span> -->
+                    <!-- <span>Our Multi-Sector Portfolio</span> -->
+                <!-- </div> -->
+                <h2 class="section-title">
+                   One Vision.<br>
+                    <span class="apri-gradient-text">  Diverse Businesses.</span>
+                </h2>
+            </div>
+            <!-- <div>
+                <a href="./about.php" class="btn-apri-glass">
+                    <span>View All Verticals</span>
+                    <i class="fas fa-arrow-right"></i>
                 </a>
-                <a href="../../promoter/" class="login-option">
-                    <i class="fas fa-user-tie"></i>
-                    <div class="option-content">
-                        <div class="option-title">Login as Promoter</div>
-                        <div class="option-description">Manage your promoter account</div>
-                    </div>
-                </a>
-                <div style="text-align: center; margin-top: 20px; padding-top: 20px; border-top: 1px solid #eee;">
-                    <!-- <p style="color: var(--subtext-color); margin-bottom: 15px;">Don't have an account? <a href="https://lb.liyasgoldsavings.in//refer?id=GDP0001&ref=NTAw" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">Register Now</a></p> -->
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Mobile Menu -->
-    <div class="mobile-menu" id="mobileMenu">
-        <button class="mobile-menu-close" onclick="toggleMobileMenu()">
-            <i class="fas fa-times"></i>
-        </button>
-        <div class="mobile-nav-links">
-            <a href="./"><i class="fas fa-home"></i> Home</a>
-            <a href="./about.php"><i class="fas fa-info-circle"></i> About Us</a>
-            <!-- <a href="./Gallery"><i class="fas fa-images"></i> Gallery</a>
-            <a href="./Certificates"><i class="fas fa-certificate"></i> Certificates</a>
-            <a href="./SavingsPlan"><i class="fas fa-piggy-bank"></i> Savings Plan</a>
-            <a href="./Blog"><i class="fas fa-blog"></i> Blog</a>
-            <a href="./ContactUs"><i class="fas fa-envelope"></i> Contact Us</a> -->
-        </div>
-    </div>
-
-<section class="hero-section">
-    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
-        
-        <div class="carousel-indicators">
-            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
-            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
-            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
-            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
-            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="5" aria-label="Slide 6"></button>
-            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="6" aria-label="Slide 7"></button>
+            </div> -->
         </div>
 
-        <div class="carousel-inner">
+        <div class="bento-cards-grid">
             
-            <div class="carousel-item active">
-                <div class="hero-slide" style="background-image: linear-gradient(to right, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.3) 100%), url('./assets/new1.jpeg');">
-                    <div class="container hero-container">
-                        <div class="hero-content">
-                            <span class="hero-subtitle">INVESTING TODAY, IMPACTING TOMORROW</span>
-                            <h1 class="hero-title">
-                                Pro Gee Dee <br>
-                                <span class="text-gold">Ventures</span>
-                            </h1>
-                            <p class="hero-description">
-                                Strategic investments across technology, gold, diamonds, and digital innovation. 
-                                Partnering with ambitious companies to drive sustainable growth and shape tomorrow's market leaders.
-                            </p>
-                            <div class="hero-actions">
-                                <a href="/opportunities.php" class="btn btn-gold">
-                                    Explore Opportunities 
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-                                        <path fill-rule="evenodd" d="1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l4 4a.5.5 0 0 1-.708.708L1.5 8.5A.5.5 0 0 1 1 8"/>
-                                    </svg>
-                                </a>
-                                <!-- <a href="/about.php" class="btn btn-outline-light video-btn">
-                                    <span style="color:black;">Learn More</span> <i class="bi bi-play-circle"></i>
-                                </a> -->
-                            </div>
-                        </div>
+            <!-- Tile 1: Hero Bento (7 Cols, 2 Rows) - Liyas Gold & Diamonds -->
+            <div class="bento-tile tile-col-7-row-2" onclick="window.open('https://liyasgoldanddiamonds.com/', '_blank')">
+                <img src="./assets/card_gold_diamonds.jpg" alt="Liyas Gold & Diamonds" loading="lazy">
+                <div class="bento-tile-overlay">
+                    <div class="bento-tile-top">
+                        <!-- <span class="bento-chip">✦ Precious Commodities & Jewelry</span> -->
+                        <div class="bento-circle-btn"><i class="fas fa-arrow-up-right"></i></div>
                     </div>
-                </div>
-            </div>
-            
-            <div class="carousel-item">
-                <div class="hero-slide" style="background-image: linear-gradient(to right, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.3) 70%), url('./assets/gd.jpeg');">
-                    <div class="container hero-container">
-                        <div class="hero-content">
-                           <span class="hero-subtitle">INVESTING TODAY, IMPACTING TOMORROW</span>
-                            <h1 class="hero-title">
-                                Golden 
-                                <span class="text-gold">Dream </span>
-                            </h1>
-                            <p class="hero-description">
-                                   Premium gold, diamond, and gemstone jewelry with investment plans and customization options. Trusted by 10,000+ clients for quality and ethical sourcing.
-                            </p>
-                            <div class="hero-actions">
-                                <a href="h" class="btn btn-gold">
-                                    View Asset Portfolio
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-                                        <path fill-rule="evenodd" d="1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l4 4a.5.5 0 0 1-.708.708L1.5 8.5A.5.5 0 0 1 1 8"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
+                    <div class="bento-tile-bottom">
+                        <h3>Liyas Gold & Diamonds</h3>
+                        <!-- <p class="bento-tile-desc">100% BIS hallmarked gold and certified diamond jewelry with heritage bridal collections and flexible savings plans.</p> -->
                     </div>
                 </div>
             </div>
 
-            <div class="carousel-item">
-                <div class="hero-slide" style="background-image: linear-gradient(to right, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.3) 100%), url('./assets/brand.jpeg');">
-                    <div class="container hero-container">
-                        <div class="hero-content">
-                          <span class="hero-subtitle">INVESTING TODAY, IMPACTING TOMORROW</span>
-                            <h1 class="hero-title">
-                                The Brand  
-                                <span class="text-gold">Weave</span>
-                            </h1>
-                            <p class="hero-description">
-                              Digital agency specializing in creative solutions, digital marketing, branding, and design. Empowering businesses to grow online with data-driven strategies
-                            </p>
-                            <div class="hero-actions">
-                                <a href="/contact.php" class="btn btn-gold">
-                                    Partner With Us
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-                                        <path fill-rule="evenodd" d="1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l4 4a.5.5 0 0 1-.708.708L1.5 8.5A.5.5 0 0 1 1 8"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
+            <!-- Tile 2: GD Edu Tech (5 Cols, 1 Row) -->
+            <div class="bento-tile tile-col-5-row-1" onclick="window.open('https://gdedutech.com/', '_blank')">
+                <img src="./assets/new2.jpg" alt="GD Edu Tech" loading="lazy">
+                <div class="bento-tile-overlay">
+                    <div class="bento-tile-top">
+                        <!-- <span class="bento-chip">✦ EdTech & Skill Development</span> -->
+                        <div class="bento-circle-btn"><i class="fas fa-arrow-up-right"></i></div>
+                    </div>
+                    <div class="bento-tile-bottom">
+                        <h3>GD Edu Tech</h3>
+                        <!-- <p class="bento-tile-desc">ISO & MSME certified industry training in Full Stack, Architecture, Design, and Digital Marketing.</p> -->
                     </div>
                 </div>
             </div>
 
-
-               <div class="carousel-item">
-                <div class="hero-slide" style="background-image: linear-gradient(to right, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.3) 100%), url('./assets/gold.jpeg');">
-                    <div class="container hero-container">
-                        <div class="hero-content">
-                          <span class="hero-subtitle">INVESTING TODAY, IMPACTING TOMORROW</span>
-                            <h1 class="hero-title">
-                                Liyas Gold &  
-                                <span class="text-gold">Diamonds</span>
-                            </h1>
-                            <p class="hero-description">
-                       Trusted, high-quality gold and diamond jewelry with ethical sourcing and customization. Helping secure your financial future with confidence and award-winning service.
-                            </p>
-                            <div class="hero-actions">
-                                <a href="https://liyasgoldanddiamonds.com/" class="btn btn-gold">
-                                    Partner With Us
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-                                        <path fill-rule="evenodd" d="1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l4 4a.5.5 0 0 1-.708.708L1.5 8.5A.5.5 0 0 1 1 8"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
+            <!-- Tile 3: The Brand Weave (5 Cols, 1 Row) -->
+            <div class="bento-tile tile-col-5-row-1" onclick="window.open('https://thebrandweave.com/', '_blank')">
+                <img src="./assets/card_brandweave.jpg" alt="The Brand Weave" loading="lazy">
+                <div class="bento-tile-overlay">
+                    <div class="bento-tile-top">
+                        <!-- <span class="bento-chip">✦ Digital Studio & Marketing</span> -->
+                        <div class="bento-circle-btn"><i class="fas fa-arrow-up-right"></i></div>
                     </div>
-                </div>
-            </div>
-            
-
-               <div class="carousel-item">
-                <div class="hero-slide" style="background-image: linear-gradient(to right, rgba(0, 0, 0, 0.15) 40%, rgba(0, 0, 0, 0.3) 100%), url('./assets/construction.jpeg');">
-                    <div class="container hero-container">
-                        <div class="hero-content">
-                          <span class="hero-subtitle">INVESTING TODAY, IMPACTING TOMORROW</span>
-                            <h1 class="hero-title">
-                                Liyas 
-                                <span class="text-gold">Builders</span>
-                            </h1>
-                            <p class="hero-description">
-                        Comprehensive construction services including residential, commercial, and industrial projects. Specializing in modern architecture, sustainable building practices, and turnkey solutions with quality craftsmanship
-                            </p>
-                            <div class="hero-actions">
-                                <a href="/contact.php" class="btn btn-gold">
-                                    Partner With Us
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-                                        <path fill-rule="evenodd" d="1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l4 4a.5.5 0 0 1-.708.708L1.5 8.5A.5.5 0 0 1 1 8"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-
-               <div class="carousel-item">
-                <div class="hero-slide" style="background-image: linear-gradient(to right, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.3) 100%), url('./assets/bakes.jpeg');">
-                    <div class="container hero-container">
-                        <div class="hero-content">
-                          <span class="hero-subtitle">INVESTING TODAY, IMPACTING TOMORROW</span>
-                            <h1 class="hero-title">
-                                Liyas Bakes & 
-                                <span class="text-gold">Cafe</span>
-                            </h1>
-                            <p class="hero-description">
-                       Premium bakery and cafe serving fresh pastries, cakes, breads, and specialty coffee. Offering custom cakes for celebrations, corporate events, and daily fresh baked goods with exceptional taste and presentation.
-                            </p>
-                            <div class="hero-actions">
-                                <a href="/contact.php" class="btn btn-gold">
-                                    Partner With Us
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-                                        <path fill-rule="evenodd" d="1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l4 4a.5.5 0 0 1-.708.708L1.5 8.5A.5.5 0 0 1 1 8"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
+                    <div class="bento-tile-bottom">
+                        <h3>The Brand Weave</h3>
+                        <!-- <p class="bento-tile-desc">Full-service digital agency powering brand identities, SEO, performance marketing, and modern web applications.</p> -->
                     </div>
                 </div>
             </div>
 
-               <div class="carousel-item">
-                <div class="hero-slide" style="background-image: linear-gradient(to right, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.3) 100%), url('./assets/gdedutech.jpeg');">
-                    <div class="container hero-container">
-                        <div class="hero-content">
-                          <span class="hero-subtitle">INVESTING TODAY, IMPACTING TOMORROW</span>
-                            <h1 class="hero-title">
-                                Gd Edu
-                                <span class="text-gold">Tech</span>
-                            </h1>
-                            <p class="hero-description">
-                   Empowering minds through quality education and innovative learning solutions. Join us in shaping the future of education.
-                            </p>
-                            <div class="hero-actions">
-                                <a href="/contact.php" class="btn btn-gold">
-                                    Book Your Slot Now
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-                                        <path fill-rule="evenodd" d="1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l4 4a.5.5 0 0 1-.708.708L1.5 8.5A.5.5 0 0 1 1 8"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
+            <!-- Tile 4: Liyas Furniture and Electronics (6 Cols, 1 Row) -->
+            <div class="bento-tile tile-col-6-row-1" onclick="window.open('https://www.liyaselectronicsandfurniture.com/', '_blank')">
+                <img src="./assets/int.png" alt="Liyas Furniture and Electronics" loading="lazy">
+                <div class="bento-tile-overlay">
+                    <div class="bento-tile-top">
+                        <!-- <span class="bento-chip">✦ Home Living & Electronics</span> -->
+                        <div class="bento-circle-btn"><i class="fas fa-arrow-up-right"></i></div>
+                    </div>
+                    <div class="bento-tile-bottom">
+                        <h3>Liyas Furniture & Electronics</h3>
+                        <!-- <p class="bento-tile-desc">Comprehensive home living showroom featuring curated furniture, smart LED TVs, refrigerators, and household essentials.</p> -->
                     </div>
                 </div>
             </div>
-        </div>
 
-        <div class="container global-hero-overlays">
-            <div class="scroll-down">
-                <div class="mouse-icon"></div>
-                <span>Scroll Down</span>
-            </div>
-        </div>
-
-        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-        </button>
-    </div>
-</section>
-
-
-
-    <!-- <main>
-        <section id="ventures" class="section bg-light">
-            <div class="container">
-                <h2 style="text-align: center;">Our Ventures</h2>
-                <div class="text-center">
-                    <img src="./assets/BROCHUR_page-00012.jpg" alt="Investment Portfolio Brochure" class="img-fluid" style="max-width: 100%; height: auto;">
-                </div>
-            </div>
-        </section>  -->
-   <section class="ventures-section">
-
-    <div class="ventures-layout">
-
-    
-
-        <!-- left Side Bento Grid -->
-        <div class="bento-grid">
-
-            <div class="bento-card card-1">
-                <img src="./assets/colleagues-working-desk.jpg" alt="">
-                <div class="overlay">
-                    <h3>Liyas Gold & Diamonds</h3>
-                </div>
-            </div>
-
-            <div class="bento-card card-2">
-                <img src="./assets/delicious-products-arrangement-bakery.jpg" alt="">
-                <div class="overlay">
-                    <h3>Liyas Bakes & Cafe</h3>
-                </div>
-            </div>
-
-            <div class="bento-card card-3">
-                <img src="./assets/new2.webp" alt="">
-                <div class="overlay">
-                    <h3>GD Edu Tech</h3>
-                </div>
-            </div>
-
-            <div class="bento-card card-4">
-                <img src="./assets/colleagues-working-desk.jpg" alt="">
-                <div class="overlay">
-                    <h3>Liyas Protein</h3>
-                </div>
-            </div>
-
-            <div class="bento-card card-5">
-                <img src="./assets/construction-silhouette.jpg" alt="">
-                <div class="overlay">
-                    <h3>Liyas Construction</h3>
+            <!-- Tile 5: Liyas Mineral Water (6 Cols, 1 Row) -->
+            <div class="bento-tile tile-water tile-col-6-row-1" onclick="window.open('https://liyasinternational.com/', '_blank')">
+                <img src="./assets/liyas-water.png" alt="Liyas Mineral Water" loading="lazy" style="object-position: center top !important;">
+                <div class="bento-tile-overlay">
+                    <div class="bento-tile-top">
+                        <!-- <span class="bento-chip">✦ Packaged Mineral Water</span> -->
+                        <div class="bento-circle-btn"><i class="fas fa-arrow-up-right"></i></div>
+                    </div>
+                    <div class="bento-tile-bottom">
+                        <h3>Liyas Mineral Water</h3>
+                        <!-- <p class="bento-tile-desc">Multi-stage RO & UV purified bottled drinking water with contact-less bottling and reliable doorstep delivery.</p> -->
+                    </div>
                 </div>
             </div>
 
         </div>
-            <!-- Right Side -->
-        <div class="ventures-content">
-            <!-- <span class="subtitle">OUR PORTFOLIO</span> -->
+    </section>
 
-            <h2 class="about-title" >
-                <span class="explore">Explore</span> <br> <span class="text-gold">Our Ventures</span>
+    <!-- ==========================================================================
+         5. PHILOSOPHY & PILLARS (#EEEEEE Container)
+         ========================================================================== -->
+    <section class="capabilities-section">
+        <div class="capabilities-container">
+            <!-- <div class="apri-pill-tag">
+                <span class="pill-dot"></span>
+                <span>OUR FOUNDATION</span>
+            </div> -->
+            <h2 class="section-title">
+                Built on Trust.<br>
+                <span class="apri-gradient-text"> Driven by Excellence</span>
             </h2>
-              <span class="hero-subtitle-1">WHERE GREAT VENTURES BEGIN</span>
 
-            <!-- <p class="venture-text">
-                Explore our diverse portfolio of businesses spanning luxury,
-                hospitality, education, health, and infrastructure. Each
-                venture is built with a commitment to excellence, innovation,
-                and long-term value creation.
-            </p> -->
+            <div class="capabilities-grid">
+                <div class="capability-box">
+                    <div class="capability-num">01 / BUSINESS EXCELLENCE</div>
+                    <h4>Quality Without Compromise</h4>
+                    <p>We uphold high standards across every venture, delivering products and services built around quality, reliability and customer satisfaction.</p>
+                </div>
 
-            <!-- <a href="#" class="venture-btn">
-                Explore Ventures
-            </a> -->
+                <div class="capability-box">
+                    <div class="capability-num">02 / INNOVATION & GROWTH</div>
+                    <h4>Growing Through Innovation</h4>
+                    <p>We embrace new ideas, evolving opportunities and forward-thinking strategies to strengthen our businesses and create lasting value..</p>
+                </div>
+
+                <div class="capability-box">
+                    <div class="capability-num">03 / TRUST & INTEGRITY</div>
+                    <h4>Relationships That Last</h4>
+                    <p>We believe lasting success comes from transparency, responsible practices and the trust we build with our customers, partners and communities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         6. CURATED MILESTONES (Infinite Gallery Rail)
+         ========================================================================== -->
+    <section class="gallery-rail-section" id="gallery">
+        <div style="max-width: 1560px; margin: 0 auto ; padding: 0 48px;">
+            <!-- <div class="apri-pill-tag">
+                <span class="pill-dot"></span>
+                <span>Milestones & Moments</span>
+            </div> -->
+            <h2 class="section-title">
+                Milestones That <br/><span class="apri-gradient-text"> Shape Our Journey</span>
+            </h2>
         </div>
 
-    </div>
-
-</section>
-
-<div class="scene">
-    <div class="a3d" id="gallery"></div>
-</div>
-
-   <!-- Gallery Section -->
-<section id="gallery" class="section-2 bg-white overflow-hidden border">
-    <div class="container-fluid px-0">
-        <h2 class="section-title text-center mb-5" style="color:black;">Our <span class="text-gold" style="font-weight:bold;">Gallery</span></h2>
-        
-        <div class="smooth-slider-container">
-            <div class="smooth-slider-track">
+        <div class="gallery-rail-container">
+            <div class="gallery-rail-track">
                 <?php
                 $galleryDir = __DIR__ . '/assets/gallery/';
                 $galleryUrl = './assets/gallery/';
-                
-                // Fetch images cleanly
-                $images = array_values(array_filter(scandir($galleryDir), function ($file) use ($galleryDir) {
-                    return !is_dir($galleryDir . $file) && preg_match('/\\.(jpg|jpeg|png|gif)$/i', $file);
-                }));
+                $images = [];
+                if (is_dir($galleryDir)) {
+                    $images = array_values(array_filter(scandir($galleryDir), function ($file) use ($galleryDir) {
+                        return !is_dir($galleryDir . $file) && preg_match('/\\.(jpg|jpeg|png|gif|webp)$/i', $file);
+                    }));
+                }
 
-                // If we have images, print them twice to ensure a seamless infinite loop
                 if (!empty($images)):
-                    // Merge array with itself to handle the loop overlap
-                    $loopImages = array_merge($images, $images); 
-                    foreach ($loopImages as $img): 
+                    $loopImages = array_merge($images, $images);
+                    foreach ($loopImages as $img):
                 ?>
-                        <div class="smooth-slider-item">
-                            <div class="card h-100  border-0 mx-2">
-                                <img src="<?php echo $galleryUrl . $img; ?>" class="card-img-top" alt="Gallery Image" style="object-fit:cover; width:100%; height:420px; border-radius:30px;" loading="lazy">
-                            </div>
+                        <div class="gallery-rail-card">
+                            <img src="<?php echo $galleryUrl . htmlspecialchars($img); ?>" alt="Ecosystem Milestone" loading="lazy">
                         </div>
-                <?php 
+                <?php
                     endforeach;
-                endif; 
+                endif;
                 ?>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
-        <!-- YouTube Video Section -->
-        <section id="youtube-video" class="section-1">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-lg-10 text-center fade-in-up">
-                        <h2 class="section-title mb-4"><span class="text-gold-1">Watch Our</span> Latest Videos</h2>
-                        <!-- <p class="section-subtitle mb-5">Discover our vision and mission through our latest presentations</p> -->
-                                  <span class="hero-subtitle-1">DISCOVER OUR VISION AND MISSION THROUGH OUR LATEST PRESENTATIONS</span> <BR></BR>
+    <!-- ==========================================================================
+         7. MEDIA HUB & VIDEO GRID
+         ========================================================================== -->
+    <section class="media-section" id="media">
+        <!-- <div class="apri-pill-tag">
+            <span class="pill-dot"></span>
+            <span>Inside the Ecosystem</span>
+        </div> -->
+        <h2 class="section-title">
+         <span class="apri-gradient-text1">  Showcasing Our </span><br/>
+            <span class="apri-gradient-text">Vision & Progress</span>
+        </h2>
 
-                        <div class="row g-4">
-                            <!-- Video 1 -->
-                            <div class="col-lg-4 col-md-6">
-                                <div class="video-card h-100">
-                                    <div class="video-thumbnail position-relative" style="cursor: pointer; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2); aspect-ratio: 16/9;" onclick="openVideoModal('NYHDu0_5afQ', 'Gee Dee Ventures Presentation')">
-                                        <img src="https://img.youtube.com/vi/NYHDu0_5afQ/maxresdefault.jpg"
-                                            alt="Gee Dee Ventures Video"
-                                            class="img-fluid w-100 h-100"
-                                            style="transition: transform 0.3s ease; object-fit: cover;">
-                                        <div class="play-button-overlay position-absolute top-50 start-50 translate-middle"
-                                            style="background: #a16b14; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-                                            <i class="fas fa-play text-white" style="font-size: 18px; margin-left: 3px;"></i>
-                                        </div>
-                                    </div>
-                                    <div class="video-info mt-3">
-                                        <h6 class="fw-bold mb-2">Gee Dee Ventures Presentation</h6>
-                                        <p class="text-muted small mb-0">Our latest company presentation</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Video 2 -->
-                            <div class="col-lg-4 col-md-6">
-                                <div class="video-card h-100">
-                                    <div class="video-thumbnail position-relative" style="cursor: pointer; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2); aspect-ratio: 16/9;" onclick="openVideoModal('LfKhSRvn-Es', 'Gee Dee Ventures Video 2')">
-                                        <img src="https://img.youtube.com/vi/LfKhSRvn-Es/hqdefault.jpg"
-                                            alt="Gee Dee Ventures Video 2"
-                                            class="img-fluid w-100 h-100"
-                                            style="transition: transform 0.3s ease; object-fit: cover;"
-                                            onerror="this.src='https://img.youtube.com/vi/LfKhSRvn-Es/mqdefault.jpg'">
-                                        <div class="play-button-overlay position-absolute top-50 start-50 translate-middle"
-                                            style="background: #a16b14; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-                                            <i class="fas fa-play text-white" style="font-size: 18px; margin-left: 3px;"></i>
-                                        </div>
-                                    </div>
-                                    <div class="video-info mt-3">
-                                        <h6 class="fw-bold mb-2">Gee Dee Ventures Video 2</h6>
-                                        <p class="text-muted small mb-0">Additional insights and updates</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Video 3 -->
-                            <div class="col-lg-4 col-md-6">
-                                <div class="video-card h-100">
-                                    <div class="video-thumbnail position-relative" style="cursor: pointer; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2); aspect-ratio: 16/9;" onclick="openVideoModal('gnPM77ECZOM', 'Gee Dee Ventures Video 3')">
-                                        <img src="https://img.youtube.com/vi/gnPM77ECZOM/maxresdefault.jpg"
-                                            alt="Gee Dee Ventures Video 3"
-                                            class="img-fluid w-100 h-100"
-                                            style="transition: transform 0.3s ease; object-fit: cover;">
-                                        <div class="play-button-overlay position-absolute top-50 start-50 translate-middle"
-                                            style="background: #a16b14; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-                                            <i class="fas fa-play text-white" style="font-size: 18px; margin-left: 3px;"></i>
-                                        </div>
-                                    </div>
-                                    <div class="video-info mt-3">
-                                        <h6 class="fw-bold mb-2">Gee Dee Ventures Video 3</h6>
-                                        <p class="text-muted small mb-0">More about our ventures</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Video 4 -->
-                            <div class="col-lg-4 col-md-6">
-                                <div class="video-card h-100">
-                                    <div class="video-thumbnail position-relative" style="cursor: pointer; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2); aspect-ratio: 16/9;" onclick="openVideoModal('IJBZaAmkShM', 'Gee Dee Ventures Special Event')">
-                                        <img src="https://img.youtube.com/vi/IJBZaAmkShM/maxresdefault.jpg"
-                                            alt="Gee Dee Ventures Special Event"
-                                            class="img-fluid w-100 h-100"
-                                            style="transition: transform 0.3s ease; object-fit: cover;">
-                                        <div class="play-button-overlay position-absolute top-50 start-50 translate-middle"
-                                            style="background: #a16b14; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-                                            <i class="fas fa-play text-white" style="font-size: 18px; margin-left: 3px;"></i>
-                                        </div>
-                                    </div>
-                                    <div class="video-info mt-3">
-                                        <h6 class="fw-bold mb-2">Gee Dee Ventures Special Event</h6>
-                                        <p class="text-muted small mb-0">Highlights from our recent event</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Video 5 -->
-                            <div class="col-lg-4 col-md-6">
-                                <div class="video-card h-100">
-                                    <div class="video-thumbnail position-relative" style="cursor: pointer; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2); aspect-ratio: 16/9;" onclick="openVideoModal('_U5HWs1slyo', 'Gee Dee Ventures Community')">
-                                        <img src="https://img.youtube.com/vi/_U5HWs1slyo/maxresdefault.jpg"
-                                            alt="Gee Dee Ventures Community"
-                                            class="img-fluid w-100 h-100"
-                                            style="transition: transform 0.3s ease; object-fit: cover;">
-                                        <div class="play-button-overlay position-absolute top-50 start-50 translate-middle"
-                                            style="background: #a16b14; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-                                            <i class="fas fa-play text-white" style="font-size: 18px; margin-left: 3px;"></i>
-                                        </div>
-                                    </div>
-                                    <div class="video-info mt-3">
-                                        <h6 class="fw-bold mb-2">Gee Dee Ventures Community</h6>
-                                        <p class="text-muted small mb-0">Our community initiatives</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Video 6 -->
-                            <div class="col-lg-4 col-md-6">
-                                <div class="video-card h-100">
-                                    <div class="video-thumbnail position-relative" style="cursor: pointer; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2); aspect-ratio: 16/9;" onclick="openVideoModal('qW1mQ6h0bTk', 'Gee Dee Ventures Success Stories')">
-                                        <img src="https://img.youtube.com/vi/qW1mQ6h0bTk/maxresdefault.jpg"
-                                            alt="Gee Dee Ventures Success Stories"
-                                            class="img-fluid w-100 h-100"
-                                            style="transition: transform 0.3s ease; object-fit: cover;">
-                                        <div class="play-button-overlay position-absolute top-50 start-50 translate-middle"
-                                            style="background: #a16b14; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-                                            <i class="fas fa-play text-white" style="font-size: 18px; margin-left: 3px;"></i>
-                                        </div>
-                                    </div>
-                                    <div class="video-info mt-3">
-                                        <h6 class="fw-bold mb-2">Gee Dee Ventures Success Stories</h6>
-                                        <p class="text-muted small mb-0">Stories of our impact</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Video 7 -->
-                            <div class="col-lg-4 col-md-6">
-                                <div class="video-card h-100">
-                                    <div class="video-thumbnail position-relative" style="cursor: pointer; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2); aspect-ratio: 16/9;" onclick="openVideoModal('t-bOshnRc6s', 'Gee Dee Ventures Insights')">
-                                        <img src="https://img.youtube.com/vi/t-bOshnRc6s/maxresdefault.jpg"
-                                            alt="Gee Dee Ventures Insights"
-                                            class="img-fluid w-100 h-100"
-                                            style="transition: transform 0.3s ease; object-fit: cover;">
-                                        <div class="play-button-overlay position-absolute top-50 start-50 translate-middle"
-                                            style="background: #a16b14; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-                                            <i class="fas fa-play text-white" style="font-size: 18px; margin-left: 3px;"></i>
-                                        </div>
-                                    </div>
-                                    <div class="video-info mt-3">
-                                        <h6 class="fw-bold mb-2">Gee Dee Ventures Insights</h6>
-                                        <p class="text-muted small mb-0">Expert talks and analysis</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Video 8 -->
-                            <div class="col-lg-4 col-md-6">
-                                <div class="video-card h-100">
-                                    <div class="video-thumbnail position-relative" style="cursor: pointer; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2); aspect-ratio: 16/9;" onclick="openVideoModal('37_U6dup0ik', 'Gee Dee Ventures Future Plans')">
-                                        <img src="https://img.youtube.com/vi/37_U6dup0ik/maxresdefault.jpg"
-                                            alt="Gee Dee Ventures Future Plans"
-                                            class="img-fluid w-100 h-100"
-                                            style="transition: transform 0.3s ease; object-fit: cover;">
-                                        <div class="play-button-overlay position-absolute top-50 start-50 translate-middle"
-                                            style="background: #a16b14; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
-                                            <i class="fas fa-play text-white" style="font-size: 18px; margin-left: 3px;"></i>
-                                        </div>
-                                    </div>
-                                    <div class="video-info mt-3">
-                                        <h6 class="fw-bold mb-2">Gee Dee Ventures Future Plans</h6>
-                                        <p class="text-muted small mb-0">A look at what's next</p>
-                                    </div>
-                                </div>
-                            </div>
-
-
-                        </div>
-                    </div>
+        <div class="media-grid">
+            <div class="media-card">
+                <div class="media-thumbnail" onclick="openVideoModal('NYHDu0_5afQ', 'Gee Dee Ventures Corporate Presentation')">
+                    <img src="https://img.youtube.com/vi/NYHDu0_5afQ/maxresdefault.jpg" alt="Gee Dee Ventures Presentation" loading="lazy">
+                    <div class="media-play-pill"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="media-info">
+                    <h6>Venture Roadmap & Strategy</h6>
+                    <p>Corporate keynote & expansion thesis</p>
                 </div>
             </div>
-        </section>
+
+            <div class="media-card">
+                <div class="media-thumbnail" onclick="openVideoModal('LfKhSRvn-Es', 'Ecosystem Insights')">
+                    <img src="https://img.youtube.com/vi/LfKhSRvn-Es/hqdefault.jpg" alt="Ecosystem Insights" onerror="this.src='https://img.youtube.com/vi/LfKhSRvn-Es/mqdefault.jpg'" loading="lazy">
+                    <div class="media-play-pill"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="media-info">
+                    <h6>Multi-Sector Growth</h6>
+                    <p>New venture scaling & operational updates</p>
+                </div>
+            </div>
+
+            <div class="media-card">
+                <div class="media-thumbnail" onclick="openVideoModal('gnPM77ECZOM', 'Impact & Values')">
+                    <img src="https://img.youtube.com/vi/gnPM77ECZOM/maxresdefault.jpg" alt="Impact & Values" loading="lazy">
+                    <div class="media-play-pill"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="media-info">
+                    <h6>Sustainable Value Creation</h6>
+                    <p>Ethical governance and community stewardship</p>
+                </div>
+            </div>
+        </div>
 
         <!-- Video Modal -->
         <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true">
             <div class="modal-dialog modal-lg modal-dialog-centered">
-                <div class="modal-content bg-dark">
-                    <div class="modal-header border-0">
-                        <h5 class="modal-title text-white" id="videoModalLabel">Gee Dee Ventures Presentation</h5>
+                <div class="modal-content" style="background: rgba(14, 18, 32, 0.96); border: 2px solid rgba(185, 228, 232, 0.35); border-radius: 24px; overflow: hidden; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.85), 0 0 40px rgba(185, 228, 232, 0.2);">
+                    <div class="modal-header" style="border-bottom: 1px solid rgba(185, 228, 232, 0.2); padding: 18px 24px;">
+                        <h5 class="modal-title" id="videoModalLabel" style="color: #FFFFFF; font-weight: 700;">Presentation</h5>
                         <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
                     </div>
                     <div class="modal-body p-0">
                         <div class="ratio ratio-16x9">
-                            <iframe id="youtubeIframe"
-                                src=""
-                                title="Gee Dee Ventures Video"
-                                frameborder="0"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                allowfullscreen>
-                            </iframe>
+                            <iframe id="youtubeIframe" src="" title="Video Presentation" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+    </section>
 
-       <div class="cta-card">
+    <!-- ==========================================================================
+         8. GRAND CTA BANNER (Color Combo: #EEEEEE & #B9E4E8)
+         ========================================================================== -->
+    <div class="cta-section">
+        <div class="cta-grand-card">
+            <div class="cta-layout">
+                <div class="cta-content">
+                    <!-- <div class="apri-pill-tag">
+                        <span class="pill-dot"></span>
+                        <span>BE PART OF OUR JOURNEY</span>
+                    </div> -->
+                    <h2>
+                       Grow With Us<br>
+                        <span class="apri-gradient-text">Build Something</span>
+                        <span class="apri-gradient-text1"> Extraordinary</span>
+                    </h2>
+                    <div class="cta-desc-wrap">
+                        <span class="cta-accent-bar"></span>
+                        <p>
+Discover the LIYAS ecosystem, explore our diverse businesses and connect with us to create meaningful opportunities through collaboration and shared growth.                        </p>
+                    </div>
+                    <div class="btn-row" style="display: flex; gap: 16px; flex-wrap: wrap;">
+                        <a href="./about.php" class="btn-apri-primary">
+                            <i class="fa-solid fa-handshake"></i>
+                            <span>About Us</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <!-- <a href="https://liyasgoldanddiamonds.com/" target="_blank" rel="noopener noreferrer" class="btn-apri-glass">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Jewelry Store</span>
+                        </a> -->
+                    </div>
+                </div>
 
-    <div class="circles"></div>
+                <!-- Orbital Venture Ecosystem Interactive Stage -->
+                <div class="orbit-ecosystem-stage" aria-label="Our Venture Ecosystem interactive orbital display">
+                    <!-- Center Hub (Static, Never Tilts) -->
+                    <div class="orbit-center-hub">
+                        <div class="hub-icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <div class="hub-label-sub">OUR</div>
+                        <div class="hub-label-main">VENTURE</div>
+                        <div class="hub-label-main">ECOSYSTEM</div>
+                        <div class="hub-divider"></div>
+                    </div>
 
-    <div class="cta-wrapper">
+                    <!-- Orbit Track Ring (Static subtle dashed circle with accent nodes) -->
+                    <div class="orbit-track-ring">
+                        <span class="orbit-track-node n-1" title="The Brandweave node"></span>
+                        <span class="orbit-track-node n-2" title="GD Edu Tech node"></span>
+                        <span class="orbit-track-node n-3" title="Liyas Property &amp; Builders node"></span>
+                        <span class="orbit-track-node n-4" title="GD Store node"></span>
+                        <span class="orbit-track-node n-5" title="Liyas International node"></span>
+                        <span class="orbit-track-node n-6" title="Liyas Gold &amp; Diamonds node"></span>
+                    </div>
 
-        <!-- Left Content -->
-        <div class="content">
-            <h2>Let's Get  <br><span class="text-gold-2" style="font-weight:800;">In Touch.</span></h2>
+                    <!-- Slow, Smooth Revolving Circular Orbit Satellites -->
+                    <div class="orbit-rotator">
+                        <!-- 1. The Brandweave (Top / 12 o'clock) -->
+                        <div class="orbit-slot" style="--sat-angle: -90deg;">
+                            <div class="orbit-counter-align">
+                                <div class="orbit-counter-spin">
+                                    <a href="https://thebrandweave.com/" target="_blank" rel="noopener noreferrer" class="orbit-circle-card" title="The Brandweave - Digital &amp; Creative Solutions">
+                                        <img src="landing_assets/images/gdlogo5.png" alt="The Brandweave" class="orbit-circle-logo">
+                                        <span class="orbit-card-tooltip">The Brandweave</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
 
-            <p>
-                Your laboratory instruments should serve you,
-                not the other way around. We're happy to help you.
-            </p>
+                        <!-- 2. GD Edu Tech (Top-Right / 2 o'clock) -->
+                        <div class="orbit-slot" style="--sat-angle: -30deg;">
+                            <div class="orbit-counter-align">
+                                <div class="orbit-counter-spin">
+                                    <a href="https://gdedutech.com/" target="_blank" rel="noopener noreferrer" class="orbit-circle-card" title="GD Edu Tech - Education &amp; Training">
+                                        <img src="landing_assets/images/gdlogo2.png" alt="GD Edu Tech" class="orbit-circle-logo">
+                                        <span class="orbit-card-tooltip">GD Edu Tech</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
 
-            <div class="buttons">
-                <a href="contact.php" class="btn">
-    <i class="fa-solid fa-handshake"></i>
-    Partner With Us
-    <span></span>
-</a>
+                        <!-- 3. Liyas Property & Builders (Bottom-Right / 4 o'clock) -->
+                        <div class="orbit-slot" style="--sat-angle: 30deg;">
+                            <div class="orbit-counter-align">
+                                <div class="orbit-counter-spin">
+                                    <a href="./about.php" class="orbit-circle-card" title="Liyas Property &amp; Builders - Real Estate &amp; Development">
+                                        <img src="landing_assets/images/gdlogo4.png" alt="Liyas Property &amp; Builders" class="orbit-circle-logo">
+                                        <span class="orbit-card-tooltip">Liyas Builders</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
 
-<a href="https://yourwebsite.com" class="btn">
-    <i class="fa-solid fa-arrow-up-right-from-square"></i>
-    Visit Website
-    <span></span>
-</a>
+                        <!-- 4. GD Store (Bottom / 6 o'clock) -->
+                        <div class="orbit-slot" style="--sat-angle: 90deg;">
+                            <div class="orbit-counter-align">
+                                <div class="orbit-counter-spin">
+                                    <a href="https://www.liyaselectronicsandfurniture.com/" target="_blank" rel="noopener noreferrer" class="orbit-circle-card" title="GD Store / Liyas Furniture &amp; Electronics - Retail &amp; E-Commerce">
+                                        <img src="landing_assets/images/gdlogo1.png" alt="GD Store" class="orbit-circle-logo">
+                                        <span class="orbit-card-tooltip">GD Store</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 5. Liyas International (Bottom-Left / 8 o'clock) -->
+                        <div class="orbit-slot" style="--sat-angle: 150deg;">
+                            <div class="orbit-counter-align">
+                                <div class="orbit-counter-spin">
+                                    <a href="https://liyasinternational.com/" target="_blank" rel="noopener noreferrer" class="orbit-circle-card" title="Liyas International - Trading &amp; Distribution">
+                                        <img src="landing_assets/images/gdlogo3.webp" alt="Liyas International" class="orbit-circle-logo">
+                                        <span class="orbit-card-tooltip">Liyas Water</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 6. Liyas Gold & Diamonds (Top-Left / 10 o'clock) -->
+                        <div class="orbit-slot" style="--sat-angle: 210deg;">
+                            <div class="orbit-counter-align">
+                                <div class="orbit-counter-spin">
+                                    <a href="https://liyasgoldanddiamonds.com/" target="_blank" rel="noopener noreferrer" class="orbit-circle-card" title="Liyas Gold &amp; Diamonds - Jewellery">
+                                        <img src="landing_assets/images/gdlogo6.png" alt="Liyas Gold &amp; Diamonds" class="orbit-circle-logo">
+                                        <span class="orbit-card-tooltip">Liyas Gold</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-
-        <!-- Right Logos -->
-        <div class="logo-grid">
-         <a href="https://thebrandweave.com/" target="__blank">   <img class="logo-img-1" src="landing_assets/images/gdlogo5.png" alt="Logo"></a>
-           <a href="https://liyasgoldanddiamonds.com/" target="__blank"> <img class="logo-img-1" src="landing_assets/images/gdlogo6.png" alt="Logo"></a>
-         <a href="https://gdedutech.com/" target="__blank">   <img class="logo-img-1" src="landing_assets/images/gdlogo2.png" alt="Logo"></a>
-       <a href="https://liyasinternational.com/" target="__blank">     <img class="logo-img-1" src="landing_assets/images/gdlogo3.webp" alt="Logo"></a>
-          <a href="https://shop.goldendream.in/" target="__blank">  <img class="logo-img-1" src="landing_assets/images/gdlogo1.png" alt="Logo"></a>
-            <a href="" target="__blank"><img class="logo-img-1" src="landing_assets/images/gdlogo4.png" alt="Logo"></a>
-        </div>
-
     </div>
 
-</div>
-    </main>
+    <!-- Agency Footer -->
+    <?php include __DIR__ . '/../components/footer.php'; ?>
 
-    <!-- Back to Top Button -->
-    <!-- <a href="#hero" class="btn btn-primary position-fixed bottom-0 end-0 m-4 rounded-circle back-to-top" 
-       style="width: 50px; height: 50px; display: none; z-index: 1000; text-decoration: none;">
-        <i class="fas fa-arrow-up"></i>
-    </a> -->
-
-    <!-- Bootstrap JS -->
+    <!-- Bootstrap Bundle JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
     <script>
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    const offsetTop = target.offsetTop - 80;
-                    window.scrollTo({
-                        top: offsetTop,
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
+        /* ==========================================================================
+           APRICODE SMOOTH SCROLL (LENIS) & GSAP ANIMATION ENGINE
+           ========================================================================== */
+        let lenis = null;
 
-        // Show/hide back to top button
-        window.addEventListener('scroll', function() {
-            const backToTopBtn = document.querySelector('.back-to-top');
-            if (backToTopBtn) {
-                if (window.scrollY > 300) {
-                    backToTopBtn.style.display = 'flex';
-                    backToTopBtn.style.alignItems = 'center';
-                    backToTopBtn.style.justifyContent = 'center';
+        // Global smooth anchor scroll utility
+        function apriScrollTo(target, customDuration = 1.6) {
+            const el = typeof target === 'string' ? document.querySelector(target) : target;
+            if (!el) return;
+            const duration = typeof customDuration === 'number' ? customDuration : 1.6;
+            if (lenis) {
+                lenis.scrollTo(el, { 
+                    offset: -70, 
+                    duration: duration, 
+                    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)) 
+                });
+            } else {
+                el.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        try {
+            if (typeof Lenis !== 'undefined') {
+                lenis = new Lenis({
+                    duration: 1.2,
+                    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+                    orientation: 'vertical',
+                    gestureOrientation: 'vertical',
+                    smoothWheel: true,
+                    wheelMultiplier: 1.0,
+                    touchMultiplier: 1.0,
+                    infinite: false
+                });
+
+                if (typeof gsap !== 'undefined') {
+                    if (typeof ScrollTrigger !== 'undefined') {
+                        lenis.on('scroll', ScrollTrigger.update);
+                    }
+                    gsap.ticker.add((time) => {
+                        lenis.raf(time * 1000);
+                    });
+                    gsap.ticker.lagSmoothing(0);
                 } else {
-                    backToTopBtn.style.display = 'none';
-                }
-            }
-        });
-
-        // Newsletter form handling
-        function handleNewsletter(event) {
-            event.preventDefault();
-            const form = event.target;
-            const button = form.querySelector('button');
-            const input = form.querySelector('input[type="email"]');
-
-            // Simple email validation
-            const email = input.value.trim();
-            if (!email || !email.includes('@') || !email.includes('.')) {
-                input.style.borderColor = '#ff6b6b';
-                input.focus();
-                setTimeout(() => {
-                    input.style.borderColor = '';
-                }, 2000);
-                return false;
-            }
-
-            // Show success state
-            const originalText = button.innerHTML;
-            button.innerHTML = '<i class="fas fa-check"></i>';
-            button.disabled = true;
-            button.classList.add('btn-success');
-            button.classList.remove('btn-outline-light');
-
-            // Reset form after 3 seconds
-            setTimeout(() => {
-                button.innerHTML = originalText;
-                button.disabled = false;
-                button.classList.remove('btn-success');
-                button.classList.add('btn-outline-light');
-                form.reset();
-            }, 3000);
-
-            return false;
-        }
-
-        // Add animation classes when elements come into view
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0) translateX(0)';
-                }
-            });
-        }, observerOptions);
-
-        // Observe all animated elements
-        document.querySelectorAll('.fade-in, .fade-in-up, .fade-in-left, .fade-in-right').forEach(el => {
-            observer.observe(el);
-        });
-
-        // Enhanced hover effects for cards
-        document.querySelectorAll('.venture-card, .blog-card').forEach(card => {
-            card.addEventListener('mouseenter', function() {
-                this.style.transform = this.classList.contains('venture-card') ?
-                    'translateY(-12px) scale(1.02)' : 'translateY(-8px) scale(1.02)';
-            });
-
-            card.addEventListener('mouseleave', function() {
-                this.style.transform = 'translateY(0) scale(1)';
-            });
-        });
-
-        // Add loading state to buttons
-        document.querySelectorAll('a[href="#"]').forEach(link => {
-            link.addEventListener('click', function(e) {
-                e.preventDefault();
-                const originalText = this.innerHTML;
-                this.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Loading...';
-
-                setTimeout(() => {
-                    this.innerHTML = originalText;
-                }, 2000);
-            });
-        });
-
-        // Performance optimization for scroll events
-        let ticking = false;
-
-        function handleScroll() {
-            if (!ticking) {
-                requestAnimationFrame(() => {
-                    ticking = false;
-                });
-                ticking = true;
-            }
-        }
-
-        window.addEventListener('scroll', handleScroll);
-
-        // Add ripple effect to buttons
-        document.querySelectorAll('.btn').forEach(button => {
-            button.addEventListener('click', function(e) {
-                const ripple = document.createElement('span');
-                const rect = this.getBoundingClientRect();
-                const size = Math.max(rect.width, rect.height);
-                const x = e.clientX - rect.left - size / 2;
-                const y = e.clientY - rect.top - size / 2;
-
-                ripple.style.cssText = `
-                    position: absolute;
-                    border-radius: 50%;
-                    background: rgba(255, 255, 255, 0.6);
-                    transform: scale(0);
-                    animation: ripple 0.6s linear;
-                    width: ${size}px;
-                    height: ${size}px;
-                    left: ${x}px;
-                    top: ${y}px;
-                    pointer-events: none;
-                `;
-
-                this.style.position = 'relative';
-                this.style.overflow = 'hidden';
-                this.appendChild(ripple);
-
-                setTimeout(() => {
-                    ripple.remove();
-                }, 600);
-            });
-        });
-
-        // Add ripple animation
-        const rippleStyle = document.createElement('style');
-        rippleStyle.textContent = `
-            @keyframes ripple {
-                to {
-                    transform: scale(4);
-                    opacity: 0;
-                }
-            }
-        `;
-        document.head.appendChild(rippleStyle);
-
-        console.log('Gee Dee Ventures website loaded successfully - PHP Version');
-
-        // Performance monitoring
-        window.addEventListener('load', function() {
-            const loadTime = performance.now();
-            console.log(`Page loaded in ${loadTime.toFixed(2)}ms`);
-        });
-
-        // Enhanced error handling
-        window.addEventListener('error', function(e) {
-            console.error('JavaScript error:', e.error);
-        });
-
-        // Add loading states for better UX
-        document.addEventListener('DOMContentLoaded', function() {
-            document.body.classList.add('loaded');
-        });
-
-        // Initialize and sync hero carousels with smooth slide transitions
-        document.addEventListener('DOMContentLoaded', function() {
-            const heroCarousel = document.getElementById('heroCarousel');
-            const heroBgCarousel = document.getElementById('heroBgCarousel');
-
-            if (heroCarousel && heroBgCarousel) {
-                // Initialize carousels with smooth slide transitions
-                const mainCarousel = new bootstrap.Carousel(heroCarousel, {
-                    interval: 5000,
-                    wrap: true,
-                    ride: 'carousel',
-                    touch: true
-                });
-
-                const bgCarousel = new bootstrap.Carousel(heroBgCarousel, {
-                    interval: 5000,
-                    wrap: true,
-                    ride: 'carousel',
-                    touch: true
-                });
-
-                // Sync carousels with smooth slide transitions
-                heroCarousel.addEventListener('slide.bs.carousel', function(event) {
-                    // Smooth transition for background carousel
-                    bgCarousel.to(event.to);
-                });
-
-                // Add manual navigation sync with smooth transitions
-                document.querySelectorAll('[data-bs-target="#heroCarousel"]').forEach(button => {
-                    button.addEventListener('click', function() {
-                        const direction = this.getAttribute('data-bs-slide');
-                        if (direction === 'prev') {
-                            bgCarousel.prev();
-                        } else if (direction === 'next') {
-                            bgCarousel.next();
-                        }
-                    });
-                });
-
-                // Pause carousels on hover for better UX
-                heroCarousel.addEventListener('mouseenter', function() {
-                    mainCarousel.pause();
-                    bgCarousel.pause();
-                });
-
-                heroCarousel.addEventListener('mouseleave', function() {
-                    mainCarousel.cycle();
-                    bgCarousel.cycle();
-                });
-
-                // Handle carousel errors gracefully
-                heroCarousel.addEventListener('error', function(e) {
-                    console.warn('Carousel error:', e);
-                });
-
-                // Ensure carousels are properly initialized with smooth slide transitions
-                setTimeout(() => {
-                    if (mainCarousel && bgCarousel) {
-                        mainCarousel.cycle();
-                        bgCarousel.cycle();
-
-                        // Verify carousel synchronization
-                        console.log('Carousels initialized with wrap enabled and smooth slide transitions');
-                        console.log('Main carousel wrap:', mainCarousel._config.wrap);
-                        console.log('Background carousel wrap:', bgCarousel._config.wrap);
+                    function raf(time) {
+                        lenis.raf(time);
+                        requestAnimationFrame(raf);
                     }
-                }, 100);
+                    requestAnimationFrame(raf);
+                }
+                lenis.start();
+                window.lenis = lenis;
+            }
+        } catch (e) {}
 
-                // Additional sync check for perfect synchronization
-                heroCarousel.addEventListener('slid.bs.carousel', function(event) {
-                    // Ensure background carousel is on the same slide
-                    const activeBgSlide = bgCarousel._element.querySelector('.carousel-item.active');
-                    const activeMainSlide = event.relatedTarget;
+        // Handle incoming URL hash (e.g. index.php#contact or index.php#gallery) smoothly
+        function handleIncomingHash() {
+            const hash = window.location.hash;
+            if (hash && hash.length > 1) {
+                const target = document.querySelector(hash);
+                if (target && !window.__apriHashScrolled) {
+                    window.__apriHashScrolled = true;
+                    if (lenis) {
+                        lenis.scrollTo(0, { immediate: true });
+                    } else {
+                        window.scrollTo(0, 0);
+                    }
+                    setTimeout(() => {
+                        apriScrollTo(target, 1.8);
+                    }, 200);
+                }
+            }
+        }
 
-                    if (activeBgSlide && activeMainSlide) {
-                        const bgIndex = Array.from(bgCarousel._element.querySelectorAll('.carousel-item')).indexOf(activeBgSlide);
-                        const mainIndex = event.to;
+        if (document.readyState === 'complete') {
+            setTimeout(handleIncomingHash, 100);
+        } else {
+            window.addEventListener('load', () => setTimeout(handleIncomingHash, 100));
+            setTimeout(handleIncomingHash, 450);
+        }
 
-                        if (bgIndex !== mainIndex) {
-                            bgCarousel.to(mainIndex);
+        window.addEventListener('hashchange', () => {
+            const hash = window.location.hash;
+            if (hash && document.querySelector(hash)) {
+                apriScrollTo(hash, 1.6);
+            }
+        });
+
+        // Bind all local and relative anchor links to the smooth scroller
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('a[href*="#"]').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (!href || href === '#' || href.startsWith('javascript:')) return;
+
+                    const hashIndex = href.indexOf('#');
+                    if (hashIndex === -1) return;
+
+                    const path = href.substring(0, hashIndex);
+                    const hash = href.substring(hashIndex);
+
+                    if (!hash || hash === '#') return;
+
+                    // Check if targeting the current page
+                    const isCurrentPage = (
+                        path === '' || 
+                        path === './' || 
+                        path === 'index.php' || 
+                        path === './index.php' ||
+                        path === window.location.pathname.split('/').pop()
+                    );
+
+                    if (isCurrentPage) {
+                        const target = document.querySelector(hash);
+                        if (target) {
+                            e.preventDefault();
+                            if (history.pushState) {
+                                history.pushState(null, '', hash);
+                            }
+                            apriScrollTo(target, 1.6);
                         }
                     }
+                });
+            });
+        });
 
-                    // Ensure content is fully visible after transition
-                    const currentSlide = event.relatedTarget;
-                    if (currentSlide) {
-                        currentSlide.querySelector('.hero-content').style.opacity = '1';
-                        currentSlide.querySelector('.hero-img').style.transform = 'scale(1)';
+        // GSAP Animations & Interactions
+        document.addEventListener('DOMContentLoaded', function() {
+            // High-Performance Cursor Follower (Centered and GPU Accelerated)
+            const cursorGlow = document.getElementById('cursorGlow');
+            if (cursorGlow && window.innerWidth > 991 && typeof gsap !== 'undefined') {
+                cursorGlow.style.opacity = '1';
+                gsap.set(cursorGlow, { xPercent: -50, yPercent: -50 });
+                const xTo = gsap.quickTo(cursorGlow, "x", { duration: 0.3, ease: "power3" });
+                const yTo = gsap.quickTo(cursorGlow, "y", { duration: 0.3, ease: "power3" });
+                window.addEventListener('mousemove', (e) => {
+                    xTo(e.clientX);
+                    yTo(e.clientY);
+                }, { passive: true });
+            }
+
+            // ==========================================================================
+            // Automated Continuous Venture Slider (Cycles through the 5 ventures)
+            // ==========================================================================
+            const ventureSlides = [
+                {
+                    img: './assets/card_gold_diamonds.jpg',
+                    // tag: '✦ LUXURY COMMODITIES & JEWELRY',
+                    title: 'Liyas Gold & Diamonds',
+                    desc: '100% BIS hallmarked gold and certified diamond jewelry with transparent pricing and disciplined micro-savings schemes.',
+                    url: 'https://liyasgoldanddiamonds.com/'
+                },
+                {
+                    img: './assets/new2.jpg',
+                    // tag: '✦ EDTECH & SKILL DEVELOPMENT',
+                    title: 'GD Edu Tech',
+                    desc: 'ISO & MSME certified practical training in Full Stack Development, Architecture, Interior Design, Digital Marketing, and Media.',
+                    url: 'https://gdedutech.com/'
+                },
+                {
+                    img: './assets/card_brandweave.jpg',
+                    // tag: '✦ DIGITAL STUDIO & MARKETING',
+                    title: 'The Brand Weave',
+                    desc: 'Full-service digital agency specializing in brand identity, SEO marketing, PPC advertising, and high-performance web development.',
+                    url: 'https://thebrandweave.com/'
+                },
+                {
+                    img: './assets/ef.jpg',
+                    // tag: '✦ HOME LIVING & ELECTRONICS',
+                    title: 'Liyas Furniture & Electronics',
+                    desc: 'Comprehensive home living showroom featuring curated furniture collections, smart LED TVs, refrigerators, and modern household appliances.',
+                    url: 'https://www.liyaselectronicsandfurniture.com/'
+                },
+                {
+                    img: './assets/liyas.png',
+                    // tag: '✦ PACKAGED MINERAL WATER',
+                    title: 'Liyas Mineral Water',
+                    desc: 'Premium multi-stage purified mineral water (RO, UV treated & mineral balanced) with contact-less bottling and reliable doorstep delivery.',
+                    url: 'https://liyasinternational.com/'
+                }
+            ];
+
+            let currentSlide = 0;
+            const slideDuration = 4500; // 4.5 seconds per venture slide
+            let isHovered = false;
+            let progressTween = null;
+
+            const displayBg = document.getElementById('displayBg');
+            const displayContent = document.getElementById('displayContent');
+            const displayTag = document.getElementById('displayTag');
+            const displayTitle = document.getElementById('displayTitle');
+            const displayDesc = document.getElementById('displayDesc');
+            const displayLink = document.getElementById('displayLink');
+            const progressFill = document.getElementById('portalProgress');
+            const slideCounter = document.getElementById('slideCurrent');
+            const slideTotal = document.getElementById('slideTotal');
+            const pills = document.querySelectorAll('.portal-tab-pill');
+            const portalShell = document.getElementById('portalShell');
+            const ventureTabsWrap = document.getElementById('ventureTabs');
+
+            if (slideTotal) {
+                slideTotal.textContent = String(ventureSlides.length).padStart(2, '0');
+            }
+
+            function goToSlide(index, direction = 1) {
+                currentSlide = (index + ventureSlides.length) % ventureSlides.length;
+                const slide = ventureSlides[currentSlide];
+
+                // Update counter badge
+                if (slideCounter) {
+                    slideCounter.textContent = String(currentSlide + 1).padStart(2, '0');
+                }
+
+                // Update active tab pill
+                pills.forEach((p, idx) => {
+                    if (idx === currentSlide) {
+                        p.classList.add('active');
+                    } else {
+                        p.classList.remove('active');
                     }
+                });
+
+                // Smooth GSAP slide transition
+                if (typeof gsap !== 'undefined' && displayBg) {
+                    gsap.to(displayBg, {
+                        opacity: 0.15,
+                        scale: 1.08,
+                        x: -direction * 35,
+                        duration: 0.35,
+                        ease: 'power2.in',
+                        onComplete: () => {
+                            displayBg.style.backgroundImage = `url('${slide.img}')`;
+                            displayBg.style.backgroundPosition = (slide.img && slide.img.includes('liyas-water')) ? 'center top' : 'center center';
+                            if (displayTag) displayTag.textContent = slide.tag;
+                            if (displayTitle) displayTitle.textContent = slide.title;
+                            if (displayDesc) displayDesc.textContent = slide.desc;
+                            if (displayLink) displayLink.href = slide.url;
+
+                            gsap.fromTo(displayBg, 
+                                { opacity: 0.2, scale: 1.08, x: direction * 35 },
+                                { opacity: 1, scale: 1, x: 0, duration: 0.65, ease: 'power2.out' }
+                            );
+                        }
+                    });
+
+                    if (displayContent) {
+                        gsap.fromTo(displayContent.children,
+                            { y: 15, opacity: 0 },
+                            { y: 0, opacity: 1, stagger: 0.08, duration: 0.5, delay: 0.25, ease: 'power2.out' }
+                        );
+                    }
+                } else {
+                    if (displayBg) {
+                        displayBg.style.backgroundImage = `url('${slide.img}')`;
+                        displayBg.style.backgroundPosition = (slide.img && slide.img.includes('liyas-water')) ? 'center top' : 'center center';
+                    }
+                    if (displayTag) displayTag.textContent = slide.tag;
+                    if (displayTitle) displayTitle.textContent = slide.title;
+                    if (displayDesc) displayDesc.textContent = slide.desc;
+                    if (displayLink) displayLink.href = slide.url;
+                }
+
+                startProgressTimer();
+            }
+
+            function startProgressTimer() {
+                if (progressTween) progressTween.kill();
+
+                if (progressFill && typeof gsap !== 'undefined') {
+                    gsap.set(progressFill, { scaleX: 0, transformOrigin: 'left center' });
+                    progressTween = gsap.to(progressFill, {
+                        scaleX: 1,
+                        duration: slideDuration / 1000,
+                        ease: 'linear',
+                        onComplete: () => {
+                            if (!isHovered) {
+                                goToSlide(currentSlide + 1, 1);
+                            }
+                        }
+                    });
+                }
+            }
+
+            // Start automated slider
+            startProgressTimer();
+
+            // Next & Prev Arrow Listeners
+            const prevBtn = document.getElementById('portalPrev');
+            const nextBtn = document.getElementById('portalNext');
+
+            if (prevBtn) {
+                prevBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    goToSlide(currentSlide - 1, -1);
+                });
+            }
+
+            if (nextBtn) {
+                nextBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    goToSlide(currentSlide + 1, 1);
+                });
+            }
+
+            // Interactive Tab Pills Click
+            pills.forEach((pill, idx) => {
+                pill.addEventListener('click', () => {
+                    const direction = idx >= currentSlide ? 1 : -1;
+                    goToSlide(idx, direction);
+                });
+            });
+
+            // Pause on hover, resume on leave (and advance if elapsed)
+            [portalShell, ventureTabsWrap].forEach(el => {
+                if (!el) return;
+                el.addEventListener('mouseenter', () => {
+                    isHovered = true;
+                    if (progressTween) progressTween.pause();
+                });
+                el.addEventListener('mouseleave', () => {
+                    isHovered = false;
+                    if (progressTween) {
+                        if (progressTween.progress() >= 0.95) {
+                            goToSlide(currentSlide + 1, 1);
+                        } else {
+                            progressTween.resume();
+                        }
+                    }
+                });
+            });
+
+            // Mobile Touch Swipe Gestures for the Portal
+            let touchStartX = 0;
+            let touchEndX = 0;
+
+            if (portalShell) {
+                portalShell.addEventListener('touchstart', (e) => {
+                    touchStartX = e.changedTouches[0].screenX;
+                }, { passive: true });
+
+                portalShell.addEventListener('touchend', (e) => {
+                    touchEndX = e.changedTouches[0].screenX;
+                    const diffX = touchEndX - touchStartX;
+                    if (Math.abs(diffX) > 40) {
+                        if (diffX < 0) {
+                            goToSlide(currentSlide + 1, 1); // Swipe left -> next
+                        } else {
+                            goToSlide(currentSlide - 1, -1); // Swipe right -> prev
+                        }
+                    }
+                }, { passive: true });
+            }
+
+            // Safe GSAP Progressive Animations (NEVER blank - elements are 100% visible)
+            if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+                gsap.registerPlugin(ScrollTrigger);
+
+                // Subtle entrance without hiding content
+                gsap.from('.hero-left-col', {
+                    y: 20,
+                    duration: 0.8,
+                    ease: 'power3.out',
+                    clearProps: 'all'
+                });
+
+                gsap.from('.portal-sculpture-shell', {
+                    scale: 0.96,
+                    duration: 0.85,
+                    ease: 'power3.out',
+                    clearProps: 'all'
+                });
+
+                // Animated Number Counters for Stats
+                ScrollTrigger.create({
+                    trigger: '.stats-section-wrap',
+                    start: 'top 85%',
+                    once: true,
+                    onEnter: () => {
+                        const stats = [
+                            { el: '.stat-col:nth-child(1) .stat-value', prefix: '0', target: 05, suffix: '+' },
+                            { el: '.stat-col:nth-child(2) .stat-value', prefix: '', target: 50000, suffix: '+' },
+                            { el: '.stat-col:nth-child(3) .stat-value', prefix: '', target: 100, suffix: '%' },
+                            { el: '.stat-col:nth-child(4) .stat-value', prefix: '0', target: 01, suffix: '' }
+                        ];
+
+                        stats.forEach(s => {
+                            const dom = document.querySelector(s.el);
+                            if (!dom) return;
+                            const obj = { val: 0 };
+                            gsap.to(obj, {
+                                val: s.target,
+                                duration: 1.8,
+                                ease: 'power2.out',
+                                onUpdate: () => {
+                                    if (s.isDecimal) {
+                                        dom.textContent = s.prefix + obj.val.toFixed(1) + s.suffix;
+                                    } else if (s.target >= 1000) {
+                                        dom.textContent = s.prefix + Math.floor(obj.val).toLocaleString() + s.suffix;
+                                    } else {
+                                        dom.textContent = s.prefix + Math.floor(obj.val) + s.suffix;
+                                    }
+                                }
+                            });
+                        });
+                    }
+                });
+
+                // Bento Cards Stagger (Subtle transform, no opacity zero trap)
+                gsap.from('.bento-tile', {
+                    scrollTrigger: {
+                        trigger: '.bento-cards-grid',
+                        start: 'top 85%',
+                    },
+                    y: 25,
+                    stagger: 0.08,
+                    duration: 0.7,
+                    ease: 'power3.out',
+                    clearProps: 'all'
+                });
+
+                // Capability Boxes
+                gsap.from('.capability-box', {
+                    scrollTrigger: {
+                        trigger: '.capabilities-grid',
+                        start: 'top 85%',
+                    },
+                    y: 25,
+                    stagger: 0.1,
+                    duration: 0.7,
+                    ease: 'power3.out',
+                    clearProps: 'all'
+                });
+
+                // Media Cards
+                gsap.from('.media-card', {
+                    scrollTrigger: {
+                        trigger: '.media-grid',
+                        start: 'top 85%',
+                    },
+                    y: 25,
+                    stagger: 0.08,
+                    duration: 0.7,
+                    ease: 'power3.out',
+                    clearProps: 'all'
+                });
+
+                // CTA Grand Card
+                gsap.from('.cta-grand-card', {
+                    scrollTrigger: {
+                        trigger: '.cta-section',
+                        start: 'top 85%',
+                    },
+                    scale: 0.98,
+                    duration: 0.75,
+                    ease: 'power3.out',
+                    clearProps: 'all'
                 });
             }
         });
 
-        // YouTube Video Modal Function
-        function openVideoModal(videoId, videoTitle) {
-            const modal = new bootstrap.Modal(document.getElementById('videoModal'));
-            const iframe = document.getElementById('youtubeIframe');
-            const modalTitle = document.getElementById('videoModalLabel');
-
-            // Set the modal title
-            modalTitle.textContent = videoTitle;
-
-            // Set the YouTube embed URL with autoplay
-            iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`;
-
-            // Show the modal
-            modal.show();
-
-            // Clear iframe src when modal is hidden to stop video
-            document.getElementById('videoModal').addEventListener('hidden.bs.modal', function() {
-                iframe.src = '';
-            });
-        }
-
-        // Add hover effects for video thumbnails
-        document.addEventListener('DOMContentLoaded', function() {
-            const videoThumbnails = document.querySelectorAll('.video-thumbnail');
-
-            videoThumbnails.forEach(function(thumbnail) {
-                const playButton = thumbnail.querySelector('.play-button-overlay');
-
-                if (playButton) {
-                    thumbnail.addEventListener('mouseenter', function() {
-                        this.querySelector('img').style.transform = 'scale(1.05)';
-                        playButton.style.transform = 'translate(-50%, -50%) scale(1.1)';
-                        playButton.style.background = 'rgba(255,0,0,1)';
-                    });
-
-                    thumbnail.addEventListener('mouseleave', function() {
-                        this.querySelector('img').style.transform = 'scale(1)';
-                        playButton.style.transform = 'translate(-50%, -50%) scale(1)';
-                        playButton.style.background = '#a16b14';
-                    });
-                }
-            });
-        });
-    </script>
-
-    <script>
-        // Navbar Functions
+        // Modal Handlers
         function openLoginModal() {
-            const modal = document.getElementById('loginModal');
-            modal.style.display = 'block';
-            setTimeout(() => {
-                modal.classList.add('active');
-                document.querySelector('.login-modal').classList.add('active');
-            }, 10);
+            const overlay = document.getElementById('loginModal');
+            if (overlay) {
+                overlay.style.display = 'block';
+                setTimeout(() => {
+                    overlay.classList.add('active');
+                    const modal = overlay.querySelector('.login-modal');
+                    if (modal) modal.classList.add('active');
+                }, 10);
+            }
         }
 
         function closeLoginModal() {
-            const modal = document.getElementById('loginModal');
-            modal.classList.remove('active');
-            document.querySelector('.login-modal').classList.remove('active');
-            setTimeout(() => {
-                modal.style.display = 'none';
-            }, 300);
+            const overlay = document.getElementById('loginModal');
+            if (overlay) {
+                overlay.classList.remove('active');
+                const modal = overlay.querySelector('.login-modal');
+                if (modal) modal.classList.remove('active');
+                setTimeout(() => {
+                    overlay.style.display = 'none';
+                }, 300);
+            }
         }
 
-        // Close modal when clicking outside
-        document.getElementById('loginModal').addEventListener('click', function(e) {
-            if (e.target === this) {
-                closeLoginModal();
-            }
+        document.getElementById('loginModal')?.addEventListener('click', function(e) {
+            if (e.target === this) closeLoginModal();
         });
 
-        // Mobile Menu Toggle
-        function toggleMobileMenu() {
-            const mobileMenu = document.getElementById('mobileMenu');
-            mobileMenu.classList.toggle('active');
-            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+        // Video Modal Handler
+        function openVideoModal(videoId, videoTitle) {
+            const iframe = document.getElementById('youtubeIframe');
+            const modalTitle = document.getElementById('videoModalLabel');
+            if (modalTitle) modalTitle.textContent = videoTitle;
+            if (iframe) iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`;
+            
+            const modalEl = document.getElementById('videoModal');
+            if (modalEl) {
+                const modal = new bootstrap.Modal(modalEl);
+                modal.show();
+                modalEl.addEventListener('hidden.bs.modal', function() {
+                    if (iframe) iframe.src = '';
+                }, { once: true });
+            }
         }
-
-        // Close mobile menu when clicking outside
-        document.getElementById('mobileMenu').addEventListener('click', function(e) {
-            if (e.target === this) {
-                toggleMobileMenu();
-            }
-        });
-
-        // Sticky Navbar Scroll Effect
-        window.addEventListener('scroll', function() {
-            const header = document.querySelector('header');
-            if (window.scrollY > 50) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
-            }
-        });
-
-        // Initialize scroll state on page load
-        document.addEventListener('DOMContentLoaded', function() {
-            const header = document.querySelector('header');
-            if (window.scrollY > 50) {
-                header.classList.add('scrolled');
-            }
-        });
     </script>
-
-<?php include '../components/footer.php'; ?>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script>
-     document.addEventListener('DOMContentLoaded', function() {
-    // 1. Safe Carousel Setup (Removing the problematic double sync loop)
-    const heroCarouselEl = document.getElementById('heroCarousel');
-    if (heroCarouselEl) {
-        new bootstrap.Carousel(heroCarouselEl, {
-            interval: 3000,
-            wrap: true,
-            ride: 'carousel'
-        });
-    }
-
-    // 2. Safe Smooth Scrolling for Anchor Links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function(e) {
-            e.preventDefault();
-            const target = document.querySelector(this.getAttribute('href'));
-            if (target) {
-                window.scrollTo({
-                    top: target.offsetTop - 80,
-                    behavior: 'smooth'
-                });
-            }
-        });
-    });
-
-    // 3. Performance Optimized Sticky Navbar (Uses passive scroll listener)
-    const header = document.querySelector('header');
-    if (header) {
-        window.addEventListener('scroll', function() {
-            if (window.scrollY > 50) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
-            }
-        }, { passive: true });
-    }
-
-    // 4. Safe Ripple Effect without destructive innerHTML conflicts
-    document.querySelectorAll('.btn').forEach(button => {
-        button.addEventListener('click', function(e) {
-            // Stop ripple if button contains a loader to prevent crash
-            if (this.querySelector('.fa-spin')) return;
-
-            const ripple = document.createElement('span');
-            const rect = this.getBoundingClientRect();
-            const size = Math.max(rect.width, rect.height);
-            const x = e.clientX - rect.left - size / 2;
-            const y = e.clientY - rect.top - size / 2;
-
-            ripple.style.cssText = `
-                position: absolute;
-                border-radius: 50%;
-                background: rgba(255, 255, 255, 0.4);
-                transform: scale(0);
-                animation: ripple 0.6s linear;
-                width: ${size}px;
-                height: ${size}px;
-                left: ${x}px;
-                top: ${y}px;
-                pointer-events: none;
-            `;
-
-            this.style.position = 'relative';
-            this.style.overflow = 'hidden';
-            this.appendChild(ripple);
-
-            setTimeout(() => ripple.remove(), 600);
-        });
-    });
-});
-
-// YouTube Video Modal Function
-function openVideoModal(videoId, videoTitle) {
-    const iframe = document.getElementById('youtubeIframe');
-    const modalTitle = document.getElementById('videoModalLabel');
-    if(modalTitle) modalTitle.textContent = videoTitle;
-    if(iframe) iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1`;
-    
-    const modal = new bootstrap.Modal(document.getElementById('videoModal'));
-    modal.show();
-
-    document.getElementById('videoModal').addEventListener('hidden.bs.modal', function() {
-        if(iframe) iframe.src = '';
-    }, { once: true });
-}
-
-    </script>
- 
 </body>
-
 </html>

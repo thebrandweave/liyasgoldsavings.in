@@ -15,7 +15,7 @@ $current_path = $_SERVER['SCRIPT_NAME'];
 <div class="topbar">
   <div class="topbar-left">
     <span>+91 8105753472</span>
-    <span>goldendream175@gmail.com</span>
+    <span>liyasinternationalgd@gmail.com</span>
   </div>
   <div class="topbar-right">
     <a href="<?php echo $shop_base; ?>contact/index.php">Contact Us</a>

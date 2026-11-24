@@ -1,7 +1,7 @@
 <?php
 /**
  * Temporary script: fetch all customers where PromoterID (promoter unique id) = GDP0527
- * Run: https://lb.liyasgoldsavings.infetch_customers_by_promoter.php
+ * Run: https://liyasgoldsavings.infetch_customers_by_promoter.php
  * Delete this file when done.
  */
 

@@ -1,5 +1,8 @@
 # Enable URL rewriting
 RewriteEngine On
+DirectoryIndex index.php index.html
+Options -Indexes
+
 
 # Set the base directory
 RewriteBase /
@@ -51,6 +54,17 @@ Options -Indexes
     ExpiresByType application/javascript "access plus 1 month"
     ExpiresByType text/javascript "access plus 1 month"
     ExpiresByType application/x-javascript "access plus 1 month"
-    ExpiresByType text/html "access plus 1 day"
-    ExpiresByType application/xhtml+xml "access plus 1 day"
+</IfModule>
+
+# Disable caching for dynamic PHP files and admin area
+<IfModule mod_headers.c>
+    <FilesMatch "\.(php)$">
+        Header always set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+        Header always set Pragma "no-cache"
+        Header always set Expires "0"
+    </FilesMatch>
+    SetEnvIf Request_URI "^/admin" NO_CACHE
+    Header always set Cache-Control "no-store, no-cache, must-revalidate, max-age=0" env=NO_CACHE
+    Header always set Pragma "no-cache" env=NO_CACHE
+    Header always set Expires "0" env=NO_CACHE
 </IfModule> 

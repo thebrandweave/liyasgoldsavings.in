@@ -847,7 +847,7 @@ require_once __DIR__ . '/../config/config.php';
                 </div>
                 <div>
                     <label>Email:</label>
-                    <span>goldendream175@gmail.com</span>
+                    <span>liyasinternationalgd@gmail.com</span>
                 </div>
                 <div>
                     <label>Address:</label>
